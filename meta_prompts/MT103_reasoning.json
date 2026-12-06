@@ -1,0 +1,15 @@
+{
+    "Task": "Expliquer pourquoi Thomas peut devoir se rendre quotidiennement à l’hôpital.",
+    "Constraints": [
+        "Donner plusieurs réponses possibles"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Thomas est en très bonne santé mais doit aller à l’hôpital chaque jour",
+            "include_items": [],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

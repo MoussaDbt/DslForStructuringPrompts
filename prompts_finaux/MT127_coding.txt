@@ -1,0 +1,1 @@
+Écris une fonction qui, donnée un tableau d'entiers, renvoie l'élément majoritaire en utilisant l'algorithme de vote de Boyer‑Moore. Le code doit être correct, fonctionner en O(n) temps et O(1) espace supplémentaire, et être présenté sans aucune explication supplémentaire. Retourne uniquement le code.

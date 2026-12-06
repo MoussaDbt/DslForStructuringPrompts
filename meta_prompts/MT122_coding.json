@@ -1,0 +1,8 @@
+{
+    "Task": "Écrire un programme C++ déterminant le n-ième terme de la suite de Fibonacci.",
+    "Constraints": [
+        "Utiliser la récursion"
+    ],
+    "PromptTechniques": [],
+    "Output": "Code"
+}

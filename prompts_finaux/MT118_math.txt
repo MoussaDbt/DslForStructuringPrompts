@@ -1,0 +1,7 @@
+Contexte : Le reste de la division de X par 10 est 4.  
+
+Tâche : Trouver le reste de la division du double de X (c’est‑à‑dire 2·X) par 4.  
+
+Consigne : Utilise un raisonnement étape par étape (Chain‑of‑Thought) et justifie le résultat à l’aide des propriétés des restes de division.  
+
+Réponse attendue : Un texte expliquant le calcul du reste et la justification correspondante.

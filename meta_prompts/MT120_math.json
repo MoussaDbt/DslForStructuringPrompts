@@ -1,0 +1,13 @@
+{
+    "Task": "Calculer f(2).",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "f(x) = 4x^3 - 9x - 14",
+            "include_items": [],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

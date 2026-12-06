@@ -1,0 +1,20 @@
+{
+    "Task": "Rédiger un courriel professionnel demandant au superviseur son avis sur le rapport financier trimestriel préparé.",
+    "Constraints": [
+        "Rester concis et aller droit au but",
+        "Poser des questions ciblées sur les points indiqués"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Retour du superviseur sur un rapport financier trimestriel",
+            "include_items": [
+                "Analyse des données",
+                "Style de présentation",
+                "Clarté des conclusions"
+            ],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

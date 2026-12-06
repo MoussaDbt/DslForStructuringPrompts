@@ -1,0 +1,5 @@
+Contexte : Satellite initialement en orbite circulaire autour de la Terre ; sa vitesse diminue.  
+
+Tâche : Expliquer l’évolution du rayon orbital et de la période de révolution lorsque la vitesse du satellite diminue.  
+
+Justifiez votre réponse à partir des principes de la physique en suivant un raisonnement étape par étape (Chain of Thought).

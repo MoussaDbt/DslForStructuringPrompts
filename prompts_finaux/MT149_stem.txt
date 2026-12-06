@@ -1,0 +1,16 @@
+Contexte : Machine learning  
+Éléments à inclure : Apprentissage supervisé, Apprentissage non supervisé, Apprentissage par renforcement  
+
+Tâche :  
+1. Définir le machine learning de manière concise.  
+2. Distinguer clairement les trois modes d’apprentissage suivants :  
+   - Apprentissage supervisé  
+   - Apprentissage non supervisé  
+   - Apprentissage par renforcement  
+3. Pour chaque mode, fournir un exemple concret illustrant son utilisation.  
+
+Respectez les contraintes suivantes :  
+- Chaque mode doit être présenté séparément avec sa définition, ses caractéristiques principales et son exemple.  
+- Le texte doit être rédigé en français, fluide et pédagogique.  
+
+Produit attendu : un texte structuré répondant à ces exigences.

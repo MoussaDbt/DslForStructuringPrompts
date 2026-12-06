@@ -1,0 +1,8 @@
+Tu es un développeur web. Crée un fichier HTML complet qui, au chargement de la page, affiche un bouton intitulé « Afficher une blague ». Lorsqu’on clique sur ce bouton, une blague aléatoire doit être affichée parmi les quatre suivantes :  
+
+1. « Pourquoi les plongeurs plongent-ils toujours en arrière et jamais en avant ? Parce que sinon ils tombent dans le bateau. »  
+2. « Que dit une tasse à une autre tasse ? « Tu es vraiment à la hauteur ! » »  
+3. « Quel est le comble pour un électricien ? De ne pas être au courant. »  
+4. « Pourquoi les maths sont tristes ? Parce qu’elles ont trop de problèmes. »  
+
+Utilise uniquement du HTML et du JavaScript vanilla (pas de bibliothèques externes). Le code doit être propre, fonctionnel et commenté. Retourne uniquement le code HTML complet.

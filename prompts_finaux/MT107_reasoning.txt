@@ -1,0 +1,3 @@
+Contexte : A est le père de B ; B est le père de C.
+
+En vous appuyant sur ce contexte, déterminez le lien de parenté entre A et C. Décomposez les liens de parenté étape par étape et justifiez clairement votre conclusion.

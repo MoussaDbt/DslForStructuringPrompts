@@ -1,0 +1,9 @@
+Implémente une fonction en {{langage}} qui, étant donné deux listes triées de tailles respectives **m** et **n**, renvoie le **k‑ièm**e plus petit élément de l’union de ces deux listes. La solution doit respecter une **complexité linéaire** O(m + n).  
+
+**Contraintes** :  
+- Aucun dépassement de mémoire supplémentaire significatif (utiliser uniquement un nombre constant de variables supplémentaires).  
+- Gérer les cas où **k** dépasse le nombre total d’éléments en retournant une erreur claire.  
+
+**Technique de gestion du contexte** : « Les deux listes triées sont de tailles m et n ».  
+
+**Sortie attendue** : le code complet de la fonction, incluant les éventuelles vérifications d’erreurs et les commentaires explicatifs.

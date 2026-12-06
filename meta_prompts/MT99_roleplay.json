@@ -1,0 +1,14 @@
+{
+    "Task": "Démontrer que la racine carrée de 2 est irrationnelle.",
+    "Constraints": [
+        "Présenter la preuve sous forme de poème rimé de moins de 10 lignes",
+        "Conserver ce format pour les preuves suivantes"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "Persona",
+            "role": "Mathématicien et poète"
+        }
+    ],
+    "Output": "Text"
+}

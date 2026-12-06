@@ -1,0 +1,8 @@
+Contexte : Chauffage solaire de l’eau dans un bâtiment résidentiel.  
+Votre mission : concevoir un système de chauffe-eau solaire pour un bâtiment résidentiel.  
+
+Instructions :  
+- Fournissez un plan de travail détaillé en **cinq étapes**.  
+- Dans chaque étape, intégrez les **composants clés** du système (capteurs solaires, réservoir, échangeur thermique, régulateur, etc.) et les **points à prendre en compte lors de la conception** (orientation, inclinaison, dimensionnement, pertes thermiques, régulation, maintenance, conformité aux normes, etc.).  
+
+Livrez votre réponse sous forme de texte structuré, clair et concis.

@@ -1,0 +1,3 @@
+Détermine le nombre de solutions entières de l’inégalité \(|x + 5| < 10\).  
+Raisonne étape par étape (Chain of Thought) en suivant le repère suivant : **RÉSOUDRE L’INÉGALITÉ PUIS EXPLIQUER LE DÉNAMBOURNEMENT DES ENTIERS**.  
+Présente d’abord la résolution de l’inégalité, puis indique clairement quels nombres entiers satisfont la condition et compte‑les. Retourne uniquement le résultat sous forme de texte.

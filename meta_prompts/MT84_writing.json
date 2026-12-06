@@ -1,0 +1,17 @@
+{
+    "Task": "Écrire un courriel persuasif pour convaincre un ami de devenir intervenant lors d’un événement local.",
+    "Constraints": [
+        "Rester concis",
+        "Présenter des arguments convaincants",
+        "Répondre à ses objections possibles"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "L’ami est introverti et déteste prendre la parole en public",
+            "include_items": [],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

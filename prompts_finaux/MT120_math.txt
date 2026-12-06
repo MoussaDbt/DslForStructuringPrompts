@@ -1,0 +1,1 @@
+Contexte : f(x) = 4x^3 - 9x - 14. Calculez la valeur de f(2) et fournissez le résultat sous forme numérique.

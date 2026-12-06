@@ -1,0 +1,8 @@
+{
+    "Task": "Implémenter un programme qui trouve les éléments communs de deux tableaux.",
+    "Constraints": [
+        "Ne pas utiliser de structures de données supplémentaires"
+    ],
+    "PromptTechniques": [],
+    "Output": "Code"
+}

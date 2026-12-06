@@ -1,0 +1,7 @@
+Vous devez implémenter une fonction qui calcule \(B_n\).  
+
+**Contexte** : \(B_n\) désigne le nombre d’arbres binaires à \(n\) sommets dans lesquels chaque sommet possède zéro ou deux fils.  
+
+Écrivez le code (dans le langage de votre choix) d’une fonction nommée `calculer_Bn` qui prend en entrée un entier `n` et renvoie le nombre \(B_n\). Assurez‑vous que votre implémentation gère correctement les cas de base et utilise une approche efficace (par exemple, récursion avec mémoïsation ou formule fermée) pour des valeurs de \(n\) relativement grandes.  
+
+Le résultat doit être présenté sous forme de code uniquement.

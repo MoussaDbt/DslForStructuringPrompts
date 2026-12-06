@@ -1,0 +1,17 @@
+{
+    "Task": "Indiquer sa position dans une course après avoir dépassé la deuxième personne et préciser la position de cette personne.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Course avec un groupe de participants ; on vient de dépasser la personne en deuxième position",
+            "include_items": [],
+            "exclude_items": []
+        },
+        {
+            "type": "ChainOfThought",
+            "reasoning_cue": "Justifier la position obtenue après le dépassement."
+        }
+    ],
+    "Output": "Text"
+}

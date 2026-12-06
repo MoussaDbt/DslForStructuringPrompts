@@ -1,0 +1,1 @@
+Écris une fonction, en respectant une complexité spatiale O(1) et une complexité temporelle O(n), qui calcule la médiane de deux tableaux triés de tailles différentes. Le code doit être complet, incluant les définitions nécessaires, et être prêt à être exécuté. Retourne uniquement le code.

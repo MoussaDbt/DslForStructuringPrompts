@@ -1,0 +1,7 @@
+Calculer le montant total consacré au développement de logiciels sur les deux premières années.
+
+Contexte : Une startup technologique investit 8000 euros la première année, puis la moitié de ce montant la deuxième année.
+
+Consigne :
+1. Présente les calculs détaillés pour chaque année.
+2. Justifie le total en additionnant les montants obtenus.

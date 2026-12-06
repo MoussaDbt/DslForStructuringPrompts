@@ -1,0 +1,17 @@
+{
+    "Task": "Exprimer les sentiments éprouvés lorsque des déboiseurs commencent à vous couper.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "Persona",
+            "role": "Arbre centenaire"
+        },
+        {
+            "type": "ContextManager",
+            "context": "Dans une forêt dense, des déboiseurs arrivent soudainement pour abattre l’arbre alors qu’il ne faisait que vaquer à ses occupations",
+            "include_items": [],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

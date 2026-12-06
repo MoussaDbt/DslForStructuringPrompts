@@ -1,0 +1,8 @@
+{
+    "Task": "Proposer des adaptations interactives de chefs-d’œuvre artistiques destinées aux enfants.",
+    "Constraints": [
+        "Lister cinq œuvres précises et une idée associée à chacune"
+    ],
+    "PromptTechniques": [],
+    "Output": "Text"
+}

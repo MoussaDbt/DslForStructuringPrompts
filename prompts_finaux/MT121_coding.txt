@@ -1,0 +1,10 @@
+Développe un programme Python qui parcourt tous les fichiers texte d’un répertoire donné, analyse le contenu de chaque fichier et renvoie les **5 mots les plus fréquents** parmi l’ensemble des textes. Le script doit :
+
+- Parcourir récursivement le répertoire et ses sous‑répertoires.
+- Lire uniquement les fichiers avec l’extension `.txt`.
+- Normaliser le texte (mise en minuscules, suppression de la ponctuation et des caractères spéciaux).
+- Ignorer les mots vides (ex. « le », « de », etc.) en utilisant une liste de stop‑words française standard.
+- Compter la fréquence de chaque mot et afficher les 5 mots les plus fréquents avec leur nombre d’occurrences.
+- Être compatible avec Python 3.x et ne dépendre que de bibliothèques standards ou de packages courants (ex. `os`, `collections`, `re`, `nltk`).
+
+Fournis le code complet, commenté et prêt à être exécuté.

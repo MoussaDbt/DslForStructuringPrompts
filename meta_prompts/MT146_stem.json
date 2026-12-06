@@ -1,0 +1,17 @@
+{
+    "Task": "Expliquer la différence entre les réactions exothermiques et endothermiques.",
+    "Constraints": [
+        "Donner un exemple concret"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Réactions exothermiques et endothermiques",
+            "include_items": [
+                "Critères permettant de les distinguer"
+            ],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

@@ -1,0 +1,5 @@
+Contexte : Vous êtes dans une course avec plusieurs participants et vous venez de dépasser la personne qui était en deuxième position.  
+
+Tâche : Indiquez votre nouvelle position dans la course ainsi que la position actuelle de la personne que vous avez dépassée.  
+
+Consigne supplémentaire : Justifiez votre réponse en expliquant le raisonnement qui vous a conduit à déterminer ces positions.

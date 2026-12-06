@@ -1,0 +1,16 @@
+{
+    "Task": "Décrire les deux grandes étapes de la photosynthèse.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Photosynthèse, processus essentiel à la vie terrestre",
+            "include_items": [
+                "Lieu de chaque étape dans le chloroplaste",
+                "Principaux intrants et produits de chaque étape"
+            ],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

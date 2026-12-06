@@ -1,0 +1,8 @@
+{
+    "Task": "Développer un programme Python qui parcourt tous les fichiers texte d’un répertoire et retourne les mots les plus fréquents.",
+    "Constraints": [
+        "Retourner les 5 mots les plus fréquents"
+    ],
+    "PromptTechniques": [],
+    "Output": "Code"
+}

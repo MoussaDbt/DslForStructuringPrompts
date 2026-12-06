@@ -1,0 +1,17 @@
+{
+    "Task": "Calculer le montant total consacré au développement de logiciels sur les deux premières années.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Une startup technologique investit 8000 euros la première année, puis la moitié de ce montant la deuxième année",
+            "include_items": [],
+            "exclude_items": []
+        },
+        {
+            "type": "ChainOfThought",
+            "reasoning_cue": "Présenter les calculs pour chaque année puis justifier le total."
+        }
+    ],
+    "Output": "Text"
+}

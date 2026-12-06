@@ -1,0 +1,3 @@
+Détermine le nombre de frères que possède David.  
+Contexte : David a trois sœurs et chacune d’elles a un frère.  
+Réfléchis de façon structurée (Chain of Thought) et explique les liens de parenté pour justifier le nombre obtenu.

@@ -1,0 +1,17 @@
+{
+    "Task": "Déterminer le lien de parenté entre A et C.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "A est le père de B ; B est le père de C",
+            "include_items": [],
+            "exclude_items": []
+        },
+        {
+            "type": "ChainOfThought",
+            "reasoning_cue": "Décomposer les liens de parenté et justifier la conclusion."
+        }
+    ],
+    "Output": "Text"
+}

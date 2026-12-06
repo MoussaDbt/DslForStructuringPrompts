@@ -1,0 +1,19 @@
+{
+    "Task": "Décrire un marché animé de manière immersive.",
+    "Constraints": [
+        "Un seul paragraphe"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Un marché animé",
+            "include_items": [
+                "Odeurs",
+                "Bruits",
+                "Détails visuels"
+            ],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

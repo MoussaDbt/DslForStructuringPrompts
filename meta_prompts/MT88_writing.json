@@ -1,0 +1,13 @@
+{
+    "Task": "Rédiger un paragraphe d’ouverture intrigant pour une nouvelle fictive.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Un personnage découvre, en se réveillant un matin, qu’il peut voyager dans le temps",
+            "include_items": [],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

@@ -1,0 +1,9 @@
+{
+    "Task": "Implémenter une fonction calculant la médiane de deux tableaux triés de tailles différentes.",
+    "Constraints": [
+        "Complexité spatiale O(1)",
+        "Complexité temporelle O(n)"
+    ],
+    "PromptTechniques": [],
+    "Output": "Code"
+}

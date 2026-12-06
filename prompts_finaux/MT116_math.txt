@@ -1,0 +1,3 @@
+Contexte : x + y = 4z et x·y = 4z².  
+En vous basant sur ce contexte, exprimez x - y en fonction de z.  
+Présentez les transformations algébriques étape par étape et justifiez chaque résultat.

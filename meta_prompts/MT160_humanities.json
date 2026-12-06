@@ -1,0 +1,8 @@
+{
+    "Task": "Recommander cinq films documentaires primés à étudier par des cinéastes en devenir.",
+    "Constraints": [
+        "Présenter brièvement le contexte de chaque documentaire"
+    ],
+    "PromptTechniques": [],
+    "Output": "Text"
+}

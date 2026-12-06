@@ -1,0 +1,1 @@
+Vous devez calculer l'aire du triangle dont les sommets sont : (0, 0), (-1, 1) et (3, 3). Présentez la méthode utilisée et détaillez les étapes essentielles du calcul de l’aire, en suivant un raisonnement en chaîne de pensée.

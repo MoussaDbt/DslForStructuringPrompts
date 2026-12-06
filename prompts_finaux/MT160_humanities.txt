@@ -1,0 +1,1 @@
+En tant qu'expert du cinéma, recommande cinq documentaires primés à étudier pour des cinéastes en devenir. Pour chaque film, indique le titre, l'année de sortie, les prix reçus et présente brièvement le contexte (thème, approche, impact). Fournis la réponse sous forme de texte clair et concis.

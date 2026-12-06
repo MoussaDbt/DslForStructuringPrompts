@@ -1,0 +1,15 @@
+{
+    "Task": "Implémenter une fonction pour trouver le k-ième plus petit élément de l’union de deux listes triées.",
+    "Constraints": [
+        "Complexité linéaire"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Les deux listes triées sont de tailles m et n",
+            "include_items": [],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Code"
+}

@@ -1,0 +1,18 @@
+{
+    "Task": "Concevoir un système de chauffe-eau solaire pour un bâtiment résidentiel.",
+    "Constraints": [
+        "Fournir un plan de travail en cinq étapes"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Chauffage solaire de l’eau dans un bâtiment résidentiel",
+            "include_items": [
+                "Composants clés",
+                "Points à prendre en compte lors de la conception"
+            ],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

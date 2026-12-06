@@ -1,0 +1,1 @@
+Contexte : Lancer de deux dés. Calcule la probabilité d’obtenir une somme au moins égale à 3. Explique ton raisonnement étape par étape en détaillant les issues possibles et la façon dont tu arrives au résultat final.

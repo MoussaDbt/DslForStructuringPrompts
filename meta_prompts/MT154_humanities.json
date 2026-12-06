@@ -1,0 +1,15 @@
+{
+    "Task": "Élaborer un plan de leçon d’histoire qui intègre des techniques de théâtre, de mime ou d’art dramatique.",
+    "Constraints": [
+        "Prévoir trois cours de 45 minutes chacun sur trois jours"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Guerres de l’opium entre la Chine et la Grande-Bretagne ; niveau scolaire 9e-10e",
+            "include_items": [],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

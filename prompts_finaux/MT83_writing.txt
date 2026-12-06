@@ -1,0 +1,8 @@
+Rédige le plan d’un article de blog comparant deux smartphones populaires.  
+Contexte : comparaison de deux smartphones.  
+Inclue les points clés suivants, présentés sous forme de sous‑titres :  
+- **Caractéristiques** (design, écran, autonomie, prix, etc.)  
+- **Performances** (processeur, RAM, stockage, benchmark, caméra, etc.)  
+- **Expérience utilisateur** (interface, ergonomie, écosystème, support logiciel, avis des utilisateurs).  
+
+Le plan doit être clair, structuré en sections et sous‑sections, avec des titres explicites. Limite le texte à 200 mots maximum. Aucun texte supplémentaire n’est requis.

@@ -1,0 +1,13 @@
+{
+    "Task": "Implémenter une fonction qui calcule B_n.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "B_n désigne le nombre d’arbres binaires à n sommets dans lesquels chaque sommet possède zéro ou deux fils",
+            "include_items": [],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Code"
+}
