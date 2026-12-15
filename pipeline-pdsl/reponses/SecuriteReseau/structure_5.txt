@@ -1,0 +1,17 @@
+**Analyse en chaîne (Chain of Thought)**  
+
+1️⃣ **Identifier chaque menace**  
+- **Phishing** : Courriels ou messages qui se font passer pour une source fiable afin de soutirer des identifiants, des mots de passe ou des informations financières.  
+- **Ransomware** : Logiciel malveillant qui chiffre les données de l’entreprise et réclame une rançon pour les débloquer.  
+- **Attaques DDoS** (Déni de service distribué) : Inondation du réseau ou des serveurs de l’entreprise avec un trafic massif, rendant les services indisponibles.
+
+2️⃣ **Proposer des solutions / mesures de prévention**  
+
+| Menace | Mesures préventives essentielles |
+|--------|-----------------------------------|
+| **Phishing** | • Former régulièrement les salariés à reconnaître les e‑mails suspects (ex. liens inconnus, fautes d’orthographe). <br>• Mettre en place une solution de filtrage anti‑spam et d’analyse des pièces jointes. <br>• Utiliser l’authentification multi‑facteurs (MFA) pour limiter l’impact d’un mot de passe compromis. |
+| **Ransomware** | • Sauvegarder quotidiennement les données critiques sur des supports hors‑ligne ou dans le cloud, puis tester la restauration. <br>• Maintenir à jour systèmes d’exploitation, applications et antivirus. <br>• Restreindre les droits d’accès aux fichiers sensibles (principe du moindre privilège). |
+| **Attaques DDoS** | • Sous‑crire à un service de mitigation DDoS (fournisseur d’accès ou CDN) capable d’absorber le trafic excessif. <br>• Configurer des pare‑feux et des listes de contrôle d’accès pour filtrer le trafic anormal. <br>• Élaborer un plan d’incident incluant des procédures de bascule vers des serveurs redondants. |
+
+**Conclusion**  
+En combinant sensibilisation du personnel, contrôles techniques (MFA, sauvegardes, filtrage) et plans de réponse adaptés, les entreprises réduisent significativement le risque lié au phishing, au ransomware et aux attaques DDoS, tout en préservant la disponibilité et la confidentialité de leurs données.

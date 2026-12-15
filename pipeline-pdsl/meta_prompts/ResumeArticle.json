@@ -1,0 +1,38 @@
+{
+    "Task": "Resume l'article joint pour {{public}}.",
+    "Constraints": [
+        "Limiter le resume a 100 mots",
+        "Utiliser des phrases courtes"
+    ],
+    "Inputs": [
+        {
+            "name": "article",
+            "type": "Document",
+            "path": "fichiers/article_autobus.txt"
+        }
+    ],
+    "MustacheInputs": [
+        {
+            "name": "public",
+            "description": "Public cible du resume",
+            "default": "des eleves du secondaire"
+        }
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Article de presse joint",
+            "include_items": [
+                "Autobus electriques",
+                "Bornes de recharge",
+                "2028"
+            ],
+            "exclude_items": []
+        },
+        {
+            "type": "PlanSolve",
+            "plan": "Identifier l'idee principale, puis les chiffres cles, puis les consequences"
+        }
+    ],
+    "Output": "Text"
+}

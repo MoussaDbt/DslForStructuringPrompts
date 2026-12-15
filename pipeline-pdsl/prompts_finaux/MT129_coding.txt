@@ -1,0 +1,4 @@
+Tâche : Implémenter une fonction pour trouver le k‑ième plus petit élément de l’union de deux listes triées.  
+Contraintes : Complexité linéaire.  
+Contexte (à utiliser exclusivement) : Les deux listes triées sont de tailles m et n.  
+Fournis uniquement le code correspondant, sans explications ni texte supplémentaire.

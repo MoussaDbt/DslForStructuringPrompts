@@ -1,0 +1,17 @@
+{
+    "Task": "Calculer l’aire du triangle.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Sommets du triangle : (0, 0), (-1, 1) et (3, 3)",
+            "include_items": [],
+            "exclude_items": []
+        },
+        {
+            "type": "ChainOfThought",
+            "reasoning_cue": "Présenter la méthode utilisée et les étapes essentielles du calcul de l’aire."
+        }
+    ],
+    "Output": "Text"
+}

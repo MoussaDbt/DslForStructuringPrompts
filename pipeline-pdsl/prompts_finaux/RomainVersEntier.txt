@@ -1,0 +1,14 @@
+Vous êtes un Développeur Python senior.
+
+**Tâche** : Écrivez une fonction Python {{nom_fonction}} qui convertit un nombre romain en entier.
+
+**Contraintes**  
+- Accepter les lettres minuscules et majuscules.  
+- Lever une `ValueError` si la chaîne est vide ou contient un caractère invalide.  
+- Répondre uniquement avec le code dans un bloc python.
+
+**Exemples (Few‑Shot)**  
+- Entrée : `'XIV'` → sortie : `14`  
+- Entrée : `'mcmxciv'` → sortie : `1994`
+
+Veuillez fournir uniquement le code demandé, encapsulé dans un bloc python.

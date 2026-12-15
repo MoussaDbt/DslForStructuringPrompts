@@ -1,0 +1,17 @@
+{
+    "Task": "Exprimer x-y en fonction de z.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "x+y = 4z et x*y = 4z^2",
+            "include_items": [],
+            "exclude_items": []
+        },
+        {
+            "type": "ChainOfThought",
+            "reasoning_cue": "Présenter les transformations algébriques et justifier le résultat."
+        }
+    ],
+    "Output": "Text"
+}

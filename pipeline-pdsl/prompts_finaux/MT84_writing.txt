@@ -1,0 +1,9 @@
+Écrire un courriel persuasif pour convaincre un ami de devenir intervenant lors d’un événement local.  
+Respectez les contraintes suivantes :  
+- Rester concis  
+- Présenter des arguments convaincants  
+- Répondre à ses objections possibles  
+
+Contexte (à prendre en compte uniquement) : l’ami est introverti et déteste prendre la parole en public.  
+
+Rédigez le texte du courriel en français.

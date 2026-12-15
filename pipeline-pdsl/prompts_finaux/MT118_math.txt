@@ -1,0 +1,3 @@
+Contexte : Le reste de la division de X par 10 est 4.  
+Tâche : Trouver le reste de la division du double de X par 4.  
+Raisonnez étape par étape et justifiez le résultat à l’aide des propriétés des restes de division.

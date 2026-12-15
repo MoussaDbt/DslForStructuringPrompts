@@ -1,0 +1,9 @@
+{
+    "Task": "Décrire un personnage original et marquant.",
+    "Constraints": [
+        "Employer des images fortes et un langage créatif",
+        "Répondre en moins de deux paragraphes"
+    ],
+    "PromptTechniques": [],
+    "Output": "Text"
+}

@@ -1,0 +1,46 @@
+**Analyse par étapes (Chain of Thought)**  
+
+1️⃣ **Identifier chaque menace** → comprendre comment elle agit contre l’entreprise.  
+2️⃣ **Proposer des solutions** → définir des mesures concrètes de prévention et de réponse.
+
+---
+
+### 1. Phishing  
+**Identification**  
+Le phishing consiste à envoyer des e‑mails ou des messages qui imitent une source fiable (banque, fournisseur, direction) afin de récupérer des identifiants, des données financières ou d’inciter l’utilisateur à exécuter un lien malveillant. En entreprise, il cible souvent les salariés qui ont accès aux systèmes internes.
+
+**Solutions / prévention**  
+- **Sensibilisation continue** : formations courtes mensuelles, simulations de phishing pour habituer les équipes à repérer les signes (adresse d’expéditeur suspecte, fautes d’orthographe, demandes urgentes).  
+- **Filtrage des e‑mails** : déployer une passerelle anti‑spam/anti‑phishing qui analyse les pièces jointes et les URLs.  
+- **Authentification forte (MFA)** : même si les identifiants sont compromis, un second facteur bloque l’accès.  
+- **Politiques de vérification** : exiger une confirmation téléphonique ou via un canal officiel pour toute demande de paiement ou de transfert de données sensibles.
+
+---
+
+### 2. Ransomware  
+**Identification**  
+Le ransomware chiffre les fichiers d’un serveur ou d’un poste de travail et réclame une rançon pour les décrypter. Il se propage souvent via des pièces jointes malveillantes, des vulnérabilités non corrigées ou des accès à distance non sécurisés.
+
+**Solutions / prévention**  
+- **Sauvegardes régulières** : copies hors‑ligne ou dans le cloud, testées périodiquement pour garantir la restauration.  
+- **Mise à jour des systèmes** : correctifs de sécurité appliqués rapidement sur OS, applications et firmware.  
+- **Segmentation du réseau** : limiter la propagation en isolant les zones critiques (serveurs de production, bases de données).  
+- **Contrôle des privilèges** : principe du moindre privilège, comptes à droits limités, désactivation des comptes inactifs.  
+- **Solution EDR (Endpoint Detection & Response)** : détection comportementale des activités suspectes et capacité d’isolation immédiate.
+
+---
+
+### 3. Attaques DDoS (Déni de service distribué)  
+**Identification**  
+Une attaque DDoS submerge les serveurs ou les services en ligne de l’entreprise avec un trafic massif provenant de multiples sources, rendant les applications indisponibles pour les utilisateurs légitimes.
+
+**Solutions / prévention**  
+- **Service de mitigation DDoS** : faire appel à un fournisseur (CDN, cloud) qui absorbe et filtre le trafic anormal avant qu’il n’atteigne l’infrastructure.  
+- **Redondance et répartition de charge** : architecture multi‑zone ou multi‑datacenter pour répartir le trafic et éviter un point de rupture.  
+- **Limitation du débit (rate limiting)** : définir des seuils d’accès par IP ou par API afin de bloquer les pics anormaux.  
+- **Surveillance en temps réel** : tableaux de bord qui alertent dès une hausse soudaine du trafic, permettant une réaction rapide.
+
+---
+
+**Conclusion**  
+En combinant formation des utilisateurs, contrôles techniques (MFA, EDR, filtrage) et architectures résilientes (sauvegardes, segmentation, mitigation DDoS), les entreprises peuvent réduire considérablement le risque posé par le phishing, le ransomware et les attaques DDoS.

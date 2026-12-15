@@ -1,0 +1,64 @@
+## Principales menaces informatiques (2024‑2025)
+
+| Catégorie | Description | Exemples notables | Conséquences typiques | Principales mesures de défense |
+|-----------|--------------|-------------------|-----------------------|--------------------------------|
+| **Malware général** (virus, vers, trojans) | Logiciels malveillants qui s’installent sur un système pour le corrompre, le contrôler ou voler des données. | **Emotet** (trojan bancaire), **TrickBot**, **BazarLoader** | Dégradation des performances, vol d’identifiants, création de portes dérobées. | Antimalware à jour, filtrage d’exécutables, principe du moindre privilège, sandboxing. |
+| **Ransomware** | Crypte les fichiers de la victime et exige une rançon pour fournir la clé de déchiffrement. | **LockBit 3.0**, **Hive**, **Clop**, **BlackCat (ALPHV)** | Perte d’accès aux données critiques, interruption d’activité, coûts de récupération et de rançon. | Sauvegardes hors‑ligne régulières, segmentation réseau, mise à jour des correctifs, filtrage des pièces jointes et des macros, formation à la détection de phishing. |
+| **Phishing & Spear‑phishing** | Courriels ou messages qui incitent l’utilisateur à révéler des informations d’identification ou à télécharger du malware. | Campagnes **Microsoft 365** (impersonation d’administrateur), **Business Email Compromise (BEC)** ciblant les CFO. | Vol de comptes, fraude financière, infection par malware. | Authentification multifacteur (MFA), filtres anti‑phishing, simulations de phishing, sensibilisation continue. |
+| **Attaques par déni de service distribué (DDoS)** | Saturation du réseau ou des services d’une cible pour la rendre indisponible. | **Mirai** (IoT botnet), **BlackLotus** (ransomware + DDoS), **Lazarus** (attacks on crypto exchanges). | Interruption de services en ligne, perte de revenus, atteinte à la réputation. | Solutions de mitigation DDoS (scrubbing centres, CDN), capacité d’élasticité, listes noires d’IP, monitoring du trafic. |
+| **Menaces internes (Insider Threat)** | Acteurs légitimes (employés, sous‑traitants) qui abusent de leurs droits d’accès. | Fuites de données chez **Capital One** (ex‑employé), sabotage par un administrateur système. | Vol ou destruction de données sensibles, compromission de la chaîne d’approvisionnement. | Gestion stricte des privilèges (Zero‑Trust), journalisation et analyse comportementale, programmes de sensibilisation et de contrôle des accès. |
+| **Zero‑day / Exploits de vulnérabilités non corrigées** | Attaques exploitant des failles inconnues ou non patchées. | **Log4Shell** (CVE‑2021‑44228), **ProxyLogon** (CVE‑2021‑26855), **PrintNightmare** (CVE‑2021‑34527). | Prise de contrôle à distance, exfiltration de données, déplacement latéral. | Programme de gestion des correctifs rapide, déploiement de solutions de détection d’intrusion (EDR/XDR), sandboxing des fichiers entrants. |
+| **Attaques sur la chaîne d’approvisionnement** | Compromission d’un fournisseur ou d’un composant logiciel pour atteindre les victimes finales. | **SolarWinds Orion** (SUNBURST), **Kaseya VSA** (ransomware), **Log4j** dans de multiples produits. | Propagation massive, accès persistant, perte de confiance. | Vérification de la sécurité des fournisseurs (SBOM, SCA), signatures de code, segmentation des flux de mise à jour, audits de tiers. |
+| **APT (Advanced Persistent Threat)** | Groupes sponsorisés par des États ou des organisations criminelles qui mènent des campagnes ciblées et de longue durée. | **APT29 (Cozy Bear)** contre les institutions gouvernementales, **APT41** (cyber‑espionnage et ransomware), **APT10** (exfiltration de propriété intellectuelle). | Vol de secrets d’État, sabotage industriel, perte stratégique. | Détection comportementale (UEBA), threat hunting, renseignement sur les menaces (CTI), isolation des réseaux critiques. |
+| **Vulnérabilités IoT & OT** | Dispositifs connectés (caméras, capteurs, PLC) mal sécurisés. | Botnets **Mirai**, compromission de **TRITON/Trisis** sur systèmes de sécurité industrielle. | Prise de contrôle d’infrastructures critiques, DDoS, sabotage physique. | Segmentation réseau (air‑gap), authentification forte, mise à jour du firmware, monitoring du trafic IoT. |
+| **Menaces dans le cloud** | Mauvaises configurations, accès non autorisés ou abus de services cloud. | Fuites de données **Capital One** (AWS S3), ransomware **REvil** via Azure, compromission de comptes **GitHub** (supply‑chain). | Exfiltration de données, facturation frauduleuse, perte de contrôle des workloads. | **CSPM** (Cloud Security Posture Management), **IAM** strict (principle of least privilege), chiffrement des données, logs d’audit centralisés. |
+| **Ingénierie sociale avancée** (vishing, smishing, deepfake) | Utilisation de voix, SMS ou médias synthétiques pour tromper les victimes. | Appels de **vishing** imitant le support Microsoft, **deepfake** vidéo demandant un virement bancaire. | Fraude financière, compromission de comptes, diffusion de désinformation. | MFA, vérification de l’identité via canaux multiples, formation à la détection de deepfakes, politiques de validation des paiements. |
+| **Cryptojacking** | Utilisation non autorisée de ressources de calcul pour miner des cryptomonnaies. | Scripts JavaScript injectés dans des sites web, malware **CoinMiner** sur serveurs. | Consommation CPU/GPU élevée, hausse de la facture d’énergie, dégradation des services. | Détection d’anomalies de consommation, filtrage de scripts, EDR, mise à jour des bibliothèques. |
+
+---
+
+### 1. Tendances majeures à surveiller (2024‑2025)
+
+1. **Ransomware-as-a-Service (RaaS)** – Les kits Ransomware sont loués à la minute, rendant la barrière d’entrée très basse.
+2. **Attaques combinées (Ransomware + DDoS + Extorsion de données)** – Les groupes multiplient les vecteurs pour augmenter la pression.
+3. **Exploitation des modèles d’IA** – Phishing généré par IA, deepfake audio/vidéo, et même utilisation de modèles de langage pour automatiser la recherche de vulnérabilités.
+4. **Attaques sur les environnements **Zero‑Trust** mal implémentés** – Les adversaires ciblent les points de confiance mal configurés (ex. mauvaise gestion des certificats).
+5. **Supply‑chain attacks via les **Software Bill of Materials (SBOM)** – Les attaquants compromettent des bibliothèques open‑source très répandues (ex. **event-stream**, **log4j**).
+
+---
+
+### 2. Cadre de réponse rapide (playbook simplifié)
+
+| Étape | Action clé | Outils / Méthodes |
+|------|------------|-------------------|
+| **1. Détection** | Alertes SIEM/XDR sur comportements anormaux (ex. trafic sortant massif, création de fichiers .encrypted). | SIEM (Splunk, Elastic), EDR (CrowdStrike, SentinelOne) |
+| **2. Contention** | Isoler le système compromis (network quarantine), désactiver les comptes compromis. | Isolation via firewall, scripts de désactivation d’AD. |
+| **3. Analyse** | Collecter les artefacts (mémoire, logs), identifier le vecteur d’infection. | Volatility, FTK, analyse de logs CloudTrail. |
+| **4. Éradication** | Supprimer le malware, appliquer les correctifs, réinitialiser les mots de passe. | Outils de nettoyage (Microsoft Defender Offline), patch management. |
+| **5. Rétablissement** | Restaurer à partir de sauvegardes vérifiées, valider l’intégrité. | Sauvegardes immuables (WORM), tests de restauration. |
+| **6. Leçons apprises** | Post‑mortem, mise à jour des politiques, formation ciblée. | Rapport d’incident, mise à jour du playbook, simulations de phishing. |
+
+---
+
+### 3. Ressources utiles (françaises)
+
+| Ressource | Type | Lien |
+|-----------|------|------|
+| **ANSSI – Guide de sécurité** | Documentation officielle | https://www.ssi.gouv.fr/guide |
+| **CERT‑FR** | Alertes et bulletins de vulnérabilité | https://www.cert.ssi.gouv.fr |
+| **Cybermalveillance.gouv.fr** | Assistance aux victimes et fiches pratiques | https://www.cybermalveillance.gouv.fr |
+| **ENISA – Threat Landscape 2024** | Rapport européen (en anglais, mais très complet) | https://www.enisa.europa.eu/publications |
+| **OWASP Top 10** | Principales vulnérabilités d’applications web | https://owasp.org/www-project-top-ten/ |
+
+---
+
+## Conclusion
+
+Les menaces informatiques sont aujourd’hui **multidimensionnelles** : elles combinent techniques classiques (malware, phishing) avec des vecteurs modernes (IA, cloud, supply‑chain). La meilleure défense repose sur :
+
+1. **Prévention** – Gestion rigoureuse des correctifs, configurations sécurisées, MFA, principe du moindre privilège.
+2. **Détection précoce** – Monitoring continu, analyse comportementale, renseignement sur les menaces.
+3. **Réponse structurée** – Playbooks, équipes d’intervention (CSIRT), sauvegardes fiables.
+4. **Sensibilisation** – Formation régulière des utilisateurs, simulations d’attaque.
+
+En adoptant une approche **Zero‑Trust** et en intégrant la **cybersécurité dans le cycle de vie du développement (DevSecOps)**, les organisations peuvent réduire significativement le risque d’être victimes de ces menaces.

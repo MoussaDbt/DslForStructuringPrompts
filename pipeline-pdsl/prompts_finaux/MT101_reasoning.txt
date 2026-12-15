@@ -1,0 +1,4 @@
+Contexte : Course avec un groupe de participants ; on vient de dépasser la personne en deuxième position.  
+Tâche : Indiquer votre position dans la course après avoir dépassé la deuxième personne et préciser la position de cette personne.  
+Raisonnement : Justifier la position obtenue après le dépassement en suivant un raisonnement étape par étape.  
+Répondez uniquement en texte.

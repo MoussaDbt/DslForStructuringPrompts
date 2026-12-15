@@ -1,0 +1,126 @@
+Voici une implémentation simple, claire et robuste d’une fonction **`roman_vers_entier(s)`** qui transforme une chaîne représentant un nombre romain en son équivalent entier.
+
+```python
+def roman_vers_entier(s: str) -> int:
+    """
+    Convertit un nombre romain en entier.
+
+    Paramètres
+    ----------
+    s : str
+        Chaîne contenant le nombre romain (ex. "MCMXCIV").
+
+    Retour
+    ------
+    int
+        Valeur décimale du nombre romain.
+
+    Raises
+    ------
+    ValueError
+        Si la chaîne contient des caractères non valides ou si la
+        notation romaine n’est pas conforme aux règles classiques.
+    """
+
+    # 1️⃣ Table de conversion de base
+    valeurs = {
+        'I': 1,
+        'V': 5,
+        'X': 10,
+        'L': 50,
+        'C': 100,
+        'D': 500,
+        'M': 1000,
+    }
+
+    # 2️⃣ Vérification rapide des caractères autorisés
+    if not s:
+        raise ValueError("La chaîne d’entrée est vide.")
+    s = s.upper()
+    for ch in s:
+        if ch not in valeurs:
+            raise ValueError(f"Caractère romain invalide : '{ch}'")
+
+    # 3️⃣ Parcours de la chaîne de droite à gauche
+    total = 0
+    prev_val = 0
+    for ch in reversed(s):
+        val = valeurs[ch]
+
+        # Si la valeur courante est inférieure à la précédente,
+        # on la soustrait (ex. IV = 5 - 1)
+        if val < prev_val:
+            total -= val
+        else:
+            total += val
+            prev_val = val   # on met à jour la plus grande valeur vue jusqu’ici
+
+    # 4️⃣ Validation de la forme canonique (optionnelle mais recommandée)
+    # On reconstruit le nombre romain à partir du total et on compare.
+    # Si le résultat diffère, la notation fournie n’était pas canonique.
+    if s != entier_vers_roman(total):
+        raise ValueError("Notation romaine non canonique ou mal formée.")
+
+    return total
+
+
+def entier_vers_roman(num: int) -> str:
+    """
+    Convertit un entier (1 ≤ num ≤ 3999) en notation romaine canonique.
+    Cette fonction est uniquement utilisée en interne pour valider
+    la forme du nombre romain fourni à `roman_vers_entier`.
+    """
+    if not (0 < num < 4000):
+        raise ValueError("Le nombre doit être compris entre 1 et 3999.")
+
+    table = [
+        (1000, "M"), (900, "CM"), (500, "D"), (400, "CD"),
+        (100,  "C"), (90,  "XC"), (50,  "L"), (40,  "XL"),
+        (10,   "X"), (9,   "IX"), (5,   "V"), (4,   "IV"),
+        (1,    "I")
+    ]
+
+    result = []
+    for valeur, symbole in table:
+        while num >= valeur:
+            result.append(symbole)
+            num -= valeur
+    return "".join(result)
+```
+
+### Explication du fonctionnement
+
+| Étape | Description |
+|------|--------------|
+| **1️⃣ Table de conversion** | Un dictionnaire `valeurs` associe chaque symbole romain à sa valeur décimale. |
+| **2️⃣ Validation des caractères** | On s’assure que la chaîne n’est pas vide et ne contient que les sept symboles autorisés (`I, V, X, L, C, D, M`). |
+| **3️⃣ Parcours de droite à gauche** | En partant du caractère le plus à droite, on ajoute la valeur courante à `total` sauf si elle est *inférieure* à la valeur précédemment rencontrée (`prev_val`). Dans ce cas, on la soustrait (règle du « soustraction » : IV = 5‑1, IX = 10‑1, etc.). |
+| **4️⃣ Validation de la forme canonique** *(facultatif mais recommandé)* | Après conversion, on reconstruit le nombre romain avec la fonction auxiliaire `entier_vers_roman`. Si la représentation obtenue diffère de l’entrée, cela signifie que l’entrée n’est pas conforme à la notation romaine standard (ex. « IL » pour 49, qui est invalide). On lève alors une `ValueError`. |
+
+### Utilisation
+
+```python
+>>> roman_vers_entier("III")
+3
+>>> roman_vers_entier("IX")
+9
+>>> roman_vers_entier("MCMXCIV")
+1994
+>>> roman_vers_entier("MMXXIII")
+2023
+```
+
+### Gestion des erreurs
+
+```python
+>>> roman_vers_entier("")
+ValueError: La chaîne d’entrée est vide.
+
+>>> roman_vers_entier("ABCD")
+ValueError: Caractère romain invalide : 'A'
+
+>>> roman_vers_entier("IL")          # notation non canonique
+ValueError: Notation romaine non canonique ou mal formée.
+```
+
+> **Remarque** : La fonction `entier_vers_roman` est limitée à la plage traditionnelle `1‑3999`. Si vous avez besoin de gérer des nombres supérieurs (avec, par ex., des barres ou d’autres extensions), il faudra adapter la table de conversion en conséquence.

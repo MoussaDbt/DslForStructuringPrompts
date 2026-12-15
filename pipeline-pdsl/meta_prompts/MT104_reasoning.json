@@ -1,0 +1,17 @@
+{
+    "Task": "Déterminer combien de frères David a.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "David a trois sœurs et chacune d’elles a un frère",
+            "include_items": [],
+            "exclude_items": []
+        },
+        {
+            "type": "ChainOfThought",
+            "reasoning_cue": "Expliquer les liens de parenté pour justifier le nombre obtenu."
+        }
+    ],
+    "Output": "Text"
+}

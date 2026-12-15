@@ -1,0 +1,58 @@
+import json
+import time
+from pathlib import Path
+
+from llm import appeler_llm
+from outils import valeurs_par_defaut
+from template import InstantiateTemplate
+
+NB_ESSAIS = 5
+PAUSE = 3
+
+INSTANCES_EVALUATION_B = ["SecuriteReseau", "RomainVersEntier",
+                          "FrequenceMots", "RecetteVegetarienne", "ResumeArticle"]
+TYPES_LISIBLES = ["Text", "Code", "Document"]
+
+def main():
+    for fichier in sorted(Path("prompts_finaux").glob("*.txt")):
+        nom = fichier.stem
+        if nom not in INSTANCES_EVALUATION_B:
+            continue
+        spec = json.loads((Path("meta_prompts") / f"{nom}.json").read_text(encoding="utf-8"))
+        fichier_valeurs = Path("valeurs") / f"{nom}.json"
+        valeurs = valeurs_par_defaut(spec)
+        if fichier_valeurs.exists():
+            valeurs.update(json.loads(fichier_valeurs.read_text(encoding="utf-8")))
+
+        pieces_jointes = ""
+        for joint in spec.get("Inputs", []):
+            if not isinstance(joint, dict) or not joint.get("path"):
+                continue
+            if joint["type"] not in TYPES_LISIBLES:
+                print(f"Attention : {joint['name']} ({joint['type']}) ne peut pas etre envoye a un modele texte, il est ignore")
+                continue
+            contenu = Path(joint["path"]).read_text(encoding="utf-8")
+            pieces_jointes += (f"\n\n--- Fichier joint : {joint['name']} ---\n"
+                               f"{contenu}\n--- Fin du fichier joint ---")
+
+        prompts = {
+            "structure": InstantiateTemplate(fichier.read_text(encoding="utf-8"), valeurs) + pieces_jointes,
+            "classique": InstantiateTemplate(spec["Task"], valeurs) + pieces_jointes,
+        }
+
+        dossier = Path("reponses") / nom
+        dossier.mkdir(parents=True, exist_ok=True)
+        for version, prompt in prompts.items():
+            (dossier / f"prompt_{version}.txt").write_text(prompt, encoding="utf-8")
+            for essai in range(1, NB_ESSAIS + 1):
+                sortie = dossier / f"{version}_{essai}.txt"
+                if sortie.exists():
+                    continue
+                print(f"{nom} / {version} / essai {essai}...")
+                sortie.write_text(appeler_llm(prompt), encoding="utf-8")
+                time.sleep(PAUSE)
+    print("Toutes les reponses sont dans le dossier reponses/")
+
+
+if __name__ == "__main__":
+    main()

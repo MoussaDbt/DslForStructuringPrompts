@@ -1,0 +1,13 @@
+{
+    "Task": "Identifier le mot qui ne va pas avec les autres.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Mots proposés : pneu, volant, voiture, moteur",
+            "include_items": [],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

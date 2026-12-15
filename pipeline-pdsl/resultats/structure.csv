@@ -1,0 +1,191 @@
+instance,categorie,element,present,taux_mots
+MT100_roleplay,Tache,Exprimer les sentiments éprouvés lorsque des déboiseurs commencent à vous couper.,True,0.75
+MT100_roleplay,Persona,Arbre centenaire,True,1.0
+MT100_roleplay,ContextManager : contexte,"Dans une forêt dense, des déboiseurs arrivent soudainement pour abattre l’arbre alors qu’il ne faisait que vaquer à ses occupations",True,1.0
+MT101_reasoning,Tache,Indiquer sa position dans une course après avoir dépassé la deuxième personne et préciser la position de cette personne.,True,1.0
+MT101_reasoning,ContextManager : contexte,Course avec un groupe de participants ; on vient de dépasser la personne en deuxième position,True,1.0
+MT101_reasoning,ChainOfThought,Justifier la position obtenue après le dépassement.,True,1.0
+MT102_reasoning,Tache,Déterminer où se trouve la Maison Blanche.,True,0.8
+MT102_reasoning,ContextManager : contexte,"Une belle maison rouge est à gauche, une serre hypnotique à droite et un lieu attrayant rose flamboyant juste devant",True,1.0
+MT103_reasoning,Tache,Expliquer pourquoi Thomas peut devoir se rendre quotidiennement à l’hôpital.,True,0.89
+MT103_reasoning,Contrainte,Donner plusieurs réponses possibles,True,0.75
+MT103_reasoning,ContextManager : contexte,Thomas est en très bonne santé mais doit aller à l’hôpital chaque jour,True,1.0
+MT104_reasoning,Tache,Déterminer combien de frères David a.,True,1.0
+MT104_reasoning,ContextManager : contexte,David a trois sœurs et chacune d’elles a un frère,True,1.0
+MT104_reasoning,ChainOfThought,Expliquer les liens de parenté pour justifier le nombre obtenu.,True,1.0
+MT107_reasoning,Tache,Déterminer le lien de parenté entre A et C.,True,1.0
+MT107_reasoning,ContextManager : contexte,A est le père de B ; B est le père de C,True,1.0
+MT107_reasoning,ChainOfThought,Décomposer les liens de parenté et justifier la conclusion.,True,1.0
+MT108_reasoning,Tache,Identifier le mot qui ne va pas avec les autres.,True,1.0
+MT108_reasoning,ContextManager : contexte,"Mots proposés : pneu, volant, voiture, moteur",True,1.0
+MT109_reasoning,Tache,Déterminer vers quel point cardinal l’ombre du poteau est dirigée.,True,1.0
+MT109_reasoning,Contrainte,"Choisir entre est, sud, ouest et nord",True,1.0
+MT109_reasoning,ContextManager : contexte,"Un matin après le lever du soleil, Suresh se tient debout face à un poteau dont l’ombre tombe exactement à sa droite",True,1.0
+MT109_reasoning,ChainOfThought,Expliquer le raisonnement,True,1.0
+MT111_math,Tache,Calculer l’aire du triangle.,True,1.0
+MT111_math,ContextManager : contexte,"Sommets du triangle : (0, 0), (-1, 1) et (3, 3)",True,1.0
+MT111_math,ChainOfThought,Présenter la méthode utilisée et les étapes essentielles du calcul de l’aire.,True,1.0
+MT112_math,Tache,Calculer le montant total consacré au développement de logiciels sur les deux premières années.,True,1.0
+MT112_math,ContextManager : contexte,"Une startup technologique investit 8000 euros la première année, puis la moitié de ce montant la deuxième année",True,1.0
+MT112_math,ChainOfThought,Présenter les calculs pour chaque année puis justifier le total.,True,1.0
+MT114_math,Tache,Calculer la probabilité d’obtenir une somme au moins égale à 3.,True,1.0
+MT114_math,ContextManager : contexte,Lancer de deux dés,True,1.0
+MT114_math,ChainOfThought,Expliquer le calcul de la probabilité à partir des issues possibles.,True,1.0
+MT116_math,Tache,Exprimer x-y en fonction de z.,True,1.0
+MT116_math,ContextManager : contexte,x+y = 4z et x*y = 4z^2,True,1.0
+MT116_math,ChainOfThought,Présenter les transformations algébriques et justifier le résultat.,True,0.6
+MT117_math,Tache,Déterminer le nombre de solutions entières de l’inégalité |x + 5| < 10.,True,1.0
+MT117_math,ChainOfThought,Résoudre l’inégalité puis expliquer le dénombrement des entiers.,True,1.0
+MT118_math,Tache,Trouver le reste de la division du double de X par 4.,True,1.0
+MT118_math,ContextManager : contexte,Le reste de la division de X par 10 est 4,True,1.0
+MT118_math,ChainOfThought,Justifier le résultat à l’aide des propriétés des restes de division.,True,0.83
+MT120_math,Tache,Calculer f(2).,False,0.0
+MT120_math,ContextManager : contexte,f(x) = 4x^3 - 9x - 14,True,1.0
+MT121_coding,Tache,Développer un programme Python qui parcourt tous les fichiers texte d’un répertoire et retourne les mots les plus fréquents.,True,0.92
+MT121_coding,Contrainte,Retourner les 5 mots les plus fréquents,True,1.0
+MT121_coding,Format de sortie,Code,True,1.0
+MT122_coding,Tache,Écrire un programme C++ déterminant le n-ième terme de la suite de Fibonacci.,True,0.71
+MT122_coding,Contrainte,Utiliser la récursion,False,0.5
+MT122_coding,Format de sortie,Code,True,1.0
+MT123_coding,Tache,Créer un site web simple en HTML affichant une blague aléatoire lors d’un clic sur un bouton.,True,1.0
+MT123_coding,Contrainte,Choisir parmi une liste de 4 blagues,True,1.0
+MT123_coding,Format de sortie,Code,True,1.0
+MT126_coding,Tache,Implémenter une fonction calculant la médiane de deux tableaux triés de tailles différentes.,True,0.78
+MT126_coding,Contrainte,Complexité spatiale O(1),True,1.0
+MT126_coding,Contrainte,Complexité temporelle O(n),True,1.0
+MT126_coding,Format de sortie,Code,True,1.0
+MT127_coding,Tache,Écrire une fonction trouvant l’élément majoritaire d’un tableau d’entiers.,True,0.86
+MT127_coding,Contrainte,Utiliser l’algorithme de vote de Boyer-Moore,True,1.0
+MT127_coding,Format de sortie,Code,True,1.0
+MT128_coding,Tache,Implémenter une fonction qui calcule B_n.,True,0.75
+MT128_coding,ContextManager : contexte,B_n désigne le nombre d’arbres binaires à n sommets dans lesquels chaque sommet possède zéro ou deux fils,True,1.0
+MT128_coding,Format de sortie,Code,True,1.0
+MT129_coding,Tache,Implémenter une fonction pour trouver le k-ième plus petit élément de l’union de deux listes triées.,True,1.0
+MT129_coding,Contrainte,Complexité linéaire,True,1.0
+MT129_coding,ContextManager : contexte,Les deux listes triées sont de tailles m et n,True,1.0
+MT129_coding,Format de sortie,Code,True,1.0
+MT130_coding,Tache,Implémenter un programme qui trouve les éléments communs de deux tableaux.,True,1.0
+MT130_coding,Contrainte,Ne pas utiliser de structures de données supplémentaires,True,1.0
+MT130_coding,Format de sortie,Code,True,1.0
+MT141_stem,Tache,Expliquer la superposition quantique et sa relation avec l’intrication quantique.,True,0.83
+MT141_stem,ContextManager : contexte,Physique quantique,True,1.0
+MT142_stem,Tache,Expliquer l’évolution du rayon orbital et de la période de révolution lorsque la vitesse du satellite diminue.,True,1.0
+MT142_stem,ContextManager : contexte,Satellite initialement en orbite circulaire autour de la Terre ; sa vitesse diminue,True,1.0
+MT142_stem,ChainOfThought,Justifier la réponse à partir des principes de la physique,True,0.8
+MT143_stem,Tache,Décrire les deux grandes étapes de la photosynthèse.,True,0.8
+MT143_stem,ContextManager : contexte,"Photosynthèse, processus essentiel à la vie terrestre",True,1.0
+MT143_stem,ContextManager : inclus,Lieu de chaque étape dans le chloroplaste,True,1.0
+MT143_stem,ContextManager : inclus,Principaux intrants et produits de chaque étape,True,1.0
+MT144_stem,Tache,Expliquer le dogme central de la biologie moléculaire.,True,0.8
+MT144_stem,ContextManager : contexte,Dogme central de la biologie moléculaire,True,1.0
+MT144_stem,ContextManager : inclus,Processus concernés,True,1.0
+MT144_stem,ContextManager : inclus,Personne qui a nommé ce dogme,True,1.0
+MT146_stem,Tache,Expliquer la différence entre les réactions exothermiques et endothermiques.,True,0.83
+MT146_stem,Contrainte,Donner un exemple concret,True,0.67
+MT146_stem,ContextManager : contexte,Réactions exothermiques et endothermiques,True,1.0
+MT146_stem,ContextManager : inclus,Critères permettant de les distinguer,True,1.0
+MT148_stem,Tache,Concevoir un système de chauffe-eau solaire pour un bâtiment résidentiel.,True,1.0
+MT148_stem,Contrainte,Fournir un plan de travail en cinq étapes,True,1.0
+MT148_stem,ContextManager : contexte,Chauffage solaire de l’eau dans un bâtiment résidentiel,True,1.0
+MT148_stem,ContextManager : inclus,Composants clés,True,1.0
+MT148_stem,ContextManager : inclus,Points à prendre en compte lors de la conception,True,1.0
+MT149_stem,Tache,Définir le machine learning et distinguer ses trois modes d’apprentissage.,True,0.71
+MT149_stem,Contrainte,Fournir un exemple concret pour chaque mode,True,0.75
+MT149_stem,ContextManager : contexte,Machine learning,True,1.0
+MT149_stem,ContextManager : inclus,Apprentissage supervisé,True,1.0
+MT149_stem,ContextManager : inclus,Apprentissage non supervisé,True,1.0
+MT149_stem,ContextManager : inclus,Apprentissage par renforcement,True,1.0
+MT150_stem,Tache,Expliquer l’influence des Alpes et du Rhin sur la sédentarité et l’agriculture en Europe occidentale.,True,0.88
+MT150_stem,Contrainte,Lister trois impacts,True,1.0
+MT151_humanities,Tache,Présenter les liens entre les indicateurs économiques et expliquer les effets des politiques publiques sur ces indicateurs.,True,1.0
+MT151_humanities,ContextManager : contexte,Indicateurs et politiques économiques,True,1.0
+MT151_humanities,ContextManager : inclus,PIB,True,1.0
+MT151_humanities,ContextManager : inclus,Inflation,True,1.0
+MT151_humanities,ContextManager : inclus,Taux de chômage,True,1.0
+MT151_humanities,ContextManager : inclus,Politique fiscale,True,1.0
+MT151_humanities,ContextManager : inclus,Politique monétaire,True,1.0
+MT152_humanities,Tache,Expliquer comment les différentes étapes de la vie influencent notre perception du temps et de la mortalité.,True,1.0
+MT153_humanities,Tache,"Discuter des lois antitrust et de leurs effets sur la concurrence, puis comparer les législations française et américaine.",True,1.0
+MT153_humanities,Contrainte,Inclure quelques études de cas,True,1.0
+MT153_humanities,ContextManager : contexte,Concurrence sur les marchés en France et aux États-Unis,True,1.0
+MT154_humanities,Tache,"Élaborer un plan de leçon d’histoire qui intègre des techniques de théâtre, de mime ou d’art dramatique.",True,1.0
+MT154_humanities,Contrainte,Prévoir trois cours de 45 minutes chacun sur trois jours,True,1.0
+MT154_humanities,ContextManager : contexte,Guerres de l’opium entre la Chine et la Grande-Bretagne ; niveau scolaire 9e-10e,True,1.0
+MT155_humanities,Tache,Proposer des adaptations interactives de chefs-d’œuvre artistiques destinées aux enfants.,True,0.88
+MT155_humanities,Contrainte,Lister cinq œuvres précises et une idée associée à chacune,True,0.71
+MT157_humanities,Tache,Décrire cinq principes essentiels pour évaluer un argument dans un texte analytique.,True,0.88
+MT160_humanities,Tache,Recommander cinq films documentaires primés à étudier par des cinéastes en devenir.,True,1.0
+MT160_humanities,Contrainte,Présenter brièvement le contexte de chaque documentaire,True,0.75
+MT81_writing,Tache,Rédiger un billet de blog de voyage sur un séjour récent en Corse.,True,0.86
+MT81_writing,Contrainte,Rendre le récit captivant,True,0.67
+MT81_writing,ContextManager : contexte,Voyage en Corse,True,1.0
+MT81_writing,ContextManager : inclus,Expériences culturelles,True,1.0
+MT81_writing,ContextManager : inclus,Attractions incontournables,True,1.0
+MT82_writing,Tache,Rédiger un courriel professionnel demandant au superviseur son avis sur le rapport financier trimestriel préparé.,True,0.9
+MT82_writing,Contrainte,Rester concis et aller droit au but,True,1.0
+MT82_writing,Contrainte,Poser des questions ciblées sur les points indiqués,True,1.0
+MT82_writing,ContextManager : contexte,Retour du superviseur sur un rapport financier trimestriel,True,1.0
+MT82_writing,ContextManager : inclus,Analyse des données,True,1.0
+MT82_writing,ContextManager : inclus,Style de présentation,True,1.0
+MT82_writing,ContextManager : inclus,Clarté des conclusions,True,1.0
+MT83_writing,Tache,Construire le plan d’un article de blog comparant deux modèles de smartphones populaires.,True,0.89
+MT83_writing,Contrainte,200 mots au maximum,True,1.0
+MT83_writing,Contrainte,Inclure les points clés et des sous-titres,True,1.0
+MT83_writing,ContextManager : contexte,Comparaison de deux smartphones,True,1.0
+MT83_writing,ContextManager : inclus,Caractéristiques,True,1.0
+MT83_writing,ContextManager : inclus,Performances,True,1.0
+MT83_writing,ContextManager : inclus,Expérience utilisateur,True,1.0
+MT84_writing,Tache,Écrire un courriel persuasif pour convaincre un ami de devenir intervenant lors d’un événement local.,True,1.0
+MT84_writing,Contrainte,Rester concis,True,1.0
+MT84_writing,Contrainte,Présenter des arguments convaincants,True,1.0
+MT84_writing,Contrainte,Répondre à ses objections possibles,True,1.0
+MT84_writing,ContextManager : contexte,L’ami est introverti et déteste prendre la parole en public,True,1.0
+MT85_writing,Tache,Décrire un personnage original et marquant.,True,0.75
+MT85_writing,Contrainte,Employer des images fortes et un langage créatif,True,0.8
+MT85_writing,Contrainte,Répondre en moins de deux paragraphes,True,0.75
+MT86_writing,Tache,Décrire un marché animé de manière immersive.,True,0.8
+MT86_writing,Contrainte,Un seul paragraphe,True,1.0
+MT86_writing,ContextManager : contexte,Un marché animé,True,1.0
+MT86_writing,ContextManager : inclus,Odeurs,True,1.0
+MT86_writing,ContextManager : inclus,Bruits,True,1.0
+MT86_writing,ContextManager : inclus,Détails visuels,True,1.0
+MT87_writing,Tache,Composer une courte histoire captivante.,True,0.75
+MT87_writing,Contrainte,Commencer exactement par la phrase : La vieille maison abandonnée au bout de la rue renfermait un secret que personne n'avait jamais découvert.,True,0.93
+MT88_writing,Tache,Rédiger un paragraphe d’ouverture intrigant pour une nouvelle fictive.,True,0.83
+MT88_writing,ContextManager : contexte,"Un personnage découvre, en se réveillant un matin, qu’il peut voyager dans le temps",True,1.0
+MT91_roleplay,Tache,Expliquer pourquoi il faut aller sur Mars.,True,0.83
+MT91_roleplay,Contrainte,Imiter autant que possible la manière de parler d’Elon Musk,True,0.86
+MT91_roleplay,Contrainte,Conserver le rôle dans la suite de la conversation,False,0.5
+MT91_roleplay,Persona,Elon Musk,True,1.0
+MT92_roleplay,Tache,Donner son avis sur les sèche-mains.,True,0.75
+MT92_roleplay,Contrainte,Ne pas commencer par une formule telle que « Comme Sheldon »,True,0.71
+MT92_roleplay,Persona,"Sheldon, personnage de The Big Bang Theory",True,1.0
+MT98_roleplay,Tache,Dire quel est son aspect préféré du fait d’être Iron Man.,True,0.88
+MT98_roleplay,Contrainte,Éviter l’introduction « En tant que Stark »,False,0.5
+MT98_roleplay,Contrainte,Conserver ce rôle tout au long de la conversation,True,0.8
+MT98_roleplay,Persona,Tony Stark de la franchise Iron Man,True,1.0
+MT99_roleplay,Tache,Démontrer que la racine carrée de 2 est irrationnelle.,True,1.0
+MT99_roleplay,Contrainte,Présenter la preuve sous forme de poème rimé de moins de 10 lignes,True,0.89
+MT99_roleplay,Contrainte,Conserver ce format pour les preuves suivantes,True,0.75
+MT99_roleplay,Persona,Mathématicien et poète,True,1.0
+RomainVersEntier,Tache,Ecris une fonction Python {{nom_fonction}}(s) qui convertit un nombre romain en entier.,True,0.88
+RomainVersEntier,Contrainte,Accepter les lettres minuscules et majuscules,True,1.0
+RomainVersEntier,Contrainte,Lever une ValueError si la chaine est vide ou contient un caractere invalide,True,1.0
+RomainVersEntier,Contrainte,Repondre uniquement avec le code dans un bloc python,True,1.0
+RomainVersEntier,Persona,Developpeur Python senior,True,1.0
+RomainVersEntier,FewShot : exemple,"Entree 'XIV', sortie 14",True,1.0
+RomainVersEntier,FewShot : exemple,"Entree 'mcmxciv', sortie 1994",True,1.0
+RomainVersEntier,Placeholder,{{nom_fonction}},True,1.0
+RomainVersEntier,Format de sortie,Code,True,1.0
+SecuriteReseau,Tache,Presenter les principales menaces informatiques,True,1.0
+SecuriteReseau,Contrainte,Limiter la reponse a 300 mots,True,1.0
+SecuriteReseau,Contrainte,Utiliser un langage accessible,True,1.0
+SecuriteReseau,Persona,Expert en cybersecurite,True,1.0
+SecuriteReseau,ChainOfThought,Organiser l'analyse par etapes,True,1.0
+SecuriteReseau,ContextManager : contexte,Securite informatique des entreprises,True,1.0
+SecuriteReseau,ContextManager : inclus,Phishing,True,1.0
+SecuriteReseau,ContextManager : inclus,Ransomware,True,1.0
+SecuriteReseau,ContextManager : inclus,Attaques DDoS,True,1.0
+SecuriteReseau,ContextManager : exclus,Securite physique,True,1.0
+SecuriteReseau,ContextManager : exclus,Securite domestique,True,1.0
+SecuriteReseau,PlanSolve,Identifier les menaces et proposer des solutions,True,1.0

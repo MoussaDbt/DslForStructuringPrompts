@@ -1,0 +1,13 @@
+{
+    "Task": "Donner son avis sur les sèche-mains.",
+    "Constraints": [
+        "Ne pas commencer par une formule telle que « Comme Sheldon »"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "Persona",
+            "role": "Sheldon, personnage de The Big Bang Theory"
+        }
+    ],
+    "Output": "Text"
+}

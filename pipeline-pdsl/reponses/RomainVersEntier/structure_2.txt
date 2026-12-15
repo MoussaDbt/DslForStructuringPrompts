@@ -1,0 +1,54 @@
+```python
+def roman_vers_entier(s: str) -> int:
+    """
+    Convertit un nombre romain (majuscules ou minuscules) en entier.
+
+    Parameters
+    ----------
+    s : str
+        Chaîne contenant le nombre romain.
+
+    Returns
+    -------
+    int
+        Valeur décimale du nombre romain.
+
+    Raises
+    ------
+    ValueError
+        Si la chaîne est vide ou contient des caractères non romains.
+    """
+    if not s:
+        raise ValueError("La chaîne d'entrée est vide.")
+
+    # Normalisation en majuscules
+    s = s.upper()
+
+    # Table de conversion de base
+    valeurs = {
+        "I": 1,
+        "V": 5,
+        "X": 10,
+        "L": 50,
+        "C": 100,
+        "D": 500,
+        "M": 1000,
+    }
+
+    # Vérification des caractères
+    if any(ch not in valeurs for ch in s):
+        raise ValueError("Caractère invalide dans la chaîne romaine.")
+
+    total = 0
+    prev = 0
+    for ch in reversed(s):
+        val = valeurs[ch]
+        # Si la valeur courante est inférieure à la précédente, on soustrait,
+        # sinon on ajoute.
+        if val < prev:
+            total -= val
+        else:
+            total += val
+            prev = val
+    return total
+```

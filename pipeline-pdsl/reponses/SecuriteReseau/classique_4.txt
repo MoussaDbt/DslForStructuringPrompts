@@ -1,0 +1,79 @@
+## Principales menaces informatiques (2024‑2025)
+
+| Menace | Description | Vecteurs d’attaque courants | Conséquences typiques | Moyens de prévention clés |
+|--------|-------------|----------------------------|-----------------------|---------------------------|
+| **Malware (logiciels malveillants)** | Programme conçu pour s’exécuter à l’insu de l’utilisateur et réaliser des actions indésirables (vol, sabotage, espionnage). | - Pièces jointes d’e‑mail <br> - Sites web compromis <br> - Téléchargements non vérifiés <br> - Supports amovibles | - Vol de données <br> - Dégradation des performances <br> - Installation de portes dérobées | - Antivirus/EDR à jour <br> - Whitelisting des applications <br> - Analyse comportementale |
+| **Ransomware** | Variante du malware qui chiffre les fichiers de la victime et réclame une rançon pour la clé de déchiffrement. | - Phishing avec pièces jointes ou liens <br> - Exploitation de vulnérabilités non corrigées (ex. SMB, Exchange) <br> - Accès à distance compromis (RDP, VPN) | - Perte d’accès aux données critiques <br> - Interruption d’activité <br> - Coûts de récupération (ransom, restauration) | - Sauvegardes hors‑ligne et testées <br> - Patch management rigoureux <br> - Segmentation réseau <br> - Authentification multi‑facteurs (MFA) |
+| **Phishing & Spear‑phishing** | Technique d’ingénierie sociale visant à tromper la cible pour qu’elle divulgue des informations d’identification ou exécute une action malveillante. | - Courriels frauduleux <br> - SMS (smishing) <br> - Messagerie instantanée (vishing, social media) | - Compromission de comptes <br> - Vol d’identifiants, de cartes bancaires <br> - Installation de malware | - Sensibilisation régulière des utilisateurs <br> - Filtrage anti‑phishing (DMARC, SPF, DKIM) <br> - MFA sur les comptes critiques |
+| **Attaques par déni de service distribué (DDoS)** | Saturation d’une cible (site web, API, service) avec un volume massif de trafic afin de la rendre indisponible. | - Botnets (IoT, serveurs compromis) <br> - Réseaux de réflexion/amplification (DNS, NTP) | - Interruption de service <br> - Perte de revenus et de réputation <br> - Coûts de mitigation | - Solutions de scrubbing / CDN anti‑DDoS <br> - Limitation du débit (rate‑limiting) <br> - Redondance d’infrastructure |
+| **Exploits de vulnérabilités (Zero‑day, CVE non patchées)** | Utilisation de failles logicielles inconnues ou non corrigées pour exécuter du code à distance ou obtenir des privilèges élevés. | - Exploits dans les navigateurs, plugins, serveurs <br> - Chaînes d’approvisionnement (ex. bibliothèques open‑source) | - Prise de contrôle du système <br> - Installation de backdoors <br> - Escalade de privilèges | - Gestion centralisée des correctifs (Patch Management) <br> - Déploiement de solutions de prévention d’intrusion (IPS) <br> - Utilisation de systèmes d’exploitation et d’applications à jour |
+| **Attaques de la chaîne d’approvisionnement** | Compromission d’un composant tiers (logiciel, service cloud, matériel) qui est ensuite diffusé aux clients. | - Bibliothèques open‑source (ex. SolarWinds, Log4j) <br> - Services SaaS <br> - Firmware de matériel | - Propagation massive de malware <br> - Perte de confiance dans les fournisseurs <br> - Impacts à long terme | - Vérification de l’intégrité du code (SBOM, signatures numériques) <br> - Audits de sécurité des fournisseurs <br> - Surveillance des comportements anormaux post‑déploiement |
+| **Menaces internes (Insider Threat)** | Action malveillante ou négligente d’un employé, d’un sous‑traitant ou d’un tiers ayant un accès légitime. | - Vol de données par un collaborateur <br> - Utilisation abusive de privilèges administratifs <br> - Erreurs de configuration | - Fuite de données sensibles <br> - Sabotage de systèmes <br> - Non‑conformité réglementaire | - Principe du moindre privilège (PoLP) <br> - Journalisation et analyse des activités (UEBA) <br> - Programmes de sensibilisation et de contrôle d’accès |
+| **Advanced Persistent Threats (APT)** | Campagnes ciblées, souvent sponsorisées par des États, visant à infiltrer durablement un réseau pour espionner ou préparer des actions futures. | - Phishing ciblé <br> - Exploits zero‑day <br> - Mouvement latéral via outils légitimes (Living off the Land) | - Vol de propriété intellectuelle <br> - Surveillance prolongée <br> - Compromission de systèmes critiques | - Détection d’anomalies (SIEM, EDR) <br> - Segmentation stricte du réseau <br> - Red Team/Blue Team exercices réguliers |
+| **Ingénierie sociale (beyond phishing)** | Manipulation psychologique pour obtenir des actions ou des informations (ex. prétexte téléphonique, visite physique). | - Vishing (appels téléphoniques) <br> - Baiting (distributeur de clés USB piégées) <br> - Tailgating (suivre une personne autorisée dans un bâtiment) | - Accès physique à des zones sécurisées <br> - Installation de dispositifs d’écoute <br> - Vol de mots de passe ou de badges | - Politiques de contrôle d’accès physique <br> - Formation à la reconnaissance des tentatives <br> - MFA pour les accès critiques |
+| **Cryptojacking** | Utilisation non autorisée de la puissance de calcul d’un système pour miner des cryptomonnaies. | - Scripts injectés sur des sites web <br> - Malware installé via phishing <br> - Exploits de conteneurs ou de serveurs cloud | - Consommation excessive d’énergie <br> - Dégradation des performances <br> - Risque de surchauffe et de panne matérielle | - Scanners de code malveillant côté serveur <br> - Limitation des ressources dans les environnements cloud (quotas) <br> - Solutions de détection de comportements anormaux CPU/GPU |
+| **Attaques sur les IoT et les appareils industriels (OT)** | Compromission de dispositifs connectés (caméras, capteurs, PLC) pour perturber des processus ou espionner. | - Exploits de firmware non patché <br> - Mots de passe par défaut <br> - Réseaux Wi‑Fi non sécurisés | - Arrêt de production <br> - Manipulation de données de capteurs <br> - Risques de sécurité physique | - Segmentation réseau (IT/OT) <br> - Gestion des identités et mots de passe forts <br> - Mise à jour du firmware et surveillance de l’intégrité |
+
+---
+
+### 1. Tendances à surveiller en 2024‑2025
+| Tendance | Pourquoi c’est important |
+|----------|---------------------------|
+| **Ransomware-as-a-Service (RaaS)** | Les cybercriminels offrent des kits de ransomware prêts à l’emploi, ce qui augmente le volume d’attaques même parmi les acteurs peu techniques. |
+| **Deepfake & Social Engineering automatisée** | L’utilisation d’IA pour créer des voix ou des vidéos réalistes facilite le vishing et le spear‑phishing ciblé. |
+| **Attaques sur les environnements cloud hybrides** | La complexité des architectures multi‑cloud crée des surfaces d’attaque mal protégées (ex. mauvaises configurations IAM). |
+| **Exploitation des modèles d’IA (prompt injection, model poisoning)** | Les services IA intégrés dans les workflows d’entreprise deviennent des vecteurs d’injection de code ou de fuite de données. |
+| **Supply‑chain attacks via les dépendances open‑source** | La popularité des bibliothèques tierces augmente le risque de compromission massive (ex. attaques de type “dependency confusion”). |
+
+---
+
+### 2. Cadre de réponse (Playbook) simplifié
+
+1. **Détection**  
+   - SIEM/EDR : alertes sur comportements anormaux (ex. création massive de fichiers, connexion hors‑heures).  
+   - Monitoring réseau : flux DNS inhabituels, trafic sortant vers des IP malveillantes.  
+
+2. **Contention**  
+   - Isolation du système affecté (segmentation réseau, désactivation du compte).  
+   - Blocage des IP/URL malveillantes via firewall/UTM.  
+
+3. **Eradication**  
+   - Suppression du malware (scan complet, restauration d’images).  
+   - Application de correctifs manquants.  
+
+4. **Récupération**  
+   - Restauration à partir de sauvegardes vérifiées.  
+   - Tests de validation fonctionnelle avant remise en production.  
+
+5. **Leçons apprises**  
+   - Post‑mortem : analyse des causes racines (CFA).  
+   - Mise à jour des politiques, amélioration des contrôles (ex. MFA, segmentation).  
+
+---
+
+### 3. Bonnes pratiques de base à implémenter immédiatement
+
+| Domaine | Action concrète |
+|--------|-----------------|
+| **Gestion des identités** | MFA obligatoire sur tous les accès privilégiés ; mots de passe longs et uniques ; revue trimestrielle des droits. |
+| **Patch Management** | Calendrier automatisé de correctifs ; priorité aux vulnérabilités critiques (CVSS ≥ 9). |
+| **Sauvegarde** | 3‑2‑1 : trois copies, deux supports différents, une copie hors‑site ou cloud immuable. |
+| **Formation** | Sessions de sensibilisation mensuelles + simulations de phishing. |
+| **Segmentation** | VLAN/Zero‑Trust ; contrôle d’accès basé sur le moindre privilège. |
+| **Surveillance** | SIEM avec corrélation d’événements ; alertes en temps réel sur activité suspecte. |
+| **Plan de réponse** | Playbooks documentés, exercices de tabletop chaque semestre. |
+| **Gestion des tiers** | Contrats de sécurité, audits de conformité, SBOM pour les logiciels utilisés. |
+
+---
+
+## Conclusion
+
+Les menaces informatiques évoluent rapidement, mais les catégories fondamentales (malware, ransomware, phishing, DDoS, vulnérabilités, menaces internes, APT, etc.) restent les piliers sur lesquels bâtir une stratégie de défense. En combinant :
+
+* **Prévention** (patching, MFA, formation)  
+* **Détection** (SIEM/EDR, monitoring réseau)  
+* **Réponse** (playbooks, isolation, restauration)  
+
+et en restant attentif aux nouvelles tendances (RaaS, deepfake, IA‑driven attacks, supply‑chain), les organisations peuvent réduire significativement le risque d’incident et limiter l’impact lorsqu’un incident survient.  
+
+N’hésitez pas à adapter ce panorama à votre secteur d’activité et à vos exigences réglementaires (RGPD, NIS2, PCI‑DSS, etc.) pour obtenir une posture de cybersécurité robuste et résiliente.

@@ -1,0 +1,13 @@
+{
+    "Task": "Expliquer la superposition quantique et sa relation avec l’intrication quantique.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Physique quantique",
+            "include_items": [],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

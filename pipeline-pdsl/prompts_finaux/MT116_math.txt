@@ -1,0 +1,5 @@
+Contexte : x+y = 4z et x*y = 4z^2.
+
+Tâche : Exprimer x‑y en fonction de z.
+
+Veuillez raisonner étape par étape, en présentant les transformations algébriques et en justifiant le résultat. Répondez uniquement en texte.

@@ -1,0 +1,4 @@
+Vous devez discuter des lois antitrust et de leurs effets sur la concurrence, puis comparer les législations française et américaine.  
+Contexte : Concurrence sur les marchés en France et aux États-Unis (limitez votre réponse à ce contexte).  
+Contraintes : inclure quelques études de cas.  
+Format de sortie : texte libre.

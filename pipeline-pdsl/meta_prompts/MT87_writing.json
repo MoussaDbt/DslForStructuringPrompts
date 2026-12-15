@@ -1,0 +1,8 @@
+{
+    "Task": "Composer une courte histoire captivante.",
+    "Constraints": [
+        "Commencer exactement par la phrase : La vieille maison abandonnée au bout de la rue renfermait un secret que personne n'avait jamais découvert."
+    ],
+    "PromptTechniques": [],
+    "Output": "Text"
+}

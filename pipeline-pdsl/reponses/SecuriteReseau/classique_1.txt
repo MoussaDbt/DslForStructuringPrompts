@@ -1,0 +1,88 @@
+**Les principales menaces informatiques – Vue d’ensemble (2024)**  
+
+| Catégorie | Description concise | Exemples notables | Conséquences typiques | Moyens de défense clés |
+|-----------|----------------------|-------------------|-----------------------|------------------------|
+| **Malware (logiciels malveillants)** | Programme conçu pour s’exécuter à l’insu de l’utilisateur et compromettre la confidentialité, l’intégrité ou la disponibilité des systèmes. | • **Ransomware** : LockBit, Conti, Hive <br>• **Trojan** : Emotet, TrickBot <br>• **Spyware/Keylogger** : Agent Tesla <br>• **Worm** : WannaCry (2017) | Chiffrement ou vol de données, perte de productivité, frais de rançon, atteinte à la réputation. | Antimalware à jour, segmentation réseau, sauvegardes hors‑ligne, principe du moindre privilège, filtrage des pièces jointes. |
+| **Phishing & Ingénierie sociale** | Tentatives d’obtenir des informations d’identification ou d’inciter l’utilisateur à exécuter une action malveillante via des messages trompeurs. | • Courriels de **phishing** (Microsoft, Google, banques) <br>• **Spear‑phishing** ciblée (ex. : attaque contre le ministère de la Défense néerlandais, 2023) <br>• **Smishing** (SMS) <br>• **Vishing** (appels téléphoniques) | Vol d’identifiants, accès non autorisé aux systèmes, diffusion de malware, compromission de comptes cloud. | Formation continue des utilisateurs, DMARC/DKIM/SPF, filtres anti‑phishing, authentification multi‑facteurs (MFA). |
+| **Attaques par déni de service distribué (DDoS)** | Saturation d’un service ou d’une infrastructure réseau avec un trafic massif pour le rendre indisponible. | • **Mirai** (IoT botnet, 2016) <br>• **BlackEnergy** (ciblant le secteur énergétique ukrainien) <br>• **Attaques DDoS extorsives** via services “ransom‑DDoS”. | Interruption de services en ligne, perte de revenus, impact sur la confiance des clients. | Scrubbing centers, CDN avec protection DDoS, listes noires d’IP, limitation du débit, architecture résiliente (multi‑zone). |
+| **Exploits de vulnérabilités (Zero‑Day & CVE)** | Exploitation d’une faille logicielle non encore corrigée ou récemment publiée. | • **Log4Shell** (CVE‑2021‑44228) <br>• **PrintNightmare** (CVE‑2021‑34527) <br>• **ProxyLogon** (Exchange, 2021) | Prise de contrôle du serveur, exfiltration de données, déplacement latéral, installation de backdoors. | Gestion de correctifs (patch management) rapide, programmes de bug‑bounty, systèmes de détection d’intrusion (IDS/IPS), sandboxing des exécutables. |
+| **Attaques de la chaîne d’approvisionnement** | Compromission d’un composant ou d’un service tiers utilisé par l’organisation cible. | • **SolarWinds Orion** (2020) <br>• **Kaseya VSA** (ransomware, 2021) <br>• **Code signing compromise** (ex. : mise à jour falsifiée d’un SDK). | Propagation à grande échelle, accès persistant, difficulté de détection. | Évaluation de la sécurité des fournisseurs, signatures numériques, segmentation, surveillance des flux de mise à jour. |
+| **Menaces internes (Insider Threats)** | Acteurs légitimes (employés, sous‑traitants) qui abusent de leurs droits d’accès. | • Vol de données par un administrateur système <br>• Sabotage (ex. : effacement de bases de données) <br>• Négligence (ex. : utilisation de mots de passe faibles). | Fuite d’informations sensibles, perte de confiance, coûts de remédiation élevés. | Contrôle d’accès basé sur les rôles (RBAC), journalisation et analyse comportementale (UEBA), formation à la sensibilisation, séparation des fonctions. |
+| **Attaques sur le cloud** | Exploitation de mauvaises configurations ou de défauts d’authentification dans les environnements SaaS/IaaS. | • **Exposition de buckets S3** (fuites de données) <br>• **Credential leakage** via GitHub (ex. : clés AWS publiées) <br>• **Attaques de “container escape”** (Kubernetes). | Accès non autorisé aux données, facturation abusive, compromission de services critiques. | Revue de configuration (CIS Benchmarks), IAM à principe du moindre privilège, MFA, chiffrement au repos et en transit, scanner de configuration automatisé. |
+| **Cryptojacking** | Installation non autorisée de logiciels de minage de cryptomonnaies sur les machines de la victime. | • Scripts JavaScript injectés via des sites compromis <br>• Malware “CoinMiner” (ex. : Monero). | Consommation excessive de CPU/GPU, surchauffe, hausse de la facture d’énergie, ralentissement des services. | Bloqueurs de scripts, filtrage web, EDR/antivirus, surveillance de l’utilisation anormale des ressources. |
+| **Attaques sur les objets connectés (IoT)** | Exploitation de dispositifs peu sécurisés (caméras, routeurs, PLC). | • Botnets Mirai, **Hajime**, **Mozi** <br>• Manipulation de systèmes industriels (SCADA) | Compromission de réseaux internes, DDoS, sabotage de processus industriels. | Mises à jour firmware, segmentation réseau (VLAN/DMZ), authentification forte, désactivation des services inutiles. |
+| **Threats émergentes (2024‑2025)** | • **Deepfake‑phishing** (audio/vidéo falsifiés pour du social engineering) <br>• **Ransomware‑as‑a‑Service (RaaS)** à faible coût <br>• **AI‑generated malware** (code obfusqué automatiquement) <br>• **Attaques sur les modèles de LLM** (exfiltration de données via prompts). | Impact potentiel élevé, difficile à détecter avec les outils classiques. | Adoption rapide de l’IA, formation continue, solutions de détection basées sur le comportement et l’IA. | Surveillance comportementale avancée, sandboxing IA, politiques de validation des contenus générés, formation à la détection de deepfakes. |
+
+---
+
+## 1. Pourquoi ces menaces sont‑elles critiques ?
+
+| Facteur | Explication |
+|--------|-------------|
+| **Périmètre élargi** | Le télétravail, le BYOD et le cloud ont multiplié les points d’entrée. |
+| **Vitesse d’évolution** | Les acteurs malveillants publient de nouveaux outils (ex. : kits Ransomware) en quelques semaines. |
+| **Coût humain** | Au‑delà du coût financier, les fuites de données entraînent perte de confiance et sanctions réglementaires (RGPD, CCPA, etc.). |
+| **Complexité de la chaîne d’approvisionnement** | Une faille chez un fournisseur peut impacter des milliers d’organisations. |
+
+---
+
+## 2. Cadre de défense recommandé (approche « defense‑in‑depth »)
+
+1. **Gouvernance & conformité**  
+   - Politique de sécurité clairement définie.  
+   - Audits réguliers (ISO 27001, NIST CSF, CIS).  
+
+2. **Gestion des identités & accès**  
+   - MFA obligatoire pour tout accès privilégié.  
+   - Gestion du cycle de vie des comptes (provisioning, désactivation).  
+
+3. **Protection du périmètre**  
+   - Firewalls de nouvelle génération (NGFW).  
+   - Système de prévention d’intrusion (IPS).  
+
+4. **Détection & réponse**  
+   - SIEM avec corrélation d’événements.  
+   - EDR/XDR pour la visibilité endpoint.  
+   - Playbooks d’incident (CSIRT).  
+
+5. **Gestion des vulnérabilités**  
+   - Scans continus (agents + agents‑less).  
+   - Patch management automatisé (incluant firmware IoT).  
+
+6. **Sauvegarde & résilience**  
+   - Sauvegardes immuables, hors‑ligne, testées régulièrement.  
+   - Plan de reprise d’activité (PRA) et de continuité (PC).  
+
+7. **Sensibilisation**  
+   - Sessions de formation phish‑testing trimestrielles.  
+   - Simulations de scénarios d’ingénierie sociale.  
+
+8. **Sécurité du cloud**  
+   - CSPM (Cloud Security Posture Management).  
+   - Gestion fine des rôles IAM et secrets (Vault, Secrets Manager).  
+
+9. **Surveillance des tiers**  
+   - Questionnaires de sécurité, certifications (SOC 2, ISO 27001).  
+   - Contrats incluant clauses de notification d’incident.  
+
+---
+
+## 3. Ressources utiles pour aller plus loin
+
+| Ressource | Type | Lien (exemple) |
+|-----------|------|----------------|
+| **NIST Cybersecurity Framework** | Guide de bonnes pratiques | https://www.nist.gov/cyberframework |
+| **CISA – Alertes et bulletins** | Avis de vulnérabilités et incidents majeurs | https://www.cisa.gov/uscert/ncas |
+| **MITRE ATT&CK** | Base de connaissances des tactiques/techniques adverses | https://attack.mitre.org |
+| **OWASP Top 10** | Principales failles applicatives | https://owasp.org/www-project-top-ten/ |
+| **ENISA Threat Landscape 2024** | Rapport annuel sur les menaces européennes | https://www.enisa.europa.eu/publications |
+
+---
+
+### En résumé
+
+- **Malware, phishing, DDoS, exploits, chaîne d’approvisionnement, menaces internes et cloud** restent les piliers des menaces actuelles.  
+- **Les nouvelles technologies (IA, IoT, 5G, cloud hybride)** créent des vecteurs supplémentaires (deepfakes, AI‑generated malware, compromission d’appareils connectés).  
+- Une **défense en profondeur**, combinant gouvernance, technologies de protection, détection avancée et formation continue, reste la meilleure réponse pour réduire le risque global.  
+
+N’hésitez pas à préciser un secteur d’activité ou un contexte particulier (ex. : industrie, santé, finance) si vous avez besoin d’un focus plus ciblé sur les menaces les plus pertinentes pour votre organisation.

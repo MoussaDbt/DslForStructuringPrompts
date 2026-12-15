@@ -1,0 +1,3 @@
+Contexte : f(x) = 4x^3 - 9x - 14.  
+En te basant uniquement sur ce contexte, calcule f(2).  
+Réponds en texte simple.

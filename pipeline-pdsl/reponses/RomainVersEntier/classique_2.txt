@@ -1,0 +1,160 @@
+Voici une implémentation complète, robuste et bien commentée d’une fonction **`roman_vers_entier(s)`** qui transforme une chaîne de caractères représentant un nombre romain en son équivalent entier.
+
+```python
+def roman_vers_entier(s: str) -> int:
+    """
+    Convertit un nombre romain (ex. 'MCMXCIV') en entier (1994).
+
+    Paramètres
+    ----------
+    s : str
+        Chaîne contenant le nombre romain. Les caractères sont
+        acceptés en majuscules ou minuscules, les espaces en tête/tail
+        sont ignorés.
+
+    Retour
+    ------
+    int
+        Valeur décimale du nombre romain.
+
+    Exceptions
+    ----------
+    ValueError
+        - Si la chaîne contient un caractère non roman.
+        - Si la forme du nombre romain n’est pas valide (ex. 'IIV', 'VX', …).
+
+    Exemple
+    -------
+    >>> roman_vers_entier('MCMXCIV')
+    1994
+    """
+
+    # ----------------------------------------------------------------------
+    # 1. Table de correspondance des symboles romains → valeurs décimales
+    # ----------------------------------------------------------------------
+    valeurs = {
+        'I': 1,
+        'V': 5,
+        'X': 10,
+        'L': 50,
+        'C': 100,
+        'D': 500,
+        'M': 1000,
+    }
+
+    # ----------------------------------------------------------------------
+    # 2. Nettoyage de l’entrée
+    # ----------------------------------------------------------------------
+    if not isinstance(s, str):
+        raise ValueError("L'argument doit être une chaîne de caractères.")
+
+    s = s.strip().upper()          # on accepte 'iv' ou '  MCM  '
+    if not s:
+        raise ValueError("La chaîne ne doit pas être vide.")
+
+    # ----------------------------------------------------------------------
+    # 3. Vérification des caractères autorisés
+    # ----------------------------------------------------------------------
+    for ch in s:
+        if ch not in valeurs:
+            raise ValueError(f"Caractère invalide dans le nombre romain : '{ch}'")
+
+    # ----------------------------------------------------------------------
+    # 4. Conversion proprement dite
+    # ----------------------------------------------------------------------
+    total = 0
+    i = 0
+    n = len(s)
+
+    while i < n:
+        valeur_courante = valeurs[s[i]]
+
+        # Si le chiffre suivant existe et a une valeur plus grande,
+        # on a une forme soustractive (IV, IX, XL, …)
+        if i + 1 < n and valeurs[s[i + 1]] > valeur_courante:
+            valeur_suivante = valeurs[s[i + 1]]
+            total += valeur_suivante - valeur_courante
+            i += 2                     # on saute les deux caractères traités
+        else:
+            total += valeur_courante
+            i += 1
+
+    # ----------------------------------------------------------------------
+    # 5. Validation de la forme canonique (optionnel mais recommandé)
+    # ----------------------------------------------------------------------
+    # On reconvertit l’entier obtenu en romain avec la même logique
+    # et on compare avec l’entrée normalisée. Si les deux diffèrent,
+    # la chaîne d’origine n’était pas sous forme canonique (ex. 'IIV').
+    if _entier_vers_roman(total) != s:
+        raise ValueError(f"Notation romaine non canonique ou invalide : '{s}'")
+
+    return total
+
+
+# --------------------------------------------------------------------------
+# Fonction auxiliaire : entier → romain (utilisée pour la validation)
+# --------------------------------------------------------------------------
+def _entier_vers_roman(num: int) -> str:
+    """
+    Convertit un entier (1 ≤ num ≤ 3999) en notation romaine canonique.
+    Cette fonction est interne et sert uniquement à la validation de
+    `roman_vers_entier`. Elle n’est pas destinée à être utilisée directement.
+    """
+    if not (0 < num < 4000):
+        raise ValueError("Le nombre doit être compris entre 1 et 3999.")
+
+    # Table ordonnée du plus grand au plus petit (inclut les combinaisons soustractives)
+    table = [
+        (1000, "M"),
+        (900,  "CM"),
+        (500,  "D"),
+        (400,  "CD"),
+        (100,  "C"),
+        (90,   "XC"),
+        (50,   "L"),
+        (40,   "XL"),
+        (10,   "X"),
+        (9,    "IX"),
+        (5,    "V"),
+        (4,    "IV"),
+        (1,    "I"),
+    ]
+
+    result = []
+    for valeur, symbole in table:
+        while num >= valeur:
+            result.append(symbole)
+            num -= valeur
+    return "".join(result)
+
+
+# --------------------------------------------------------------------------
+# Exemple d’utilisation
+# --------------------------------------------------------------------------
+if __name__ == "__main__":
+    tests = [
+        "I", "IV", "IX", "XL", "XC", "CD", "CM",
+        "III", "VIII", "XII", "XXIX", "XLIV", "LIX",
+        "XCIII", "CXLV", "DCCLXXXIX", "CMXCIX", "M", "MMXXII"
+    ]
+
+    for roman in tests:
+        try:
+            entier = roman_vers_entier(roman)
+            print(f"{roman:>10} → {entier}")
+        except ValueError as e:
+            print(f"Erreur pour '{roman}': {e}")
+```
+
+### Points clés de l’implémentation
+
+| Étape | Pourquoi c’est important |
+|------|---------------------------|
+| **Table de correspondance** | Permet un accès O(1) aux valeurs décimales. |
+| **Nettoyage & validation des caractères** | Empêche les entrées comme `"ABCD"` ou `None`. |
+| **Gestion de la soustraction** | Le cœur de la conversion : on regarde le chiffre suivant pour savoir s’il faut ajouter ou soustraire. |
+| **Vérification canonique** | Certains textes romains (ex. `IIV`, `VX`) sont techniquement interprétables mais ne sont pas conformes à la notation standard. La fonction lève une `ValueError` dans ces cas‑ci. |
+| **Fonction auxiliaire `_entier_vers_roman`** | Utilisée uniquement pour la validation ; elle garantit que le résultat de la conversion respecte la forme canonique. |
+| **Plage supportée** | 1 ≤ n ≤ 3999, la plage traditionnelle des nombres romains classiques (sans notation avec barres). |
+
+Vous pouvez bien sûr enlever la phase de validation (le test `if _entier_vers_roman(total) != s`) si vous souhaitez accepter des formes « relâchées » comme `IIV` → 3. Dans ce cas, il suffit de supprimer les deux lignes correspondantes.

@@ -1,0 +1,4 @@
+Contexte : Thomas est en très bonne santé mais doit aller à l’hôpital chaque jour.  
+En te basant uniquement sur ce contexte (et en ignorant tout autre information), explique pourquoi Thomas peut devoir se rendre quotidiennement à l’hôpital.  
+Donne plusieurs réponses possibles.  
+Réponse attendue : texte libre.

@@ -1,0 +1,19 @@
+{
+    "Task": "Déterminer vers quel point cardinal l’ombre du poteau est dirigée.",
+    "Constraints": [
+        "Choisir entre est, sud, ouest et nord"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Un matin après le lever du soleil, Suresh se tient debout face à un poteau dont l’ombre tombe exactement à sa droite",
+            "include_items": [],
+            "exclude_items": []
+        },
+        {
+            "type": "ChainOfThought",
+            "reasoning_cue": "Expliquer le raisonnement"
+        }
+    ],
+    "Output": "Text"
+}

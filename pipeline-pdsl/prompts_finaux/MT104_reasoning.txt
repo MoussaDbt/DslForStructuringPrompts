@@ -1,0 +1,7 @@
+Tâche : Déterminer combien de frères David a.
+
+Contexte (à prendre en compte uniquement) : David a trois sœurs et chacune d’elles a un frère.
+
+Raisonnez étape par étape. Expliquer les liens de parenté pour justifier le nombre obtenu.
+
+Répondez en texte uniquement.

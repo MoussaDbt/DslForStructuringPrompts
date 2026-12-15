@@ -1,0 +1,20 @@
+**Analyse en chaîne (Chain of Thought)**  
+
+**1️⃣ Identifier chaque menace**  
+
+| Menace | Description simple | Pourquoi c’est critique pour l’entreprise |
+|--------|-------------------|-------------------------------------------|
+| **Phishing** | Courriels ou messages qui se font passer pour un interlocuteur de confiance afin de soutirer des identifiants ou d’inciter à cliquer sur un lien malveillant. | Un compte compromis donne accès aux données internes, aux systèmes de paiement ou aux réseaux de l’entreprise. |
+| **Ransomware** | Logiciel qui chiffre les fichiers de l’organisation et exige une rançon pour les décrypter. | La perte d’accès aux données opérationnelles bloque la production, entraîne des pertes financières et nuit à la réputation. |
+| **Attaques DDoS** | Saturation volontaire du réseau ou des services en ligne par un volume massif de requêtes provenant de multiples sources. | L’indisponibilité des sites web, des API ou des services cloud empêche les clients et partenaires d’interagir avec l’entreprise. |
+
+**2️⃣ Proposer des solutions / mesures de prévention**  
+
+| Menace | Mesures clés (faciles à mettre en œuvre) |
+|--------|------------------------------------------|
+| **Phishing** | • **Sensibilisation continue** : formations courtes, simulations d’attaques chaque trimestre.<br>• **Filtrage d’e‑mail** : antispam avancé, analyse de pièces jointes et d’URL.<br>• **Authentification forte** (MFA) sur les accès critiques.<br>• **Vérification du domaine** : DMARC, SPF, DKIM pour empêcher l’usurpation. |
+| **Ransomware** | • **Sauvegardes régulières** : copies hors‑ligne ou dans le cloud, testées mensuellement.<br>• **Mise à jour des systèmes** : correctifs de sécurité appliqués rapidement.<br>• **Segmentation du réseau** : limiter la propagation en isolant les serveurs sensibles.<br>• **Principes du moindre privilège** : comptes avec droits limités, surtout pour les scripts automatisés. |
+| **Attaques DDoS** | • **Protection périmétrique** : firewalls d’application (WAF) et services de mitigation DDoS (ex. Cloudflare, Akamai).<br>• **Redondance d’infrastructure** : serveurs et liens internet en double, bascule automatique.<br>• **Surveillance en temps réel** : alertes sur trafic anormal, capacité à déclencher des règles de blocage.<br>• **Plan de réponse** : procédure écrite, rôles définis, test de basculement tous les six mois. |
+
+**Conclusion**  
+En combinant **formation humaine**, **technologies de filtrage/authentification**, **sauvegardes robustes**, **segmentation réseau** et **services de mitigation**, une entreprise peut réduire drastiquement le risque et l’impact de ces trois menaces majeures.

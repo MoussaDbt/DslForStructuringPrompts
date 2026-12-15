@@ -1,0 +1,1 @@
+Créer un site web simple en HTML affichant une blague aléatoire lors d’un clic sur un bouton. Vous devez choisir parmi une liste de 4 blagues. Fournissez uniquement le code complet du site (HTML, CSS et JavaScript si nécessaire).

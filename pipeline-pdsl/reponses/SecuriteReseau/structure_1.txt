@@ -1,0 +1,31 @@
+**Étape 1 – Identifier chaque menace**
+
+1. **Phishing**  
+   Courriels ou messages qui imitent une source fiable (banque, service RH, fournisseur) pour inciter le destinataire à révéler ses identifiants ou à cliquer sur un lien malveillant.
+
+2. **Ransomware**  
+   Logiciel malveillant qui chiffre les fichiers de l’entreprise et exige une rançon pour fournir la clé de déchiffrement. Il se propage souvent via des pièces jointes infectées ou des vulnérabilités non corrigées.
+
+3. **Attaques DDoS (Déni de service distribué)**  
+   Un grand nombre d’appareils compromis (botnet) inondent un serveur ou un service en ligne de requêtes, le rendant indisponible pour les utilisateurs légitimes.
+
+---
+
+**Étape 2 – Solutions / mesures de prévention**
+
+- **Phishing**  
+  • Former régulièrement les salariés à repérer les signes de fraude (adresse d’expéditeur douteuse, fautes d’orthographe, demandes urgentes).  
+  • Mettre en place une solution de filtrage d’e‑mail qui bloque les pièces jointes et les liens suspects.  
+  • Utiliser l’authentification multifacteur (MFA) pour réduire l’impact d’un mot de passe compromis.
+
+- **Ransomware**  
+  • Appliquer les correctifs de sécurité dès leur diffusion (OS, applications, firmware).  
+  • Sauvegarder quotidiennement les données critiques et vérifier que les copies sont stockées hors‑ligne ou dans le cloud avec versionnage.  
+  • Restreindre les droits d’accès : les utilisateurs ne doivent disposer que des privilèges nécessaires à leur fonction.
+
+- **Attaques DDoS**  
+  • Sous‑crire à un service de protection DDoS (scrubbing centre) qui absorbe le trafic excessif avant qu’il n’atteigne l’infrastructure.  
+  • Configurer les pare‑feu et les systèmes de répartition de charge pour filtrer les flux anormaux et limiter le taux de connexion par IP.  
+  • Élaborer un plan d’intervention incluant des scénarios de bascule vers des ressources redondantes (cloud, sites de secours).
+
+En suivant ces deux étapes, une entreprise renforce sa posture de cybersécurité : elle comprend d’abord les risques, puis déploie des contrôles adaptés, simples à gérer et à expliquer à l’ensemble des équipes.

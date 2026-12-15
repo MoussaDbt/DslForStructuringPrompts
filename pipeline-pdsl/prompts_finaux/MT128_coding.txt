@@ -1,0 +1,3 @@
+Contexte : B_n désigne le nombre d’arbres binaires à n sommets dans lesquels chaque sommet possède zéro ou deux fils.  
+
+Implémente une fonction qui calcule B_n. La réponse doit se limiter à ce contexte et fournir uniquement le code correspondant.

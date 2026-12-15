@@ -1,0 +1,17 @@
+{
+    "Task": "Calculer la probabilité d’obtenir une somme au moins égale à 3.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Lancer de deux dés",
+            "include_items": [],
+            "exclude_items": []
+        },
+        {
+            "type": "ChainOfThought",
+            "reasoning_cue": "Expliquer le calcul de la probabilité à partir des issues possibles."
+        }
+    ],
+    "Output": "Text"
+}

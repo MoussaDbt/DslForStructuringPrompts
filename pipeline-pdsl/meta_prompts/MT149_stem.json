@@ -1,0 +1,19 @@
+{
+    "Task": "Définir le machine learning et distinguer ses trois modes d’apprentissage.",
+    "Constraints": [
+        "Fournir un exemple concret pour chaque mode"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Machine learning",
+            "include_items": [
+                "Apprentissage supervisé",
+                "Apprentissage non supervisé",
+                "Apprentissage par renforcement"
+            ],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

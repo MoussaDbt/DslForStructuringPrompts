@@ -1,0 +1,8 @@
+instance,critere,structure,classique
+RomainVersEntier,bloc de code,1.0,1.0
+RomainVersEntier,tests unitaires,1.0,1.0
+RomainVersEntier,score global,1.0,1.0
+SecuriteReseau,limite de mots,0.4,0.0
+SecuriteReseau,elements inclus presents,1.0,1.0
+SecuriteReseau,elements exclus absents,1.0,0.6
+SecuriteReseau,score global,0.8,0.53

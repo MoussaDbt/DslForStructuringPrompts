@@ -1,0 +1,15 @@
+{
+    "Task": "Discuter des lois antitrust et de leurs effets sur la concurrence, puis comparer les législations française et américaine.",
+    "Constraints": [
+        "Inclure quelques études de cas"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Concurrence sur les marchés en France et aux États-Unis",
+            "include_items": [],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

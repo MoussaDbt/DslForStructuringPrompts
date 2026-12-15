@@ -1,0 +1,18 @@
+{
+    "Task": "Rédiger un billet de blog de voyage sur un séjour récent en Corse.",
+    "Constraints": [
+        "Rendre le récit captivant"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Voyage en Corse",
+            "include_items": [
+                "Expériences culturelles",
+                "Attractions incontournables"
+            ],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

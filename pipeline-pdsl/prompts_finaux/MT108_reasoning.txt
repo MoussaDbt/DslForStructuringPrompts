@@ -1,0 +1,3 @@
+Contexte : Mots proposés : pneu, volant, voiture, moteur.  
+Tâche : Identifier le mot qui ne va pas avec les autres.  
+Répondez uniquement par le mot identifié, sous forme de texte.

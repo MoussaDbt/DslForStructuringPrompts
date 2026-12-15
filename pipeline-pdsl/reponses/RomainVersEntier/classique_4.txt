@@ -1,0 +1,119 @@
+Voici une implémentation simple, claire et robuste d’une fonction `roman_vers_entier(s)` qui transforme une chaîne représentant un nombre romain en son équivalent entier.
+
+```python
+def roman_vers_entier(s: str) -> int:
+    """
+    Convertit un nombre romain (ex. 'MCMXCIV') en entier.
+    
+    Parameters
+    ----------
+    s : str
+        Chaîne contenant le nombre romain. Les caractères doivent être
+        parmi I, V, X, L, C, D, M (majuscule ou minuscule).
+
+    Returns
+    -------
+    int
+        Valeur décimale du nombre romain.
+
+    Raises
+    ------
+    ValueError
+        Si la chaîne contient des caractères non‑romains ou si la
+        notation n’est pas valide (ex. 'IIII', 'VX', 'IC'…).
+    """
+    # ------------------------------------------------------------------
+    # 1️⃣  Table de correspondance de base
+    # ------------------------------------------------------------------
+    valeurs = {
+        'I': 1,
+        'V': 5,
+        'X': 10,
+        'L': 50,
+        'C': 100,
+        'D': 500,
+        'M': 1000,
+    }
+
+    # Normalisation (on accepte les minuscules)
+    s = s.upper().strip()
+    if not s:
+        raise ValueError("La chaîne romaine ne doit pas être vide.")
+
+    # Vérifier que tous les caractères sont valides
+    for ch in s:
+        if ch not in valeurs:
+            raise ValueError(f"Caractère romain invalide : '{ch}'")
+
+    # ------------------------------------------------------------------
+    # 2️⃣  Algorithme de conversion
+    # ------------------------------------------------------------------
+    # On parcourt la chaîne de gauche à droite.
+    # Si la valeur du symbole courant est inférieure à celle du suivant,
+    # on soustrait, sinon on ajoute.
+    total = 0
+    i = 0
+    while i < len(s):
+        valeur_courante = valeurs[s[i]]
+
+        # Cas où le symbole suivant existe et a une valeur plus grande
+        if i + 1 < len(s):
+            valeur_suivante = valeurs[s[i + 1]]
+            if valeur_courante < valeur_suivante:
+                # Vérification de la règle de soustraction (ex. I ne peut précéder que V ou X)
+                if s[i] not in ('I', 'X', 'C'):
+                    raise ValueError(f"Utilisation illégale du symbole '{s[i]}' en position de soustraction.")
+                if s[i] == 'I' and s[i + 1] not in ('V', 'X'):
+                    raise ValueError("I ne peut précéder que V ou X.")
+                if s[i] == 'X' and s[i + 1] not in ('L', 'C'):
+                    raise ValueError("X ne peut précéder que L ou C.")
+                if s[i] == 'C' and s[i + 1] not in ('D', 'M'):
+                    raise ValueError("C ne peut précéder que D ou M.")
+
+                total += valeur_suivante - valeur_courante
+                i += 2          # on a consommé deux caractères
+                continue
+
+        # Cas normal (addition)
+        total += valeur_courante
+        i += 1
+
+    # ------------------------------------------------------------------
+    # 3️⃣  Validation supplémentaire (règles de répétition)
+    # ------------------------------------------------------------------
+    # Les symboles I, X, C, M peuvent se répéter max 3 fois d'affilée.
+    # V, L, D ne doivent jamais se répéter.
+    import re
+    if re.search(r'(I{4,}|X{4,}|C{4,}|M{4,})', s):
+        raise ValueError("Un symbole ne peut pas être répété plus de trois fois consécutivement.")
+    if re.search(r'(V{2,}|L{2,}|D{2,})', s):
+        raise ValueError("Les symboles V, L et D ne peuvent pas être répétés.")
+
+    return total
+
+
+# ----------------------------------------------------------------------
+# Exemples d’utilisation
+# ----------------------------------------------------------------------
+if __name__ == "__main__":
+    tests = [
+        "I", "III", "IV", "IX", "LVIII", "MCMXCIV",   # classiques
+        "mmxxii", "CDXLIV", "CM", "MMMCMXCIX",        # majuscules/minuscules, grands nombres
+    ]
+
+    for roman in tests:
+        try:
+            print(f"{roman:>10} -> {roman_vers_entier(roman)}")
+        except ValueError as e:
+            print(f"{roman:>10} -> Erreur : {e}")
+```
+
+### Explications rapides
+
+| Étape | Description |
+|------|--------------|
+| **1️⃣ Table de correspondance** | Un dictionnaire `valeurs` associe chaque symbole romain à sa valeur décimale. |
+| **2️⃣ Parcours** | On lit la chaîne de gauche à droite. Si le symbole courant a une valeur inférieure au suivant, on applique la règle de soustraction (ex. `IV` = 5‑1). Sinon on l’ajoute simplement. |
+| **3️⃣ Validation** | - Vérifie que seuls les symboles autorisés sont présents.<br>- S’assure que la soustraction ne se fait que dans les combinaisons permises (`I` avant `V`/`X`, `X` avant `L`/`C`, `C` avant `D`/`M`).<br>- Contrôle la règle de répétition (max 3 fois pour `I,X,C,M` et jamais pour `V,L,D`). |
+
+Cette fonction lève `ValueError` dès qu’une notation non conforme est détectée, ce qui permet à l’appelant de gérer proprement les entrées invalides. Vous pouvez bien sûr l’adapter (par ex. accepter les barres de surlignage pour les nombres > 3999) selon vos besoins.

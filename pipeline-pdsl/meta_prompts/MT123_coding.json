@@ -1,0 +1,8 @@
+{
+    "Task": "Créer un site web simple en HTML affichant une blague aléatoire lors d’un clic sur un bouton.",
+    "Constraints": [
+        "Choisir parmi une liste de 4 blagues"
+    ],
+    "PromptTechniques": [],
+    "Output": "Code"
+}

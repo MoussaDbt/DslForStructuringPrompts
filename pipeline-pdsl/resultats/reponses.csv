@@ -1,0 +1,71 @@
+instance,version,essai,critere,score
+RomainVersEntier,classique,1,bloc de code,1.0
+RomainVersEntier,classique,1,tests unitaires,1.0
+RomainVersEntier,classique,1,score global,1.0
+RomainVersEntier,classique,2,bloc de code,1.0
+RomainVersEntier,classique,2,tests unitaires,1.0
+RomainVersEntier,classique,2,score global,1.0
+RomainVersEntier,classique,3,bloc de code,1.0
+RomainVersEntier,classique,3,tests unitaires,1.0
+RomainVersEntier,classique,3,score global,1.0
+RomainVersEntier,classique,4,bloc de code,1.0
+RomainVersEntier,classique,4,tests unitaires,1.0
+RomainVersEntier,classique,4,score global,1.0
+RomainVersEntier,classique,5,bloc de code,1.0
+RomainVersEntier,classique,5,tests unitaires,1.0
+RomainVersEntier,classique,5,score global,1.0
+RomainVersEntier,structure,1,bloc de code,1.0
+RomainVersEntier,structure,1,tests unitaires,1.0
+RomainVersEntier,structure,1,score global,1.0
+RomainVersEntier,structure,2,bloc de code,1.0
+RomainVersEntier,structure,2,tests unitaires,1.0
+RomainVersEntier,structure,2,score global,1.0
+RomainVersEntier,structure,3,bloc de code,1.0
+RomainVersEntier,structure,3,tests unitaires,1.0
+RomainVersEntier,structure,3,score global,1.0
+RomainVersEntier,structure,4,bloc de code,1.0
+RomainVersEntier,structure,4,tests unitaires,1.0
+RomainVersEntier,structure,4,score global,1.0
+RomainVersEntier,structure,5,bloc de code,1.0
+RomainVersEntier,structure,5,tests unitaires,1.0
+RomainVersEntier,structure,5,score global,1.0
+SecuriteReseau,classique,1,limite de mots,0.0
+SecuriteReseau,classique,1,elements inclus presents,1.0
+SecuriteReseau,classique,1,elements exclus absents,1.0
+SecuriteReseau,classique,1,score global,0.67
+SecuriteReseau,classique,2,limite de mots,0.0
+SecuriteReseau,classique,2,elements inclus presents,1.0
+SecuriteReseau,classique,2,elements exclus absents,0.5
+SecuriteReseau,classique,2,score global,0.5
+SecuriteReseau,classique,3,limite de mots,0.0
+SecuriteReseau,classique,3,elements inclus presents,1.0
+SecuriteReseau,classique,3,elements exclus absents,0.5
+SecuriteReseau,classique,3,score global,0.5
+SecuriteReseau,classique,4,limite de mots,0.0
+SecuriteReseau,classique,4,elements inclus presents,1.0
+SecuriteReseau,classique,4,elements exclus absents,0.5
+SecuriteReseau,classique,4,score global,0.5
+SecuriteReseau,classique,5,limite de mots,0.0
+SecuriteReseau,classique,5,elements inclus presents,1.0
+SecuriteReseau,classique,5,elements exclus absents,0.5
+SecuriteReseau,classique,5,score global,0.5
+SecuriteReseau,structure,1,limite de mots,0.0
+SecuriteReseau,structure,1,elements inclus presents,1.0
+SecuriteReseau,structure,1,elements exclus absents,1.0
+SecuriteReseau,structure,1,score global,0.67
+SecuriteReseau,structure,2,limite de mots,1.0
+SecuriteReseau,structure,2,elements inclus presents,1.0
+SecuriteReseau,structure,2,elements exclus absents,1.0
+SecuriteReseau,structure,2,score global,1.0
+SecuriteReseau,structure,3,limite de mots,0.0
+SecuriteReseau,structure,3,elements inclus presents,1.0
+SecuriteReseau,structure,3,elements exclus absents,1.0
+SecuriteReseau,structure,3,score global,0.67
+SecuriteReseau,structure,4,limite de mots,0.0
+SecuriteReseau,structure,4,elements inclus presents,1.0
+SecuriteReseau,structure,4,elements exclus absents,1.0
+SecuriteReseau,structure,4,score global,0.67
+SecuriteReseau,structure,5,limite de mots,1.0
+SecuriteReseau,structure,5,elements inclus presents,1.0
+SecuriteReseau,structure,5,elements exclus absents,1.0
+SecuriteReseau,structure,5,score global,1.0

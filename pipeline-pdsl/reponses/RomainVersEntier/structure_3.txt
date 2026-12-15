@@ -1,0 +1,36 @@
+```python
+def roman_vers_entier(s: str) -> int:
+    """
+    Convertit une chaîne de chiffres romains (majuscule ou minuscule) en entier.
+    Lève ValueError si la chaîne est vide ou contient un caractère non valide.
+    """
+    if not s:
+        raise ValueError("La chaîne romaine ne doit pas être vide")
+
+    # Mapping des symboles romains aux valeurs entières
+    values = {
+        'I': 1, 'V': 5, 'X': 10, 'L': 50,
+        'C': 100, 'D': 500, 'M': 1000
+    }
+
+    # Normaliser en majuscules
+    s = s.upper()
+
+    # Vérifier la validité des caractères
+    if any(ch not in values for ch in s):
+        raise ValueError("Caractère romain invalide détecté")
+
+    total = 0
+    prev_value = 0
+
+    # Parcourir la chaîne de droite à gauche (méthode classique)
+    for ch in reversed(s):
+        value = values[ch]
+        if value < prev_value:
+            total -= value
+        else:
+            total += value
+            prev_value = value
+
+    return total
+```

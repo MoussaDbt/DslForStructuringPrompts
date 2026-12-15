@@ -1,0 +1,42 @@
+{
+    "Task": "Propose une recette de {{plat}} pour {{personnes}} personnes.",
+    "Constraints": [
+        "Limiter la reponse a 200 mots",
+        "Donner des quantites precises"
+    ],
+    "Inputs": [],
+    "MustacheInputs": [
+        {
+            "name": "plat",
+            "description": "Plat a cuisiner",
+            "default": "lasagnes"
+        },
+        {
+            "name": "personnes",
+            "description": "Nombre de personnes",
+            "default": "4"
+        }
+    ],
+    "PromptTechniques": [
+        {
+            "type": "Persona",
+            "role": "Chef cuisinier specialise en cuisine vegetarienne"
+        },
+        {
+            "type": "ContextManager",
+            "context": "Recette vegetarienne",
+            "include_items": [
+                "Ingredients",
+                "Preparation",
+                "Cuisson"
+            ],
+            "exclude_items": [
+                "Boeuf",
+                "Porc",
+                "Poulet",
+                "Jambon"
+            ]
+        }
+    ],
+    "Output": "Text"
+}

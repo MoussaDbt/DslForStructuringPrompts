@@ -1,0 +1,14 @@
+{
+	"Task": "Presenter les principales menaces informatiques",
+	"Constraints": ["Limiter la reponse a 300 mots", "Utiliser un langage accessible"],
+	"Inputs": [],
+	"PromptTechniques": [
+		{"type": "Persona", "role": "Expert en cybersecurite"},
+		{"type": "ChainOfThought", "reasoning_cue": "Organiser l'analyse par etapes"},
+		{"type": "ContextManager", "context": "Securite informatique des entreprises",
+		 "include_items": ["Phishing", "Ransomware", "Attaques DDoS"],
+		 "exclude_items": ["Securite physique", "Securite domestique"]},
+		{"type": "PlanSolve", "plan": "Identifier les menaces et proposer des solutions"}
+	],
+	"Output": "Text"
+}

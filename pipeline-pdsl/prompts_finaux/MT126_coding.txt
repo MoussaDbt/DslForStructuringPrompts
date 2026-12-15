@@ -1,0 +1,6 @@
+Implémentez une fonction qui calcule la médiane de deux tableaux triés de tailles différentes.  
+Respectez les contraintes suivantes :  
+- Complexité spatiale : O(1)  
+- Complexité temporelle : O(n)  
+
+Retournez uniquement le code source de la fonction, sans explication ni texte supplémentaire.

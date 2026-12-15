@@ -1,0 +1,11 @@
+Concevoir un système de chauffe‑eau solaire pour un bâtiment résidentiel.  
+Contexte : Chauffage solaire de l’eau dans un bâtiment résidentiel.  
+Inclure uniquement les éléments suivants :  
+- Composants clés  
+- Points à prendre en compte lors de la conception  
+
+Exclure aucun élément.  
+
+Fournir un plan de travail en cinq étapes.  
+
+Répondre en texte uniquement.

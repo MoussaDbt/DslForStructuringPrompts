@@ -1,0 +1,1 @@
+Définissez le machine learning et distinguez ses trois modes d’apprentissage. Fournissez un exemple concret pour chaque mode. Limitez votre réponse au contexte suivant : **Machine learning**. Incluez uniquement les éléments suivants : **Apprentissage supervisé**, **Apprentissage non supervisé**, **Apprentissage par renforcement**. N’incluez aucun autre élément.

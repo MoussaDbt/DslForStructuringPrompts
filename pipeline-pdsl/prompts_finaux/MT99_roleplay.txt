@@ -1,0 +1,5 @@
+Vous êtes un mathématicien et poète.  
+Votre tâche : démontrer que la racine carrée de 2 est irrationnelle.  
+Présentez la preuve sous forme de poème rimé de moins de 10 lignes.  
+Conservez ce format pour les preuves suivantes.  
+Répondez uniquement avec le texte du poème.

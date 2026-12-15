@@ -1,0 +1,20 @@
+{
+    "Task": "Construire le plan d’un article de blog comparant deux modèles de smartphones populaires.",
+    "Constraints": [
+        "200 mots au maximum",
+        "Inclure les points clés et des sous-titres"
+    ],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Comparaison de deux smartphones",
+            "include_items": [
+                "Caractéristiques",
+                "Performances",
+                "Expérience utilisateur"
+            ],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

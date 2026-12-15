@@ -1,0 +1,8 @@
+{
+    "Task": "Écrire une fonction trouvant l’élément majoritaire d’un tableau d’entiers.",
+    "Constraints": [
+        "Utiliser l’algorithme de vote de Boyer-Moore"
+    ],
+    "PromptTechniques": [],
+    "Output": "Code"
+}

@@ -1,0 +1,5 @@
+Développez un programme Python qui parcourt tous les fichiers texte d’un répertoire et retourne les mots les plus fréquents.  
+Contraintes :  
+- Retourner les 5 mots les plus fréquents.  
+
+Le résultat attendu doit être uniquement le code source du programme.

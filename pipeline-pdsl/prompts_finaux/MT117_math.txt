@@ -1,0 +1,3 @@
+Résoudre l’inégalité puis expliquer le dénombrement des entiers.  
+Déterminer le nombre de solutions entières de l’inégalité |x + 5| < 10.  
+Répondez en texte.

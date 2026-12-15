@@ -1,0 +1,16 @@
+{
+    "Task": "Expliquer le dogme central de la biologie moléculaire.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Dogme central de la biologie moléculaire",
+            "include_items": [
+                "Processus concernés",
+                "Personne qui a nommé ce dogme"
+            ],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

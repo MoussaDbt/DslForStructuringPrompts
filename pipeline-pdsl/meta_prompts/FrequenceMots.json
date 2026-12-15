@@ -1,0 +1,31 @@
+{
+    "Task": "Ecris une fonction Python {{nom_fonction}}(texte, n) qui retourne les n mots les plus frequents d'un texte.",
+    "Constraints": [
+        "Ignorer la casse et la ponctuation",
+        "Ne pas compter les mots de moins de 3 lettres",
+        "Retourner une liste de tuples (mot, nombre d'occurrences)",
+        "Trier par nombre d'occurrences decroissant, puis par ordre alphabetique en cas d'egalite",
+        "Repondre uniquement avec le code dans un bloc python"
+    ],
+    "Inputs": [],
+    "MustacheInputs": [
+        {
+            "name": "nom_fonction",
+            "description": "Nom de la fonction Python a ecrire",
+            "default": "mots_frequents"
+        }
+    ],
+    "PromptTechniques": [
+        {
+            "type": "Persona",
+            "role": "Developpeur Python senior"
+        },
+        {
+            "type": "FewShot",
+            "Exemples": [
+                "Entree ('Le chat et le chien. Le chat dort.', 2), sortie [('chat', 2), ('chien', 1)]"
+            ]
+        }
+    ],
+    "Output": "Code"
+}

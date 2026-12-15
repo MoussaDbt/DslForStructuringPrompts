@@ -1,0 +1,126 @@
+Voici une implémentation simple et robuste de la fonction **`roman_vers_entier(s)`** qui transforme une chaîne représentant un nombre romain en son équivalent entier.
+
+```python
+def roman_vers_entier(s: str) -> int:
+    """
+    Convertit une chaîne de caractères contenant un nombre romain en entier.
+
+    Paramètres
+    ----------
+    s : str
+        Le nombre romain (ex. "XIV", "MCMXCIX", ...). La fonction accepte
+        les lettres majuscules ou minuscules et ignore les espaces éventuels.
+
+    Retour
+    ------
+    int
+        La valeur décimale du nombre romain.
+
+    Exceptions
+    ----------
+    ValueError
+        Si la chaîne ne représente pas un nombre romain valide.
+    """
+
+    # Table de conversion de chaque symbole romain en sa valeur décimale
+    valeurs = {
+        'I': 1,
+        'V': 5,
+        'X': 10,
+        'L': 50,
+        'C': 100,
+        'D': 500,
+        'M': 1000,
+    }
+
+    # Normalisation de l’entrée : suppression des espaces et mise en majuscules
+    s = s.replace(' ', '').upper()
+
+    if not s:
+        raise ValueError("La chaîne fournie est vide.")
+
+    # Vérification rapide que tous les caractères sont valides
+    for ch in s:
+        if ch not in valeurs:
+            raise ValueError(f"Caractère romain invalide : '{ch}'")
+
+    total = 0
+    i = 0
+    while i < len(s):
+        # Valeur du symbole courant
+        valeur_courante = valeurs[s[i]]
+
+        # Regarde le symbole suivant (s'il existe) pour gérer le cas de soustraction
+        if i + 1 < len(s):
+            valeur_suivante = valeurs[s[i + 1]]
+            # Si la valeur suivante est plus grande, on est dans un cas de soustraction
+            if valeur_courante < valeur_suivante:
+                # Vérifications de conformité (ex: "IL" n'est pas autorisé)
+                # Les seules combinaisons valides sont :
+                #   I avant V ou X
+                #   X avant L ou C
+                #   C avant D ou M
+                if (s[i] == 'I' and s[i + 1] not in ('V', 'X')) or \
+                   (s[i] == 'X' and s[i + 1] not in ('L', 'C')) or \
+                   (s[i] == 'C' and s[i + 1] not in ('D', 'M')):
+                    raise ValueError(f"Combinaison de soustraction invalide : '{s[i]}{s[i+1]}'")
+                total += valeur_suivante - valeur_courante
+                i += 2
+                continue
+
+        # Cas normal (addition)
+        total += valeur_courante
+        i += 1
+
+    # Vérification supplémentaire : reconstituer le nombre romain à partir du total
+    # et comparer avec l’entrée normalisée. Cela permet de détecter des formes
+    # non standard comme "IIII" pour 4.
+    if _entier_vers_roman(total) != s:
+        raise ValueError(f"Représentation romaine non canonique ou invalide : '{s}'")
+
+    return total
+
+
+def _entier_vers_roman(num: int) -> str:
+    """
+    Fonction auxiliaire (privée) qui convertit un entier en notation romaine canonique.
+    Utilisée uniquement pour valider que l’entrée était bien sous forme canonique.
+    """
+    if not (0 < num < 4000):
+        raise ValueError("Valeur hors de la plage supportée (1‑3999).")
+
+    conversion = [
+        (1000, "M"), (900, "CM"), (500, "D"), (400, "CD"),
+        (100, "C"),  (90, "XC"), (50, "L"),  (40, "XL"),
+        (10, "X"),   (9, "IX"),  (5, "V"),   (4, "IV"),
+        (1, "I")
+    ]
+
+    résultat = []
+    for valeur, symbole in conversion:
+        while num >= valeur:
+            résultat.append(symbole)
+            num -= valeur
+    return "".join(résultat)
+```
+
+### Explications rapides
+
+| Étape | Description |
+|------|--------------|
+| **Normalisation** | On supprime les espaces éventuels et on convertit tout en majuscules. |
+| **Vérification des caractères** | Chaque caractère doit être parmi `IVXLCDM`. |
+| **Parcours de la chaîne** | On parcourt les symboles de gauche à droite. Si le symbole suivant a une valeur supérieure, on traite le couple comme une soustraction (ex. `IV = 5‑1`). Sinon on ajoute simplement la valeur du symbole courant. |
+| **Contrôle de la forme canonique** | Après le calcul, on reconvertit le résultat en romain canonique (`_entier_vers_roman`) et on compare à l’entrée. Si elles diffèrent, cela signifie que l’entrée n’était pas sous forme standard (ex. `IIII` ou `VX`). |
+| **Gestion des erreurs** | `ValueError` est levée pour les entrées vides, les caractères non valides, les combinaisons de soustraction illégales ou les notations non canoniques. |
+
+### Exemple d’utilisation
+
+```python
+print(roman_vers_entier("III"))      # 3
+print(roman_vers_entier("iv"))       # 4 (gestion de la casse)
+print(roman_vers_entier("MCMXCIV"))  # 1994
+print(roman_vers_entier("MMXXII"))   # 2022
+```
+
+> **Remarque** : La fonction accepte uniquement les nombres romains compris entre **1** et **3999** (la gamme classique). Pour des valeurs supérieures, il faudrait adopter une notation différente (bars, etc.), ce qui dépasse le cadre de cette implémentation.

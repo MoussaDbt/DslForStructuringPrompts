@@ -1,0 +1,7 @@
+Rédigez un billet de blog de voyage sur un séjour récent en Corse.  
+- Le récit doit être **captivant**.  
+- Concentrez‑vous uniquement sur le contexte suivant : **Voyage en Corse**.  
+- **Incluez** uniquement les éléments suivants : **Expériences culturelles** et **Attractions incontournables**.  
+- **Excluez** tout autre sujet ou détail.  
+
+Produisez uniquement le texte du billet, sans introduction ni commentaire supplémentaire.

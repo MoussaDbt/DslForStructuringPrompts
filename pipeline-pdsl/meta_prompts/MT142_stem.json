@@ -1,0 +1,17 @@
+{
+    "Task": "Expliquer l’évolution du rayon orbital et de la période de révolution lorsque la vitesse du satellite diminue.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Satellite initialement en orbite circulaire autour de la Terre ; sa vitesse diminue",
+            "include_items": [],
+            "exclude_items": []
+        },
+        {
+            "type": "ChainOfThought",
+            "reasoning_cue": "Justifier la réponse à partir des principes de la physique"
+        }
+    ],
+    "Output": "Text"
+}

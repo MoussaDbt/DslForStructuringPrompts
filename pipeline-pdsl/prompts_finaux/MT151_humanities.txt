@@ -1,0 +1,6 @@
+Contexte : **Indicateurs et politiques économiques**.  
+Incluez uniquement les éléments suivants dans votre réponse : **PIB**, **Inflation**, **Taux de chômage**, **Politique fiscale**, **Politique monétaire** (aucun autre indicateur ne doit être mentionné).  
+
+**Tâche** : Présenter les liens entre ces indicateurs économiques et expliquer les effets des politiques publiques (politique fiscale et politique monétaire) sur chacun d’eux.  
+
+Rédigez votre réponse sous forme de texte clair et structuré.

@@ -1,0 +1,1 @@
+Écris un programme en C++ qui détermine le n‑ième terme de la suite de Fibonacci en **utilisant la récursion**. Le code doit être complet, compilable et contenir une fonction récursive pour le calcul. Retourne uniquement le code.

@@ -1,0 +1,68 @@
+## Principales menaces informatiques (2024‑2025)
+
+| Catégorie | Description | Exemples notables | Vecteurs d’infection | Conséquences typiques | Principales mesures de défense |
+|-----------|-------------|-------------------|----------------------|-----------------------|--------------------------------|
+| **Malware (logiciel malveillant)** | Programme conçu pour s’exécuter à l’insu de l’utilisateur et réaliser des actions non autorisées. | - **Virus** (e.g., *ILOVEYOU* – 2000) <br> - **Worms** (e.g., *WannaCry* – 2017) <br> - **Trojan** (e.g., *Emotet* – 2014‑2022) | Pièces jointes d’e‑mail, téléchargements depuis des sites compromis, drives USB, scripts malveillants dans les pages web. | Vol de données, prise de contrôle du système, utilisation du PC comme botnet. | - Antimalware à jour <br> - Filtrage des pièces jointes <br> - Désactivation de l’exécution automatique des supports externes. |
+| **Ransomware** | Variante du malware qui chiffre les fichiers et exige une rançon pour la clé de déchiffrement. | - *WannaCry* (2017) <br> - *Ryuk* (2018‑2022) <br> - *LockBit* (2020‑2024) | E‑mail de phishing, exploitation de vulnérabilités non patchées (ex. SMB, Exchange), accès à distance compromis (RDP). | Perte d’accès aux données, interruption d’activité, coûts de récupération (ransom, restauration). | - Sauvegardes hors‑ligne régulières <br> - Patch management <br> - MFA sur les accès à distance <br> - Segmentation réseau. |
+| **Phishing & Spear‑phishing** | Technique d’ingénierie sociale visant à tromper la victime pour qu’elle révèle des informations d’identification ou télécharge un fichier malveillant. | - Campagnes de **Business Email Compromise (BEC)** <br> - **Clone phishing** (ex. copie d’un e‑mail légitime) | E‑mail, SMS (smishing), messagerie instantanée, réseaux sociaux. | Vol d’identifiants, fraude financière, diffusion de malware. | - Sensibilisation et simulations régulières <br> - Filtrage anti‑phishing (DMARC, SPF, DKIM) <br> - Vérification en deux étapes (2FA). |
+| **Attaques par déni de service distribué (DDoS)** | Saturation d’un service ou d’une infrastructure réseau pour le rendre indisponible. | - **Mirai Botnet** (IoT, 2016) <br> - **GitHub DDoS** (2022) <br> - **Cloudflare‑protected services** ciblées régulièrement | Botnets (IoT, serveurs compromis), amplification DNS/ NTP, attaques par réflexion. | Indisponibilité du site/web service, perte de revenus, atteinte à la réputation. | - Solutions de mitigation DDoS (CDN, scrubbing centers) <br> - Limitation du trafic (rate‑limiting) <br> - Redondance et basculement (fail‑over). |
+| **Menaces internes (Insider Threat)** | Acteurs légitimes (employés, partenaires) qui abusent de leurs droits d’accès. | - Vol de propriété intellectuelle <br> - Sabotage (ex. suppression de bases de données) | Accès légitime, souvent combiné à négligence ou à compromission d’un compte. | Perte de données sensibles, dommages financiers, atteinte à la conformité. | - Principe du moindre privilège (PoLP) <br> - Monitoring des comportements (UEBA) <br> - Formation à la sécurité et procédures d’on‑boarding/off‑boarding. |
+| **APT (Advanced Persistent Threat)** | Campagnes ciblées, souvent sponsorisées par des États ou des groupes organisés, visant à rester longtemps dans le réseau pour espionner ou saboter. | - **APT28/ Fancy Bear** (Russie) <br> - **APT10** (Chine) <br> - **Lazarus Group** (Corée du Nord) | Exploits zero‑day, spear‑phishing, compromission de la chaîne d’approvisionnement. | Exfiltration de données stratégiques, sabotage d’infrastructures critiques. | - Segmentation forte du réseau <br> - Détection d’anomalies (EDR, SIEM) <br> - Gestion rigoureuse des correctifs. |
+| **Exploits zero‑day & vulnérabilités non corrigées** | Attaques qui exploitent des failles logicielles inconnues ou non patchées. | - **Log4Shell** (CVE‑2021‑44228) <br> - **PrintNightmare** (CVE‑2021‑34527) <br> - **ProxyLogon** (CVE‑2021‑26855) | Téléchargement de code malveillant, exploitation via services exposés (RDP, SMB, HTTP). | Prise de contrôle complet, déplacement latéral, exfiltration. | - Programme de gestion des correctifs (patch management) <br> - Utilisation de solutions de protection des endpoints (EDR) <br> - Réduction de la surface d’attaque (désactivation des services inutiles). |
+| **Attaques sur la chaîne d’approvisionnement** | Compromission d’un composant tiers (logiciel, firmware) qui est ensuite distribué aux clients. | - **SolarWinds Orion** (2020) <br> - **Kaseya VSA** (2021) <br> - **Event‑Stream** (npm, 2020) | Mise à jour logicielle, packages open‑source, bibliothèques tierces. | Propagation massive du malware, compromission de multiples organisations. | - Vérification de l’intégrité des packages (signatures, hash) <br> - Utilisation de listes blanches (allow‑list) <br> - Monitoring de la provenance des dépendances. |
+| **Vulnérabilités IoT & dispositifs embarqués** | Dispositifs peu sécurisés (caméras, routeurs, systèmes SCADA) qui servent de points d’entrée. | - **Mirai** (botnet IoT) <br> - **HAFNIUM** (exploitation de serveurs Microsoft Exchange) <br> - **TrickBot** (utilisé avec des modules IoT) | Mot de passe par défaut, firmware non mis à jour, services exposés. | DDoS, accès à des réseaux industriels, espionnage. | - Changement des mots de passe par défaut <br> - Segmentation réseau (VLAN, DMZ) <br> - Mise à jour régulière du firmware. |
+| **Cryptojacking** | Installation non autorisée de logiciels de minage de cryptomonnaies sur des systèmes victimes. | - **CoinMiner** (2018‑2022) <br> - **XMRig** (malware de minage Monero) | Scripts malveillants injectés dans des sites web, pièces jointes, logiciels piratés. | Consommation CPU/GPU élevée, hausse de la facture d’énergie, dégradation des performances. | - Bloqueurs de scripts (NoScript, extensions de navigateur) <br> - Antimalware spécialisé <br> - Surveillance de l’utilisation des ressources. |
+| **Attaques de type “Man‑in‑the‑Middle” (MITM)** | Interception et modification du trafic entre deux parties. | - **SSLStrip** <br> - **Wi‑Fi Evil Twin** <br> - **DNS hijacking** | Réseaux Wi‑Fi publics non sécurisés, compromission de serveurs DNS, certificats falsifiés. | Vol d’informations d’identification, injection de code malveillant. | - Utilisation de VPN <br> - HSTS + certificat pinning <br> - DNSSEC, DNS over HTTPS (DoH). |
+| **Social Engineering hors‑ligne** | Manipulation psychologique sans support numérique (ex. tailgating, vishing). | - **Vishing** (appels téléphoniques pour récupérer des codes 2FA) <br> - **Tailgating** (suivi d’un employé dans une zone sécurisée) | Appels téléphoniques, présence physique, messages texte. | Accès physique aux locaux, compromission de comptes, installation de malware. | - Politique d’accès physique stricte <br> - Formation continue du personnel <br> - Authentification forte (tokens, biométrie). |
+
+---
+
+### 1. Tendances majeures (2023‑2024)
+
+| Tendance | Pourquoi c’est important | Impacts observés |
+|----------|--------------------------|------------------|
+| **Ransomware-as-a-Service (RaaS)** | Les groupes de cybercriminels louent leurs outils à d’autres acteurs, démocratisant l’accès aux ransomware. | Multiplication des campagnes, ciblage de PME sans moyens de défense avancés. |
+| **Attaques ciblant les environnements cloud** | Migration massive vers AWS, Azure, GCP crée de nouvelles surfaces d’attaque (permissions IAM mal configurées, conteneurs). | Fuites de données massives (ex. *Capital One* – 2019), compromission de workloads. |
+| **Exploitation des modèles d’IA** | Utilisation de modèles génératifs pour créer des e‑mails de phishing ultra‑personnalisés ou pour automatiser la découverte de vulnérabilités. | Augmentation du taux de succès du phishing, accélération du cycle d’exploitation. |
+| **Supply‑chain attacks sur les dépendances open‑source** | Les projets open‑source sont largement réutilisés ; un seul composant compromis peut affecter des milliers d’applications. | Incidents comme *event‑stream* (npm) ou *log4j* (Apache) qui ont touché des millions de serveurs. |
+| **Attaques sur les infrastructures critiques (ICS/OT)** | Les systèmes industriels deviennent plus connectés, souvent avec des protocoles peu sécurisés. | Risques de sabotage physique, pannes d’énergie, incidents de sécurité publique. |
+
+---
+
+### 2. Cadre de défense « défense en profondeur »
+
+1. **Prévention**  
+   - **Gestion des correctifs** : patch automatisé, suivi des CVE critiques (ex. CVE‑2023‑23397).  
+   - **Hardening** : désactivation des services inutiles, configuration sécurisée des systèmes d’exploitation, utilisation de profils de sécurité (CIS Benchmarks).  
+   - **Contrôle des accès** : principe du moindre privilège, MFA, gestion des identités (IAM, Zero‑Trust).  
+
+2. **Détection**  
+   - **SIEM** (Security Information and Event Management) avec corrélation d’événements.  
+   - **EDR/XDR** (Endpoint Detection & Response / Extended Detection & Response) pour repérer les comportements anormaux.  
+   - **UEBA** (User and Entity Behavior Analytics) pour identifier les menaces internes.  
+
+3. **Réponse**  
+   - **Plan de réponse aux incidents (IRP)** clairement défini, rôles et responsabilités.  
+   - **Playbooks** pour ransomware, phishing, DDoS, etc.  
+   - **Forensic** : collecte d’artefacts, préservation de la chaîne de preuve.  
+
+4. **Récupération**  
+   - **Sauvegardes** : 3‑2‑1 rule (3 copies, 2 médias différents, 1 hors‑site).  
+   - **Tests de restauration** périodiques.  
+   - **Plan de continuité d’activité (BCP)** et **plan de reprise après sinistre (DRP)**.  
+
+---
+
+### 3. Bonnes pratiques concrètes à mettre en œuvre dès maintenant
+
+| Action | Priorité | Pourquoi |
+|--------|----------|----------|
+| **Déployer le MFA** sur tous les accès privilégiés et les comptes cloud. | Haute | Réduit de 99 % les compromissions de mots de passe. |
+| **Mettre en place une solution de sauvegarde hors‑ligne et immuable** (ex. S3 Object Lock, tape). | Haute | Limite l’impact du ransomware. |
+| **Effectuer un audit de configuration IAM** (permissions excessives, comptes inactifs). | Haute | Empêche le déplacement latéral. |
+| **Sensibiliser les employés** avec des simulations de phishing trimestrielles. | Moyenne | Diminue le taux de clic sur les e‑mails malveillants. |
+| **Segmenter le réseau** (VLAN, firewall interne) pour isoler les systèmes critiques. | Moyenne | Contient la propagation d’une infection. |
+| **Activer les journaux de sécurité** (audit logs, CloudTrail, Syslog) et les centraliser. | Moyenne | Facilite la détection et l’investigation. |
+| **Utiliser des solutions de filtrage DNS** (e.g., Cisco Umbrella, Quad9). | Moyenne | Bloque les résolutions vers des domaines malveillants. |
+| **Adopter une politique de mots de passe uniques et complexes** combinée à un gestionnaire de mots de passe. | Faible | Réduit le risque de credential stuffing. |
+| **Vérifier la chaîne d’approvisionnement logicielle** (SBOM, signatures numériques). | Fa

@@ -1,0 +1,147 @@
+Voici une implémentation simple et robuste d’une fonction `roman_vers_entier(s)` qui transforme une chaîne représentant un nombre romain en son équivalent entier :
+
+```python
+def roman_vers_entier(s: str) -> int:
+    """
+    Convertit un nombre romain (ex. 'MCMXCIV') en entier.
+    
+    Paramètres
+    ----------
+    s : str
+        Chaîne contenant le nombre romain. Les caractères doivent être
+        parmi I, V, X, L, C, D, M (majuscule ou minuscule). Les espaces
+        sont ignorés.
+
+    Retour
+    ------
+    int
+        Valeur décimale du nombre romain.
+
+    Raises
+    ------
+    ValueError
+        Si la chaîne contient un caractère non‑roman ou si la notation
+        romaine n’est pas valide (par ex. 'IIII', 'VX', etc.).
+    """
+    # Normalisation
+    s = s.upper().replace(" ", "")
+    if not s:
+        raise ValueError("La chaîne fournie est vide.")
+
+    # Table de correspondance des symboles simples
+    valeurs = {
+        'I': 1,
+        'V': 5,
+        'X': 10,
+        'L': 50,
+        'C': 100,
+        'D': 500,
+        'M': 1000,
+    }
+
+    # Vérification de caractères autorisés
+    for ch in s:
+        if ch not in valeurs:
+            raise ValueError(f"Caractère invalide dans le nombre romain : '{ch}'")
+
+    # Algorithme de conversion
+    total = 0
+    i = 0
+    while i < len(s):
+        valeur_courante = valeurs[s[i]]
+
+        # Regarde le symbole suivant (s’il existe) pour gérer la notation soustractive
+        if i + 1 < len(s):
+            valeur_suivante = valeurs[s[i + 1]]
+            if valeur_courante < valeur_suivante:
+                # Cas soustractif : ex. IV = 5-1, IX = 10-1, etc.
+                total += valeur_suivante - valeur_courante
+                i += 2          # on saute les deux caractères traités
+                continue
+
+        # Cas normal (ou soustraction invalide qui sera détectée plus tard)
+        total += valeur_courante
+        i += 1
+
+    # Validation de la forme romaine (optionnelle mais fortement conseillée)
+    # On reconstruit le nombre à partir du résultat et on compare avec l’entrée.
+    # Si les deux diffèrent, la notation d’origine était invalide.
+    if _entier_vers_roman(total) != s:
+        raise ValueError(f"Notation romaine invalide ou non canonique : '{s}'")
+
+    return total
+
+
+# ----------------------------------------------------------------------
+# Fonction auxiliaire (pour la validation ci‑dessus) : entier → romain
+def _entier_vers_roman(num: int) -> str:
+    """
+    Convertit un entier (1‑3999) en notation romaine canonique.
+    Cette fonction n’est utilisée que pour vérifier que la chaîne d’entrée
+    était bien formée.
+    """
+    if not (0 < num < 4000):
+        raise ValueError("Seuls les entiers de 1 à 3999 sont supportés.")
+
+    tables = [
+        (1000, "M"),
+        (900,  "CM"),
+        (500,  "D"),
+        (400,  "CD"),
+        (100,  "C"),
+        (90,   "XC"),
+        (50,   "L"),
+        (40,   "XL"),
+        (10,   "X"),
+        (9,    "IX"),
+        (5,    "V"),
+        (4,    "IV"),
+        (1,    "I"),
+    ]
+
+    result = []
+    for valeur, symbole in tables:
+        while num >= valeur:
+            result.append(symbole)
+            num -= valeur
+    return "".join(result)
+
+
+# ----------------------------------------------------------------------
+# Exemple d’utilisation
+if __name__ == "__main__":
+    tests = [
+        "III",      # 3
+        "IV",       # 4
+        "IX",       # 9
+        "LVIII",    # 58
+        "MCMXCIV",  # 1994
+        "MMXXIII",  # 2023
+        "   m d x c  ", # 1510 (avec espaces et minuscules)
+    ]
+
+    for roman in tests:
+        try:
+            entier = roman_vers_entier(roman)
+            print(f"{roman!r} → {entier}")
+        except ValueError as e:
+            print(f"Erreur pour {roman!r} : {e}")
+```
+
+### Explication de l’algorithme
+
+1. **Normalisation** – On met tout en majuscules et on enlève les espaces éventuels.
+2. **Parcours du texte** – On lit le nombre caractère par caractère.
+   * Si le symbole courant a une valeur **inférieure** au symbole qui le suit, on est dans un cas de notation soustractive (`IV`, `IX`, `XL`, …) : on ajoute la différence et on saute les deux caractères.
+   * Sinon, on ajoute simplement la valeur du symbole courant.
+3. **Validation** – La notation romaine possède une forme « canonique » (par ex. `IIII` n’est pas valide).  
+   Pour détecter ces cas, on reconstruit le nombre obtenu avec la fonction auxiliaire `_entier_vers_roman` et on compare le résultat avec la chaîne d’entrée. Si elles diffèrent, on lève une `ValueError`.
+
+### Points forts
+
+* **Gestion des majuscules/minuscules** et des espaces.
+* **Détection d’erreurs** : caractères illégaux, notation non canonique, chaîne vide.
+* **Limite raisonnable** : la fonction accepte les nombres de 1 à 3999, ce qui correspond à la portée classique des nombres romains (sans barres de multiplication).  
+  Vous pouvez facilement l’étendre en ajoutant la prise en charge des barres (`|V|` = 5000) si besoin.
+
+N’hésitez pas à adapter la fonction selon vos contraintes (par ex. accepter les notations non canoniques ou supporter des valeurs supérieures à 3999). Bon codage !

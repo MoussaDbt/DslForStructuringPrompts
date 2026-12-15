@@ -1,0 +1,16 @@
+Rédige un courriel professionnel demandant au superviseur son avis sur le rapport financier trimestriel préparé.
+
+Contraintes :
+- Rester concis et aller droit au but.
+- Poser des questions ciblées sur les points indiqués.
+
+Contexte (à respecter strictement) :
+Retour du superviseur sur un rapport financier trimestriel.  
+Tu ne dois traiter que les éléments suivants :  
+- Analyse des données  
+- Style de présentation  
+- Clarté des conclusions  
+
+Ignore tout autre sujet.
+
+Produit final : texte du courriel uniquement.

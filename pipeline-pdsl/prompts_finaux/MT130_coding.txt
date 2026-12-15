@@ -1,0 +1,3 @@
+Tâche : Implémenter un programme qui trouve les éléments communs de deux tableaux.  
+Contraintes : Ne pas utiliser de structures de données supplémentaires.  
+Sortie attendue : Code uniquement.

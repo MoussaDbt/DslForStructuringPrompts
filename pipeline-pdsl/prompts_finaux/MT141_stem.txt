@@ -1,0 +1,3 @@
+Contexte : Physique quantique.  
+En vous limitant strictement à ce contexte (et en ignorant tout élément hors de ce domaine), expliquez la superposition quantique et sa relation avec l’intrication quantique.  
+Répondez en texte clair et complet.

@@ -1,0 +1,7 @@
+Contexte : Un matin après le lever du soleil, Suresh se tient debout face à un poteau dont l’ombre tombe exactement à sa droite.  
+
+Tâche : Déterminer vers quel point cardinal l’ombre du poteau est dirigée.  
+
+Contraintes : Choisir entre est, sud, ouest et nord.  
+
+Expliquer le raisonnement étape par étape, puis fournir la réponse finale sous forme de texte.

@@ -1,0 +1,93 @@
+## Les principales menaces informatiques (2024‑2025)
+
+| **Catégorie** | **Description** | **Exemples notables** | **Conséquences typiques** | **Mesures de prévention clés** |
+|---|---|---|---|---|
+| **Malware (logiciels malveillants)** | Programmes conçus pour s’exécuter à l’insu de l’utilisateur et nuire à la confidentialité, l’intégrité ou la disponibilité des systèmes. | • **Trojan** (ex. Emotet) <br>• **Worms** (ex. WannaCry) <br>• **Rootkits** | Vol de données, prise de contrôle à distance, dégradation des performances. | • Antimalware à jour <br>• Whitelisting des applications <br>• Analyse comportementale en temps réel |
+| **Ransomware** | Variante du malware qui chiffre les fichiers et exige une rançon pour la clé de déchiffrement. | • **LockBit 3.0** <br>• **Hive** <br>• **Clop** (cibles industrielles) | Perte d’accès aux données critiques, interruption d’activité, coûts de récupération élevés. | • Sauvegardes hors‑ligne & testées <br>• Segmentation réseau <br>• Patch management rigoureux |
+| **Phishing & Spear‑phishing** | Courriels ou messages qui incitent l’utilisateur à divulguer des informations d’identification ou à télécharger du malware. | • Campagnes **Business Email Compromise (BEC)** <br>• Attaques **Clone Phishing** ciblant les cadres | Vol d’identifiants, fraude financière, compromission de comptes privilégiés. | • Sensibilisation continue <br>• Authentification multifacteur (MFA) <br>• Filtrage DMARC/DKIM/SPF |
+| **Attaques par déni de service distribué (DDoS)** | Saturation du trafic d’une cible pour la rendre indisponible. | • **Mirai** (IoT) <br>• **Lazarus Group** – DDoS contre les exchanges crypto | Interruption de services en ligne, perte de revenus, atteinte à la réputation. | • Scrubbing centers / CDN <br>• Rate‑limiting et firewalls applicatifs <br>• Plans de réponse DDoS |
+| **Menaces internes (Insider Threats)** | Acteurs légitimes (employés, sous‑traitants) qui abusent de leurs droits d’accès. | • Vol de bases clients par un administrateur <br>• Sabotage d’infrastructure par un ex‑employé | Fuite de données sensibles, altération de systèmes, coûts de remédiation. | • Principe du moindre privilège (PoLP) <br>• Surveillance des comportements (UEBA) <br>• Gestion du cycle de vie des comptes |
+| **Vulnérabilités de la chaîne d’approvisionnement** | Exploitation de failles dans les logiciels ou matériels fournis par des tiers. | • **SolarWinds Orion** <br>• **Log4j (CVE‑2021‑44228)** <br>• Compromission de bibliothèques open‑source (e.g., **event-stream**) | Insertion de backdoors, propagation à grande échelle, perte de confiance. | • SBOM (Software Bill of Materials) <br>• Analyse de la composition logicielle (SCA) <br>• Audits de fournisseurs |
+| **Zero‑day / Exploits avancés** | Attaques utilisant des failles non encore corrigées ou publiquement connues. | • Exploits **CVE‑2023‑23397** (Windows) <br>• **ProxyLogon** (Exchange) <br>• APTs (e.g., **APT29**, **APT41**) | Prise de contrôle totale, exfiltration silencieuse, mouvements latéraux. | • Threat intelligence & patch rapide <br>• Détection d’anomalies réseau <br>• Sandboxing des exécutables |
+| **Ingénierie sociale (hors phishing)** | Manipulation psychologique pour obtenir un accès ou des informations. | • **Pretexting** (se faire passer pour le support IT) <br>• **Baiting** (USB infecté laissé dans les locaux) | Compromission d’identifiants, installation de malware, divulgation d’informations confidentielles. | • Formations interactives <br>• Politiques de vérification d’identité <br>• Contrôle physique des périphériques |
+| **Vulnérabilités IoT & OT** | Dispositifs connectés (caméras, capteurs, systèmes industriels) souvent mal sécurisés. | • Botnet **Mozi** (IoT) <br>• Attaques sur **SCADA** de réseaux électriques | Accès non autorisé aux réseaux critiques, sabotage physique, DDoS. | • Segmentation réseau (DMZ IoT) <br>• Authentification forte et certificats <br>• Mises à jour firmware automatisées |
+| **Menaces liées au cloud** | Exploitation de mauvaises configurations ou de services mal protégés. | • Fuites de données via **S3 bucket** mal configurés <br>• Attaques **credential stuffing** sur IAM | Exfiltration de données, facturation frauduleuse, compromission de workloads. | • CSPM (Cloud Security Posture Management) <br>• MFA sur comptes cloud <br>• Chiffrement des données au repos et en transit |
+| **Deepfake & IA malveillante** | Utilisation d’IA pour créer des contenus falsifiés ou automatiser des attaques. | • Deepfake vidéo pour du **CEO fraud** <br>• Génération de code malveillant (ex. **ChatGPT‑based malware**) | Escroqueries crédibles, automatisation de phishing, amplification de l’ingénierie sociale. | • Vérification de l’authenticité (watermark, détection AI) <br>• Politiques de validation des demandes sensibles <br>• Surveillance des modèles de génération de code |
+| **Attaques sur la chaîne d’approvisionnement logicielle (SCA)** | Injection de code malveillant dans des dépendances tierces. | • Compromission de **npm** packages (e.g., `event-stream`) <br>• **Supply chain attack** contre **SolarWinds** | Propagation à des milliers d’organisations, accès persistant. | • Analyse de provenance des paquets <br>• Signature de code <br>• Revue de sécurité des dépendances |
+
+---
+
+### 1. Panorama global des tendances (2023‑2025)
+
+| Tendance | Pourquoi c’est important | Impact sur les organisations |
+|---|---|---|
+| **Ransomware-as-a-Service (RaaS)** | Les groupes criminels offrent des kits complets à des « affiliés », augmentant le volume d’attaques. | Augmentation du nombre d’incidents, diversification des cibles (PME, hôpitaux, villes). |
+| **Convergence IT/OT** | Les réseaux industriels sont de plus en plus connectés au cloud. | Surface d’attaque élargie, nécessité d’une visibilité unifiée. |
+| **Évolution du phishing vers le “Business Email Compromise”** | Utilisation d’authentifications compromises et de faux comptes légitimes. | Fraudes financières de plusieurs millions d’euros. |
+| **Exploitation des modèles d’IA** | Génération d’exploits, automatisation du credential stuffing, deepfakes. | Accélération des campagnes, difficulté accrue de détection. |
+| **Réglementations renforcées** (ex. **NIS2**, **PCI DSS 4.0**, **LGPD**) | Obligation de notifier les incidents, de mettre en place des contrôles de sécurité. | Augmentation des exigences de conformité et des sanctions en cas de manquement. |
+
+---
+
+### 2. Cycle de vie d’une attaque typique
+
+1. **Reconnaissance** – Recherche d’informations publiques (OSINT), scanning d’adresses IP, enumeration de services.
+2. **Livraison** – Phishing, drive‑by download, exploit via vulnérabilité connue.
+3. **Exécution** – Déploiement du malware (trojan, ransomware) ou du script d’exploitation.
+4. **Établissement de la persistance** – Création de comptes, modification de registres, implantation de backdoors.
+5. **Escalade de privilèges** – Exploitation de vulnérabilités locales ou de droits d’administrateur.
+6. **Mouvement latéral** – Utilisation de pass‑the‑hash, RDP, SMB pour atteindre d’autres systèmes.
+7. **Action sur l’objectif** – Exfiltration de données, chiffrement, sabotage, extorsion.
+8. **Effacement des traces** – Nettoyage des logs, suppression de fichiers temporaires.
+
+**Le point faible** du cycle se trouve souvent à l’étape de **reconnaissance** et de **livraison** ; c’est là que les contrôles de prévention (MFA, filtrage, sensibilisation) sont les plus efficaces.
+
+---
+
+### 3. Guide de bonnes pratiques (framework CIS Controls v8)
+
+| **Contrôle** | **Action concrète** | **Bénéfice** |
+|---|---|---|
+| **1. Inventaire et contrôle des actifs** | Utiliser un CMDB automatisé pour suivre chaque endpoint, serveur, IoT. | Réduction du « blind spot » et priorisation des patchs. |
+| **2. Gestion des vulnérabilités** | Scans hebdomadaires, priorisation CVSS ≥7, patch dans les 48 h. | Limite les fenêtres d’exploitation zero‑day. |
+| **3. Gestion des comptes privilégiés** | MFA obligatoire, gestion du cycle de vie, vaulting des secrets. | Empêche l’escalade de privilèges. |
+| **4. Protection des données** | Chiffrement AES‑256 au repos, TLS 1.3 en transit, DLP. | Minimise l’impact d’une fuite. |
+| **5. Sécurisation des configurations** | Baselines CIS Benchmarks, audit continu, automatisation via IaC. | Empêche les mauvaises configurations cloud/OT. |
+| **6. Maintenance et journalisation** | SIEM avec corrélation d’événements, retention 90 jours. | Détection rapide des comportements anormaux. |
+| **7. Sensibilisation** | Sessions de phishing simulation mensuelles, formation ludique. | Diminution du taux de clics sur phishing de >50 %. |
+| **8. Réponse aux incidents** | Playbooks automatisés (SOAR), exercices tabletop chaque trimestre. | Réduction du MTTR (Mean Time To Respond) à <4 h. |
+
+---
+
+### 4. Checklist rapide à déployer (pour un PME)
+
+| ✅ | Action | Délai recommandé |
+|---|---|---|
+| 1 | **MFA** sur tous les accès cloud et VPN | Immédiat |
+| 2 | **Sauvegarde 3‑2‑1** (3 copies, 2 supports différents, 1 hors‑site) | 1 semaine |
+| 3 | **Patch OS & apps** (Windows, macOS, Linux, CMS) | 48 h après publication |
+| 4 | **Antivirus/EDR** avec mise à jour automatique | Immédiat |
+| 5 | **Filtrage d’e‑mail** (DMARC/DKIM/SPF + sandbox) | 2 semaines |
+| 6 | **Formation phishing** (simulation) | Tous les 3 mois |
+| 7 | **Inventaire des appareils IoT** et isolation réseau | 1 mois |
+| 8 | **Plan de réponse** (contact CSIRT, procédures) | 1 mois |
+| 9 | **Vérification des permissions** (principe du moindre privilège) | 1 mois |
+| 10 | **Test de restauration** des sauvegardes | Tous les 6 mois |
+
+---
+
+## Conclusion
+
+Les menaces informatiques évoluent constamment, mais on observe trois **axes majeurs** qui structurent le paysage actuel :
+
+1. **Automatisation et service-as-a-crime** (RaaS, IA générative) → plus d’attaques, plus rapides.
+2. **Convergence des environnements** (cloud, IoT, OT) → surface d’attaque élargie.
+3. **Sophistication du social engineering** (deepfake, BEC) → besoin de formation humaine et de contrôles d’identité forts.
+
+En combinant **technologie** (EDR, CSPM, Zero‑Trust), **processus** (patch management, réponse aux incidents) et **personnes** (sensibilisation continue, culture de la sécurité), les organisations peuvent réduire significativement le risque et limiter l’impact d’une compromission.
+
+> **Rappel** : la cybersécurité n’est jamais « terminée » ; elle requiert une **veille permanente**, un **apprentissage continu** et une **adaptation** aux nouvelles tactiques des adversaires.  
+
+---  
+
+*Ce tableau synthétique peut être utilisé comme support de présentation (PowerPoint, PDF) ou comme base de discussion lors d’un audit de sécurité.*

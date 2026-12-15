@@ -1,0 +1,13 @@
+{
+    "Task": "Déterminer où se trouve la Maison Blanche.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Une belle maison rouge est à gauche, une serre hypnotique à droite et un lieu attrayant rose flamboyant juste devant",
+            "include_items": [],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

@@ -1,0 +1,30 @@
+{
+    "Task": "Ecris une fonction Python {{nom_fonction}}(s) qui convertit un nombre romain en entier.",
+    "Constraints": [
+        "Accepter les lettres minuscules et majuscules",
+        "Lever une ValueError si la chaine est vide ou contient un caractere invalide",
+        "Repondre uniquement avec le code dans un bloc python"
+    ],
+    "Inputs": [],
+    "MustacheInputs": [
+        {
+            "name": "nom_fonction",
+            "description": "Nom de la fonction Python a ecrire",
+            "default": "roman_vers_entier"
+        }
+    ],
+    "PromptTechniques": [
+        {
+            "type": "Persona",
+            "role": "Developpeur Python senior"
+        },
+        {
+            "type": "FewShot",
+            "Exemples": [
+                "Entree 'XIV', sortie 14",
+                "Entree 'mcmxciv', sortie 1994"
+            ]
+        }
+    ],
+    "Output": "Code"
+}

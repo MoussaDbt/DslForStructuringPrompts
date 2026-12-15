@@ -1,0 +1,16 @@
+Construisez le plan d’un article de blog comparant deux modèles de smartphones populaires.
+
+**Contraintes**  
+- Le plan doit contenir **au maximum 200 mots**.  
+- Il doit **inclure les points clés** et des **sous‑titres**.
+
+**Contexte (ContextManager)**  
+Vous devez vous limiter au contexte suivant : **« Comparaison de deux smartphones »**.  
+Incluez uniquement les éléments suivants dans le plan :  
+- **Caractéristiques**  
+- **Performances**  
+- **Expérience utilisateur**  
+
+Aucun autre élément ne doit être pris en compte.
+
+Rédigez votre réponse sous forme de texte clair, structuré en titres et sous‑titres, respectant les contraintes indiquées.

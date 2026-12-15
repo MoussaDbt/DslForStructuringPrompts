@@ -1,0 +1,3 @@
+Tâche : Écrire une fonction qui trouve l’élément majoritaire d’un tableau d’entiers.  
+Contrainte : Utiliser l’algorithme de vote de Boyer‑Moore.  
+Sortie attendue : uniquement le code de la fonction, sans aucune explication ni commentaire supplémentaire.

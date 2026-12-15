@@ -1,0 +1,5 @@
+Explique la différence entre les réactions exothermiques et endothermiques.  
+Contexte : Réactions exothermiques et endothermiques.  
+Inclure uniquement les critères permettant de les distinguer (et rien d’autre).  
+Contraintes : fournir un exemple concret.  
+Réponds en texte clair.

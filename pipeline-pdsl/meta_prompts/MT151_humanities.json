@@ -1,0 +1,19 @@
+{
+    "Task": "Présenter les liens entre les indicateurs économiques et expliquer les effets des politiques publiques sur ces indicateurs.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Indicateurs et politiques économiques",
+            "include_items": [
+                "PIB",
+                "Inflation",
+                "Taux de chômage",
+                "Politique fiscale",
+                "Politique monétaire"
+            ],
+            "exclude_items": []
+        }
+    ],
+    "Output": "Text"
+}

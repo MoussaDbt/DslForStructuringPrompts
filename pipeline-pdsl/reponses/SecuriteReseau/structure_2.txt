@@ -1,0 +1,43 @@
+**Analyse en chaîne – Sécurité informatique en entreprise**  
+
+---
+
+### 1️⃣ Phishing  
+**Identification**  
+- Courriels ou messages qui imitent une source fiable (banque, RH, fournisseur).  
+- Objectif : inciter le destinataire à divulguer des identifiants, à cliquer sur un lien malveillant ou à ouvrir une pièce‑jointe infectée.  
+
+**Prévention**  
+- **Sensibilisation continue** : sessions de formation + simulations de phishing trimestrielles.  
+- **Filtrage avancé** : passerelles mail avec détection d’URL suspectes et pièces jointes dangereuses.  
+- **MFA (authentification multifacteur)** : même si les identifiants sont compromis, l’accès reste bloqué sans le second facteur.  
+
+---
+
+### 2️⃣ Ransomware  
+**Identification**  
+- Logiciel malveillant qui chiffre les données de l’entreprise et exige une rançon pour les décrypter.  
+- Souvent introduit via un fichier joint de phishing, une vulnérabilité non patchée ou un accès à distance non sécurisé.  
+
+**Prévention**  
+- **Sauvegardes régulières** : copies hors‑ligne ou dans le cloud, testées mensuellement.  
+- **Gestion des correctifs** : patching systématique des OS, applications et firmware.  
+- **Segmentation du réseau** : limiter la propagation du chiffrement en isolant les zones critiques.  
+- **Endpoint Protection** : solutions anti‑malware avec détection comportementale.  
+
+---
+
+### 3️⃣ Attaques DDoS (Déni de service distribué)  
+**Identification**  
+- Inondation de trafic vers un serveur ou une application, rendant le service indisponible pour les utilisateurs légitimes.  
+- Peut viser les sites web, les API internes ou les services cloud.  
+
+**Prévention**  
+- **Solution de mitigation** : services anti‑DDoS (cloud ou sur site) qui filtrent le trafic anormal.  
+- **Redondance et répartition de charge** : architecture multi‑région et équilibrage (load balancer) pour absorber les pics.  
+- **Plan de réponse** : procédures documentées, contacts ISP et équipes techniques pour activer rapidement les filtres.  
+
+---
+
+**Synthèse**  
+En suivant ces étapes – **identifier** chaque vecteur, puis **mettre en œuvre** les mesures de prévention adaptées – les entreprises renforcent leur posture face aux menaces les plus courantes. La combinaison de formation humaine, de contrôles techniques et de plans d’intervention permet de réduire significativement le risque d’incident.

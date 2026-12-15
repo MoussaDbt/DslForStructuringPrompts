@@ -1,0 +1,1 @@
+Composez une courte histoire captivante. Commencez exactement par la phrase : « La vieille maison abandonnée au bout de la rue renfermait un secret que personne n'avait jamais découvert. ». Fournissez uniquement le texte de l’histoire en sortie.

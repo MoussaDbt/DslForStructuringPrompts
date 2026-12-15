@@ -1,0 +1,17 @@
+{
+    "Task": "Trouver le reste de la division du double de X par 4.",
+    "Constraints": [],
+    "PromptTechniques": [
+        {
+            "type": "ContextManager",
+            "context": "Le reste de la division de X par 10 est 4",
+            "include_items": [],
+            "exclude_items": []
+        },
+        {
+            "type": "ChainOfThought",
+            "reasoning_cue": "Justifier le résultat à l’aide des propriétés des restes de division."
+        }
+    ],
+    "Output": "Text"
+}

@@ -1,0 +1,3 @@
+Contexte : Sommets du triangle : (0, 0), (-1, 1) et (3, 3).  
+Calculer l’aire du triangle.  
+Présenter la méthode utilisée et les étapes essentielles du calcul de l’aire.
