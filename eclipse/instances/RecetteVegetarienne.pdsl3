@@ -1,0 +1,26 @@
+Prompt RecetteVegetarienne {
+
+    variables (
+        plat : "Plat a cuisiner" = "lasagnes",
+        personnes : "Nombre de personnes" = "4"
+    )
+
+    Task "Propose une recette de {{plat}} pour {{personnes}} personnes."
+
+    constraints {
+        "Limiter la reponse a 200 mots",
+        "Donner des quantites precises"
+    }
+
+    prompttechnique (
+        Persona "Chef cuisinier specialise en cuisine vegetarienne",
+
+        ContextManager {
+            context "Recette vegetarienne"
+            include_items ( "Ingredients", "Preparation", "Cuisson" )
+            exclude_items ( "Boeuf", "Porc", "Poulet", "Jambon" )
+        }
+    )
+
+    output OutputFormat Text
+}

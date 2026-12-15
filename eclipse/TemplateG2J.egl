@@ -1,0 +1,83 @@
+{ 
+	"Task": "[%=prompt.task.text%]",
+	"Constraints": [
+			[% for (constraint in prompt.task.constraint) { %]	
+				"[%=constraint.text%]" [% if (hasMore) { %], [% } %]
+			[% } %]	
+	],
+	
+	"Inputs": [
+			[% for (input in prompt.input) { %]	
+				{
+					"name": "[%=input.name%]",
+					"type": "[%=input.type%]",
+					"path": [% if (input.path.isDefined()) { %]"[%=input.path%]"[% } else { %]null[% } %]
+				} [% if (hasMore) { %], [% } %]
+			[% } %]	
+	],
+	
+	"MustacheInputs": [
+			[% for (variable in prompt.mustacheinput) { %]	
+				{
+					"name": "[%=variable.name%]",
+					"description": [% if (variable.description.isDefined()) { %]"[%=variable.description%]"[% } else { %]null[% } %],
+					"default": [% if (variable.defaultValue.isDefined()) { %]"[%=variable.defaultValue%]"[% } else { %]null[% } %]
+				} [% if (hasMore) { %], [% } %]
+			[% } %]	
+	],
+	
+	"PromptTechniques": [
+			[% for (technique in prompt.prompttechnique) { %]	
+				[% if (technique.isTypeOf(Persona)) { %]
+					{
+						"type": "Persona",
+						"role": "[%=technique.role%]"
+					
+					}
+				[% } else if (technique.isTypeOf(ContextManager)) { %]	
+					{
+						"type": "ContextManager",
+						"context": [% if (technique.context.isDefined()) { %]
+							"[%=technique.context%]"[% } else { %]null[% } %],
+						"include_items": [
+											[% for (item in technique.include_items) { %]	
+												"[%=item%]" [% if (hasMore) { %], [% } %]
+											[% } %]	
+										 ],
+										 
+						"exclude_items": [
+											[% for (item in technique.exclude_items) { %]	
+												"[%=item%]" [% if (hasMore) { %], [% } %]
+											[% } %]	
+										 ]		
+					}
+				[% } else if (technique.isTypeOf(FewShot)) { %]	
+					{
+						"type": "FewShot",
+						"Exemples": [
+										[% for (exemple in technique.exemples) { %]	
+											"[%=exemple.text%]" [% if (hasMore) { %], [% } %]
+										[% } %]	
+									]
+					
+					}
+				[% } else if (technique.isTypeOf(ChainOfThought)) { %]
+					{
+						"type": "ChainOfThought",
+						"reasoning_cue": "[%=technique.reasoning_cue%]"
+					
+					}
+				[% } else { %]
+					{
+						"type": "PlanSolve",
+						"plan": "[%=technique.plan%]"
+					
+					}
+				[% } %]
+				
+				[% if (hasMore) { %], [% } %]
+			[% } %]		
+	],
+	
+	"Output": "[%=prompt.output.type%]"
+}

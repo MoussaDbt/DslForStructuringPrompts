@@ -1,0 +1,24 @@
+Prompt ResumeArticle {
+
+    inputs ( article Document from "fichiers/article_autobus.txt" )
+
+    variables ( public : "Public cible du resume" = "des eleves du secondaire" )
+
+    Task "Resume l'article joint pour {{public}}."
+
+    constraints {
+        "Limiter le resume a 100 mots",
+        "Utiliser des phrases courtes"
+    }
+
+    prompttechnique (
+        ContextManager {
+            context "Article de presse joint"
+            include_items ( "Autobus electriques", "Bornes de recharge", "2028" )
+        },
+
+        Plan "Identifier l'idee principale, puis les chiffres cles, puis les consequences"
+    )
+
+    output OutputFormat Text
+}

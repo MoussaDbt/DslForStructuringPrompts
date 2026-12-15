@@ -1,0 +1,38 @@
+
+Prompt SecuriteReseau {
+
+    Task "Presenter les principales menaces informatiques"
+
+    constraints {
+        "Limiter la reponse a 300 mots",
+        "Utiliser un langage accessible"
+    }
+
+    prompttechnique (
+        Persona "Expert en cybersecurite",
+
+        ChainOfThought "Organiser l'analyse par etapes",
+
+        ContextManager {
+            context "Securite informatique des entreprises"
+            include_items (
+			        "Phishing",
+			        "Ransomware",
+			        "Attaques DDoS"
+    		)
+            exclude_items (
+			        "Securite physique",
+			        "Securite domestique"
+    		)
+        },
+
+        Plan "Identifier les menaces et proposer des solutions",
+        
+        FewShot exemples {
+            "Menace : Phishing. Consequences : Vol de donnees et compromission des comptes. Prevention : Former les employes et activer l'authentification multifacteur.",
+            "Menace : Ransomware. Consequences : Chiffrement des fichiers et arret des activites. Prevention : Faire des sauvegardes regulieres et mettre a jour les logiciels."
+        }
+    )
+
+    output OutputFormat Text
+    }
