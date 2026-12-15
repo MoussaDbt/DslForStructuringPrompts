@@ -96,30 +96,8 @@ public class PDsl3Validator extends AbstractPDsl3Validator {
 		}
 	}
 
-	// Regle 3 : pas deux variables ni deux fichiers joints avec le meme nom,
-	// et pas de nom partage entre une variable et un fichier joint
-	@Check
-	public void checkNomsUniques(Prompt prompt) {
-		Set<String> noms = new HashSet<>();
-		for (MustacheInput variable : prompt.getMustacheinput()) {
-			if (!noms.add(variable.getName())) {
-				error("La variable '" + variable.getName() + "' est declaree deux fois",
-						variable, PdslPackage.Literals.MUSTACHE_INPUT__NAME);
-			}
-		}
-		Set<String> fichiers = new HashSet<>();
-		for (Input input : prompt.getInput()) {
-			if (!fichiers.add(input.getName())) {
-				error("Le fichier joint '" + input.getName() + "' est declare deux fois",
-						input, PdslPackage.Literals.INPUT__NAME);
-			} else if (noms.contains(input.getName())) {
-				error("'" + input.getName() + "' est a la fois une variable et un fichier joint",
-						input, PdslPackage.Literals.INPUT__NAME);
-			}
-		}
-	}
 
-	// Regle 4 : un fichier joint devrait indiquer quel fichier joindre
+	// Regle 3 : un fichier joint devrait indiquer quel fichier joindre
 	@Check
 	public void checkCheminFichier(Input input) {
 		if (input.getPath() == null || input.getPath().isBlank()) {
