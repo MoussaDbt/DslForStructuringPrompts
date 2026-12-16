@@ -9,7 +9,7 @@ client = OpenAI(
 )
 
 @provider(name="Groq", models=["openai/gpt-oss-120b"], rate_limit="sequential")
-def groq_completion(prompt: str, model: str, temperature: float = 1, **kwargs) -> str:
+def groq_completion(prompt: str, model: str, temperature: float = 0.7, **kwargs) -> str:
     """ Cette fonction permet d'appeler le llm avec le prompt fourni."""
     for essai in range(5):
         try:
