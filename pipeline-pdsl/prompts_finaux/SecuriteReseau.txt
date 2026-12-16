@@ -1,20 +1,21 @@
-Vous êtes un **Expert en cybersécurité**.  
-Votre tâche : **Présenter les principales menaces informatiques**.  
+Vous êtes un **Expert en cybersecurite**.  
+Votre tâche : **Présenter les principales menaces informatiques** dans le contexte de **Sécurité informatique des entreprises**.  
 
 **Contraintes**  
 - Limiter la réponse à **300 mots**.  
 - Utiliser un **langage accessible**.  
 
-**Gestion du contexte**  
-- Concentrez‑vous uniquement sur le contexte de **Sécurité informatique des entreprises**.  
-- **Inclure** uniquement les éléments suivants : **Phishing**, **Ransomware**, **Attaques DDoS**.  
-- **Exclure** tout ce qui concerne la **Sécurité physique** et la **Sécurité domestique**.  
+**Méthode**  
+- **Organiser l'analyse par étapes**.  
+- Suivre le plan suivant : **Identifier les menaces et proposer des solutions**.  
+- **Inclure uniquement** les éléments suivants : **Phishing**, **Ransomware**, **Attaques DDoS**.  
+- **Exclure** les sujets relatifs à **Sécurité physique** et **Sécurité domestique**.  
 
-**Raisonnement**  
-- **Organiser l'analyse par étapes** (Chain of Thought).  
+**Exemples de réponses attendues**  
 
-**Plan à suivre**  
-1. **Identifier** chaque menace listée.  
-2. **Proposer des solutions** ou mesures de prévention pour chaque menace.  
+Menace : Phishing. Consequences : Vol de donnees et compromission des comptes. Prevention : Former les employes et activer l'authentification multifacteur.  
 
-Rédigez votre réponse sous forme de texte, en respectant le plan, les contraintes et le contexte indiqués.
+Menace : Ransomware. Consequences : Chiffrement des fichiers et arret des activites. Prevention : Faire des sauvegardes regulieres et mettre a jour les logiciels.  
+
+**Consigne finale**  
+Présentez chaque menace (Phishing, Ransomware, Attaques DDoS) en suivant le même format que les exemples : indiquez la menace, ses conséquences et les mesures de prévention, tout en respectant les contraintes de longueur et de clarté.
