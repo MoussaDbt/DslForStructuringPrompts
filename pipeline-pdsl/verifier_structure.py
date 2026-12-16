@@ -9,7 +9,7 @@ SEUIL = 0.6
 
 
 def element_present(texte_element, mots_du_prompt):
-    """ Cette fonction permet de vérifier si un élément(les mot des elemets du json) du 
+    """ Cette fonction permet de vérifier si un élément (les mots des élémets du json) du 
     modèle est présent dans le prompt généré."""
     mots = mots_importants(texte_element)
     if not mots:
