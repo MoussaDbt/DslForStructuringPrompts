@@ -1,3 +1,10 @@
+""" Ce fichier permet d'evaluer les prompts généres pour certaines instancespour l'évaluation B
+(evaluation de la qualité des réponses du llm) en comparant les prompts générés avec les prompts 
+classiques(sans passé par notre solution).
+Nous avons choisi 5 instances pour cette évaluation : SecuriteReseau, RomainVersEntier, FrequenceMots, RecetteVegetarienne et ResumeArticle.
+Pour chaque instance, nous générons deux prompts : le prompt généré par notre solution et le prompt classique (sans passer par notre solution). 
+Ensuite, nous envoyons ces prompts au llm et nous enregistrons les réponses dans le dossier reponses/nom_instance/prompt_version_essai.txt."""
+
 import json
 import time
 from pathlib import Path
@@ -8,12 +15,6 @@ from template import InstantiateTemplate
 
 NB_ESSAIS = 5
 PAUSE = 3
-""" Ce fichier permet d'evaluer les prompts généres pour certaines instancespour l'évaluation B
-(evaluation de la qualité des réponses du llm) en comparant les prompts générés avec les prompts 
-classiques(sans passé par notre solution).
-Nous avons choisi 2 instances pour cette évaluation : SecuriteReseau, RomainVersEntier.
-Pour chaque instance, nous générons deux prompts : le prompt généré par notre solution et le prompt classique (sans passer par notre solution). 
-Ensuite, nous envoyons ces prompts au llm et nous enregistrons les réponses dans le dossier reponses/nom_instance/prompt_version_essai.txt."""
 INSTANCES_EVALUATION_B = ["SecuriteReseau", "RomainVersEntier",
                           "FrequenceMots", "RecetteVegetarienne", "ResumeArticle"]
 TYPES_LISIBLES = ["Text", "Code", "Document"]
