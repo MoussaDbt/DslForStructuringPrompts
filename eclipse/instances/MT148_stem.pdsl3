@@ -1,0 +1,15 @@
+Prompt MT148_stem {
+    Task "Concevoir un système de chauffe-eau solaire pour un bâtiment résidentiel."
+    constraints {
+        "Fournir un plan de travail en cinq étapes"
+    }
+
+    prompttechnique (
+        ContextManager {
+            context "Chauffage solaire de l’eau dans un bâtiment résidentiel"
+            include_items ("Composants clés", "Points à prendre en compte lors de la conception")
+        }
+    )
+
+    output OutputFormat Text
+}

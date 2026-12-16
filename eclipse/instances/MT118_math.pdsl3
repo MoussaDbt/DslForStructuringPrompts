@@ -1,0 +1,11 @@
+Prompt MT118_math {
+    Task "Trouver le reste de la division du double de X par 4."
+
+    prompttechnique (
+        ContextManager {
+            context "Le reste de la division de X par 10 est 4"
+        }
+    )
+
+    output OutputFormat Text
+}

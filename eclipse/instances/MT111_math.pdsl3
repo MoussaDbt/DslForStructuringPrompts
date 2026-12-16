@@ -1,0 +1,11 @@
+Prompt MT111_math {
+    Task "Calculer l’aire du triangle."
+
+    prompttechnique (
+        ContextManager {
+            context "Sommets du triangle : (0, 0), (-1, 1) et (3, 3)"
+        }
+    )
+
+    output OutputFormat Text
+}

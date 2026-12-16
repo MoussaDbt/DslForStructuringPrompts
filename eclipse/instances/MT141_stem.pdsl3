@@ -1,0 +1,11 @@
+Prompt MT141_stem {
+    Task "Expliquer la superposition quantique et sa relation avec l’intrication quantique."
+
+    prompttechnique (
+        ContextManager {
+            context "Physique quantique"
+        }
+    )
+
+    output OutputFormat Text
+}

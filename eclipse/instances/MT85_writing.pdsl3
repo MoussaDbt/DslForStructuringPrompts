@@ -1,0 +1,9 @@
+Prompt MT85_writing {
+    Task "Décrire un personnage original et marquant."
+    constraints {
+        "Employer des images fortes et un langage créatif",
+        "Répondre en moins de deux paragraphes"
+    }
+
+    output OutputFormat Text
+}

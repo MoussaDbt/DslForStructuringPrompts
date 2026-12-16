@@ -1,0 +1,12 @@
+Prompt MT92_roleplay {
+    Task "Donner son avis sur les sèche-mains."
+    constraints {
+        "Ne pas commencer par une formule telle que « Comme Sheldon »"
+    }
+
+    prompttechnique (
+        Persona "Sheldon, personnage de The Big Bang Theory"
+    )
+
+    output OutputFormat Text
+}

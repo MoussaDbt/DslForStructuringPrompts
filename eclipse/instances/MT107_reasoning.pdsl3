@@ -1,0 +1,11 @@
+Prompt MT107_reasoning {
+    Task "Déterminer le lien de parenté entre A et C."
+
+    prompttechnique (
+        ContextManager {
+            context "A est le père de B ; B est le père de C"
+        }
+    )
+
+    output OutputFormat Text
+}

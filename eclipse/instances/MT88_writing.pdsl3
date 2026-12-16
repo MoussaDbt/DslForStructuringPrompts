@@ -1,0 +1,11 @@
+Prompt MT88_writing {
+    Task "Rédiger un paragraphe d’ouverture intrigant pour une nouvelle fictive."
+
+    prompttechnique (
+        ContextManager {
+            context "Un personnage découvre, en se réveillant un matin, qu’il peut voyager dans le temps"
+        }
+    )
+
+    output OutputFormat Text
+}

@@ -1,0 +1,8 @@
+Prompt MT150_stem {
+    Task "Expliquer l’influence des Alpes et du Rhin sur la sédentarité et l’agriculture en Europe occidentale."
+    constraints {
+        "Lister trois impacts"
+    }
+
+    output OutputFormat Text
+}

@@ -1,0 +1,15 @@
+Prompt MT146_stem {
+    Task "Expliquer la différence entre les réactions exothermiques et endothermiques."
+    constraints {
+        "Donner un exemple concret"
+    }
+
+    prompttechnique (
+        ContextManager {
+            context "Réactions exothermiques et endothermiques"
+            include_items ("Critères permettant de les distinguer")
+        }
+    )
+
+    output OutputFormat Text
+}

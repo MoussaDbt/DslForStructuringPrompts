@@ -1,0 +1,16 @@
+Prompt MT84_writing {
+    Task "Écrire un courriel persuasif pour convaincre un ami de devenir intervenant lors d’un événement local."
+    constraints {
+        "Rester concis",
+        "Présenter des arguments convaincants",
+        "Répondre à ses objections possibles"
+    }
+
+    prompttechnique (
+        ContextManager {
+            context "L’ami est introverti et déteste prendre la parole en public"
+        }
+    )
+
+    output OutputFormat Text
+}

@@ -1,0 +1,8 @@
+Prompt MT160_humanities {
+    Task "Recommander cinq films documentaires primés à étudier par des cinéastes en devenir."
+    constraints {
+        "Présenter brièvement le contexte de chaque documentaire"
+    }
+
+    output OutputFormat Text
+}

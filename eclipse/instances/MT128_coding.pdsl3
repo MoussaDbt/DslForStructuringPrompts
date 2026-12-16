@@ -1,0 +1,11 @@
+Prompt MT128_coding {
+    Task "Implémenter une fonction qui calcule B_n."
+
+    prompttechnique (
+        ContextManager {
+            context "B_n désigne le nombre d’arbres binaires à n sommets dans lesquels chaque sommet possède zéro ou deux fils"
+        }
+    )
+
+    output OutputFormat Code
+}

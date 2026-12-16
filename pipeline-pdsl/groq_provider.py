@@ -8,8 +8,9 @@ client = OpenAI(
     base_url="https://api.groq.com/openai/v1",
 )
 
-@provider(name="Groq", emoji="⚡", models=["openai/gpt-oss-120b"], rate_limit="sequential")
-def groq_completion(prompt: str, model: str, temperature: float = 0.7, **kwargs) -> str:
+@provider(name="Groq", models=["openai/gpt-oss-120b"], rate_limit="sequential")
+def groq_completion(prompt: str, model: str, temperature: float = 1, **kwargs) -> str:
+    """ Cette fonction permet d'appeler le llm avec le prompt fourni."""
     for essai in range(5):
         try:
             reponse = client.chat.completions.create(

@@ -1,0 +1,15 @@
+Prompt MT109_reasoning {
+    Task "Déterminer vers quel point cardinal l’ombre du poteau est dirigée."
+    constraints {
+        "Choisir entre est, sud, ouest et nord"
+    }
+
+    prompttechnique (
+        ContextManager {
+            context "Un matin après le lever du soleil, Suresh se tient debout face à un poteau dont l’ombre tombe exactement à sa droite"
+        },
+        ChainOfThought "Expliquer le raisonnement"
+    )
+
+    output OutputFormat Text
+}

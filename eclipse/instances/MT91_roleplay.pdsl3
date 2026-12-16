@@ -1,0 +1,13 @@
+Prompt MT91_roleplay {
+    Task "Expliquer pourquoi il faut aller sur Mars."
+    constraints {
+        "Imiter autant que possible la manière de parler d’Elon Musk",
+        "Conserver le rôle dans la suite de la conversation"
+    }
+
+    prompttechnique (
+        Persona "Elon Musk"
+    )
+
+    output OutputFormat Text
+}

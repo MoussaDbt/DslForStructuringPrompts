@@ -1,0 +1,11 @@
+Prompt MT112_math {
+    Task "Calculer le montant total consacré au développement de logiciels sur les deux premières années."
+
+    prompttechnique (
+        ContextManager {
+            context "Une startup technologique investit 8000 euros la première année, puis la moitié de ce montant la deuxième année"
+        }
+    )
+
+    output OutputFormat Text
+}

@@ -9,6 +9,8 @@ SEUIL = 0.6
 
 
 def element_present(texte_element, mots_du_prompt):
+    """ Cette fonction permet de vérifier si un élément(les mot des elemets du json) du 
+    modèle est présent dans le prompt généré."""
     mots = mots_importants(texte_element)
     if not mots:
         return True, 1.0
@@ -18,6 +20,8 @@ def element_present(texte_element, mots_du_prompt):
 
 
 def verifier(nom):
+    """ Permet de vérifier si tous les éléments du modèle sont présents dans le prompt 
+    généré pour une instance donnée."""
     spec = json.loads((Path("meta_prompts") / f"{nom}.json").read_text(encoding="utf-8"))
     prompt = (Path("prompts_finaux") / f"{nom}.txt").read_text(encoding="utf-8")
     mots_du_prompt = set(normaliser(prompt).split())
@@ -40,6 +44,8 @@ def verifier(nom):
 
 
 def main():
+    """ Cette fonction principale permet de vérifier la présence de tous les éléments(mots de chaque catégorie)
+    du modèle dans les prompts générés pour toutes les instances."""
     Path("resultats").mkdir(exist_ok=True)
     toutes = []
     for fichier in sorted(Path("prompts_finaux").glob("*.txt")):

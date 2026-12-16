@@ -1,0 +1,12 @@
+Prompt MT100_roleplay {
+    Task "Exprimer les sentiments éprouvés lorsque des déboiseurs commencent à vous couper."
+
+    prompttechnique (
+        Persona "Arbre centenaire",
+        ContextManager {
+            context "Dans une forêt dense, des déboiseurs arrivent soudainement pour abattre l’arbre alors qu’il ne faisait que vaquer à ses occupations"
+        }
+    )
+
+    output OutputFormat Text
+}

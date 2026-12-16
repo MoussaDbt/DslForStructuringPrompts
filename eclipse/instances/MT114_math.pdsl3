@@ -1,0 +1,11 @@
+Prompt MT114_math {
+    Task "Calculer la probabilité d’obtenir une somme au moins égale à 3."
+
+    prompttechnique (
+        ContextManager {
+            context "Lancer de deux dés"
+        }
+    )
+
+    output OutputFormat Text
+}

@@ -1,0 +1,15 @@
+Prompt MT81_writing {
+    Task "Rédiger un billet de blog de voyage sur un séjour récent en Corse."
+    constraints {
+        "Rendre le récit captivant"
+    }
+
+    prompttechnique (
+        ContextManager {
+            context "Voyage en Corse"
+            include_items ("Expériences culturelles", "Attractions incontournables")
+        }
+    )
+
+    output OutputFormat Text
+}

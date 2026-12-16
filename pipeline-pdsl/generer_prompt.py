@@ -41,7 +41,7 @@ def main():
         print(f"Generation du prompt final pour {fichier.stem}...")
         prompt_final = appeler_llm(meta_prompt, temperature=0)
         sortie.write_text(prompt_final.strip(), encoding="utf-8")
-        print(f"  -> {sortie}")
+        
 
 
 if __name__ == "__main__":

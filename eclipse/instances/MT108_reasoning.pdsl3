@@ -1,0 +1,11 @@
+Prompt MT108_reasoning {
+    Task "Identifier le mot qui ne va pas avec les autres."
+
+    prompttechnique (
+        ContextManager {
+            context "Mots proposés : pneu, volant, voiture, moteur"
+        }
+    )
+
+    output OutputFormat Text
+}

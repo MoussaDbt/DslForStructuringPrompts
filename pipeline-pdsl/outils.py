@@ -17,8 +17,8 @@ MOTS_FORMAT = {
     "Audio": ["audio"],
 }
 
-
 def normaliser(texte):
+    """ Cette fonction permet de normaliser un texte en supprimant les accents, les caractères spéciaux et en le mettant en minuscules."""
     texte = texte.replace("œ", "oe").replace("Œ", "OE").replace("æ", "ae").replace("Æ", "AE")
     texte = unicodedata.normalize("NFD", texte)
     texte = "".join(c for c in texte if unicodedata.category(c) != "Mn")
@@ -27,15 +27,18 @@ def normaliser(texte):
 
 
 def mots_importants(texte):
+    """ cette fonction permet de récupérer les mots importants d'un texte en supprimant les mots vides du texte."""
     return [m for m in normaliser(texte).split() if m not in MOTS_VIDES and len(m) > 1]
 
 
 def placeholders(texte):
+    """Cette fonction permet de récupérer les variables mustaches d'un texte."""
     return sorted(set(re.findall(r"\{{2}\s*(\w+)\s*\}{2}", texte)))
 
 
 def elements_du_modele(spec):
     """Liste (categorie, texte) de tous les elements du modele presents dans le JSON."""
+
     elements = [("Tache", spec["Task"])]
     for fichier in spec.get("Inputs", []):
         if isinstance(fichier, dict):

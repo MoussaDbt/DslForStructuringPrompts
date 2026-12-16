@@ -1,0 +1,8 @@
+Prompt MT87_writing {
+    Task "Composer une courte histoire captivante."
+    constraints {
+        "Commencer exactement par la phrase : La vieille maison abandonnée au bout de la rue renfermait un secret que personne n'avait jamais découvert."
+    }
+
+    output OutputFormat Text
+}

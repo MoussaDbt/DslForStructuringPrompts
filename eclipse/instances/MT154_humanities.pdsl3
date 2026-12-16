@@ -1,0 +1,14 @@
+Prompt MT154_humanities {
+    Task "Élaborer un plan de leçon d’histoire qui intègre des techniques de théâtre, de mime ou d’art dramatique."
+    constraints {
+        "Prévoir trois cours de 45 minutes chacun sur trois jours"
+    }
+
+    prompttechnique (
+        ContextManager {
+            context "Guerres de l’opium entre la Chine et la Grande-Bretagne ; niveau scolaire 9e-10e"
+        }
+    )
+
+    output OutputFormat Text
+}

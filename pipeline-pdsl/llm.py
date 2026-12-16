@@ -10,7 +10,11 @@ client = OpenAI(
 MODELE = "openai/gpt-oss-120b"
 
 
-def appeler_llm(prompt, temperature=0.7):
+def appeler_llm(prompt, temperature=0):
+    """ Cette fonction permet d'appeler le llm avec le prompt fourni.
+    Plusieurs essais sont effectués afin d'eviter les erreurs
+    si le llm ne répond pas aprés 5 essais, une exception est levée sinon
+    on retourne la réponse des que le llm répond."""
     for essai in range(5):
         try:
             reponse = client.chat.completions.create(

@@ -3,19 +3,25 @@ import re
 
 
 def InstantiateTemplate(template, valeurs=None, variables_modele=None):
+    """ La fonction suviante permet d'intancier un template en utilisant les valeurs fournies par l'utiilisateur sinon demande les valeurs à l'utilisateur. 
+    Elle utilise la bibliothèque pystache pour effectuer le rendu du template avec les variables fournies."""
     noms = re.findall(r"\{{2}\s*(\w+)\s*\}{2}", template)
     variables = {}
     for nom in noms:
         if nom not in variables:
-            if valeurs is not None:
+            if valeurs is not None and valeurs.get(nom) is not None:
                 variables[nom] = valeurs[nom]
             else:
-                info = {v["name"]: v for v in (variables_modele or [])}.get(nom, {})
+                info = {}
+                for v in (variables_modele or []):
+                    if v["name"] == nom:
+                        info = v
+                        break
                 question = f"Entrez la valeur pour {nom}"
                 if info.get("description"):
-                    question += f" ({info['description']})"
+                    question += f" avec la description suivante: ({info['description']})"
                 if info.get("default") is not None:
-                    question += f" [defaut : {info['default']}]"
+                    question += f". Si vous n'entrez rien, la valeur par défaut suivante sera utilisée: [defaut : {info['default']}]"
                 reponse = input(question + ": ")
                 if reponse == "" and info.get("default") is not None:
                     reponse = info["default"]
@@ -25,6 +31,8 @@ def InstantiateTemplate(template, valeurs=None, variables_modele=None):
 
 
 if __name__ == "__main__":
+    """ Permet d'exécuter le fichier en ligne de commande en lui passant en argument le prompt et le meta-prompt
+    qui contien les variables mustaches et leurs descriptions."""
     import sys
     import json
     variables_modele = None

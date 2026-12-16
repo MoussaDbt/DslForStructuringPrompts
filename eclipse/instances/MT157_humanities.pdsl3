@@ -1,0 +1,5 @@
+Prompt MT157_humanities {
+    Task "Décrire cinq principes essentiels pour évaluer un argument dans un texte analytique."
+
+    output OutputFormat Text
+}

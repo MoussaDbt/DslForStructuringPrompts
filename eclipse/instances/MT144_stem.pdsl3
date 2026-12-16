@@ -1,0 +1,12 @@
+Prompt MT144_stem {
+    Task "Expliquer le dogme central de la biologie moléculaire."
+
+    prompttechnique (
+        ContextManager {
+            context "Dogme central de la biologie moléculaire"
+            include_items ("Processus concernés", "Personne qui a nommé ce dogme")
+        }
+    )
+
+    output OutputFormat Text
+}

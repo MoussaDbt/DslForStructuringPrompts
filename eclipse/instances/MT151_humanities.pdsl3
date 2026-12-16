@@ -1,0 +1,12 @@
+Prompt MT151_humanities {
+    Task "Présenter les liens entre les indicateurs économiques et expliquer les effets des politiques publiques sur ces indicateurs."
+
+    prompttechnique (
+        ContextManager {
+            context "Indicateurs et politiques économiques"
+            include_items ("PIB", "Inflation", "Taux de chômage", "Politique fiscale", "Politique monétaire")
+        }
+    )
+
+    output OutputFormat Text
+}

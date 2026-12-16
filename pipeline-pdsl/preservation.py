@@ -39,6 +39,15 @@ references = []
 candidates = []
 names = []
 
+""" Cette fonction parcourt tous les fichiers JSON dans le dossier d'entrée, 
+ lit les valeurs de chaque fichier JSON et les convertit en une chaîne de caractères. 
+ Ensuite, elle lit le fichier candidat correspondant dans le dossier de sortie et ajoute les références et les candidats aux listes respectives. 
+ Si le fichier candidat n'existe pas, un message est affiché. 
+ 
+    Args:
+        input_folder (Path): le chemin vers le dossier contenant les fichiers JSON.
+        output_folder (Path): le chemin vers le dossier contenant les fichiers candidats.
+""" 
 def SaveMPromptsAndFPrompts():
     for file in input_folder.glob("*.json"):
 

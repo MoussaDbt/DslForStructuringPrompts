@@ -1,0 +1,16 @@
+Prompt MT83_writing {
+    Task "Construire le plan d’un article de blog comparant deux modèles de smartphones populaires."
+    constraints {
+        "200 mots au maximum",
+        "Inclure les points clés et des sous-titres"
+    }
+
+    prompttechnique (
+        ContextManager {
+            context "Comparaison de deux smartphones"
+            include_items ("Caractéristiques", "Performances", "Expérience utilisateur")
+        }
+    )
+
+    output OutputFormat Text
+}

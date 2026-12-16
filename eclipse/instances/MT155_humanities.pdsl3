@@ -1,0 +1,8 @@
+Prompt MT155_humanities {
+    Task "Proposer des adaptations interactives de chefs-d’œuvre artistiques destinées aux enfants."
+    constraints {
+        "Lister cinq œuvres précises et une idée associée à chacune"
+    }
+
+    output OutputFormat Text
+}

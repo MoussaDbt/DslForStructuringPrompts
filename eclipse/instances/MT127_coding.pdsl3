@@ -1,0 +1,8 @@
+Prompt MT127_coding {
+    Task "Écrire une fonction trouvant l’élément majoritaire d’un tableau d’entiers."
+    constraints {
+        "Utiliser l’algorithme de vote de Boyer-Moore"
+    }
+
+    output OutputFormat Code
+}

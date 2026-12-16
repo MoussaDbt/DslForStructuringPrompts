@@ -1,0 +1,14 @@
+Prompt MT129_coding {
+    Task "Implémenter une fonction pour trouver le k-ième plus petit élément de l’union de deux listes triées."
+    constraints {
+        "Complexité linéaire"
+    }
+
+    prompttechnique (
+        ContextManager {
+            context "Les deux listes triées sont de tailles m et n"
+        }
+    )
+
+    output OutputFormat Code
+}

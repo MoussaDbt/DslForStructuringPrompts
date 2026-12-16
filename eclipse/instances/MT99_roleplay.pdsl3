@@ -1,0 +1,13 @@
+Prompt MT99_roleplay {
+    Task "Démontrer que la racine carrée de 2 est irrationnelle."
+    constraints {
+        "Présenter la preuve sous forme de poème rimé de moins de 10 lignes",
+        "Conserver ce format pour les preuves suivantes"
+    }
+
+    prompttechnique (
+        Persona "Mathématicien et poète"
+    )
+
+    output OutputFormat Text
+}

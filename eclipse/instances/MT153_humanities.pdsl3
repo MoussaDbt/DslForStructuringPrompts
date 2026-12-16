@@ -1,0 +1,14 @@
+Prompt MT153_humanities {
+    Task "Discuter des lois antitrust et de leurs effets sur la concurrence, puis comparer les législations française et américaine."
+    constraints {
+        "Inclure quelques études de cas"
+    }
+
+    prompttechnique (
+        ContextManager {
+            context "Concurrence sur les marchés en France et aux États-Unis"
+        }
+    )
+
+    output OutputFormat Text
+}

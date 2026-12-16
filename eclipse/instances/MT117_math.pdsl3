@@ -1,0 +1,5 @@
+Prompt MT117_math {
+    Task "Déterminer le nombre de solutions entières de l’inégalité |x + 5| < 10."
+
+    output OutputFormat Text
+}

@@ -1,0 +1,11 @@
+Prompt MT120_math {
+    Task "Calculer f(2)."
+
+    prompttechnique (
+        ContextManager {
+            context "f(x) = 4x^3 - 9x - 14"
+        }
+    )
+
+    output OutputFormat Text
+}

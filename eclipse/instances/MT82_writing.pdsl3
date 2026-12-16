@@ -1,0 +1,16 @@
+Prompt MT82_writing {
+    Task "Rédiger un courriel professionnel demandant au superviseur son avis sur le rapport financier trimestriel préparé."
+    constraints {
+        "Rester concis et aller droit au but",
+        "Poser des questions ciblées sur les points indiqués"
+    }
+
+    prompttechnique (
+        ContextManager {
+            context "Retour du superviseur sur un rapport financier trimestriel"
+            include_items ("Analyse des données", "Style de présentation", "Clarté des conclusions")
+        }
+    )
+
+    output OutputFormat Text
+}

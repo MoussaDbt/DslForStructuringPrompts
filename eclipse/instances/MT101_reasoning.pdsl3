@@ -1,0 +1,11 @@
+Prompt MT101_reasoning {
+    Task "Indiquer sa position dans une course après avoir dépassé la deuxième personne et préciser la position de cette personne."
+
+    prompttechnique (
+        ContextManager {
+            context "Course avec un groupe de participants ; on vient de dépasser la personne en deuxième position"
+        }
+    )
+
+    output OutputFormat Text
+}

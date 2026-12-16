@@ -1,0 +1,11 @@
+Prompt MT104_reasoning {
+    Task "Déterminer combien de frères David a."
+
+    prompttechnique (
+        ContextManager {
+            context "David a trois sœurs et chacune d’elles a un frère"
+        }
+    )
+
+    output OutputFormat Text
+}

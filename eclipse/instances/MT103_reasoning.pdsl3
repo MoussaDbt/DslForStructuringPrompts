@@ -1,0 +1,14 @@
+Prompt MT103_reasoning {
+    Task "Expliquer pourquoi Thomas peut devoir se rendre quotidiennement à l’hôpital."
+    constraints {
+        "Donner plusieurs réponses possibles"
+    }
+
+    prompttechnique (
+        ContextManager {
+            context "Thomas est en très bonne santé mais doit aller à l’hôpital chaque jour"
+        }
+    )
+
+    output OutputFormat Text
+}

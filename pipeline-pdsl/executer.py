@@ -8,7 +8,12 @@ from template import InstantiateTemplate
 
 NB_ESSAIS = 5
 PAUSE = 3
-
+""" Ce fichier permet d'evaluer les prompts généres pour certaines instancespour l'évaluation B
+(evaluation de la qualité des réponses du llm) en comparant les prompts générés avec les prompts 
+classiques(sans passé par notre solution).
+Nous avons choisi 2 instances pour cette évaluation : SecuriteReseau, RomainVersEntier.
+Pour chaque instance, nous générons deux prompts : le prompt généré par notre solution et le prompt classique (sans passer par notre solution). 
+Ensuite, nous envoyons ces prompts au llm et nous enregistrons les réponses dans le dossier reponses/nom_instance/prompt_version_essai.txt."""
 INSTANCES_EVALUATION_B = ["SecuriteReseau", "RomainVersEntier",
                           "FrequenceMots", "RecetteVegetarienne", "ResumeArticle"]
 TYPES_LISIBLES = ["Text", "Code", "Document"]
@@ -39,7 +44,8 @@ def main():
             "structure": InstantiateTemplate(fichier.read_text(encoding="utf-8"), valeurs) + pieces_jointes,
             "classique": InstantiateTemplate(spec["Task"], valeurs) + pieces_jointes,
         }
-
+        # Enregistrement des prompts et generation des reponses du llm pour chaque prompt
+        # Nous génerons 5 réponses pour chaque prompt afin d'avoir une meilleure évaluation de la qualité des réponses du llm.
         dossier = Path("reponses") / nom
         dossier.mkdir(parents=True, exist_ok=True)
         for version, prompt in prompts.items():
