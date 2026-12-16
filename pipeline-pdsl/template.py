@@ -3,7 +3,7 @@ import re
 
 
 def InstantiateTemplate(template, valeurs=None, variables_modele=None):
-    """ La fonction suviante permet d'intancier un template en utilisant les valeurs fournies par l'utiilisateur sinon demande les valeurs à l'utilisateur. 
+    """ La fonction suivante permet d'instancier un template en utilisant les valeurs fournies par l'utilisateur, sinon demande les valeurs à l'utilisateur. 
     Elle utilise la bibliothèque pystache pour effectuer le rendu du template avec les variables fournies."""
     noms = re.findall(r"\{{2}\s*(\w+)\s*\}{2}", template)
     variables = {}
@@ -32,7 +32,7 @@ def InstantiateTemplate(template, valeurs=None, variables_modele=None):
 
 if __name__ == "__main__":
     """ Permet d'exécuter le fichier en ligne de commande en lui passant en argument le prompt et le meta-prompt
-    qui contien les variables mustaches et leurs descriptions."""
+    qui contient les variables mustaches et leurs descriptions."""
     import sys
     import json
     variables_modele = None
