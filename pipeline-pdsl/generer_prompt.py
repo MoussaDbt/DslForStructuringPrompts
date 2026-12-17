@@ -1,8 +1,12 @@
+# Le LLM 1 transforme chaque méta-prompt JSON (produit par EGL) en prompt final.
+# Le prompt final garde les variables {{...}} : c'est un template réutilisable.
 import json
 from pathlib import Path
 
 from llm import appeler_llm
 
+# Instruction fixe placée avant le JSON. Les règles 2 et 3 sont essentielles :
+# sans elles, le LLM ajoutait des exigences et remplaçait les variables
 INSTRUCTION = """Tu es un expert en prompt engineering.
 On te donne la specification d'un prompt au format JSON. Elle a ete produite a partir d'un modele ecrit dans notre DSL.
 
@@ -34,11 +38,14 @@ def main():
     Path("prompts_finaux").mkdir(exist_ok=True)
     for fichier in sorted(Path("meta_prompts").glob("*.json")):
         specification = json.loads(fichier.read_text(encoding="utf-8"))
+        # Méta-prompt = instruction + spécification JSON
         meta_prompt = INSTRUCTION + json.dumps(specification, ensure_ascii=False, indent=2)
         sortie = Path("prompts_finaux") / f"{fichier.stem}.txt"
+        # Un prompt déjà généré n'est pas refait : supprimer le .txt pour le régénérer
         if sortie.exists():
             continue
         print(f"Generation du prompt final pour {fichier.stem}...")
+        # Température 0 : résultat stable et reproductible
         prompt_final = appeler_llm(meta_prompt, temperature=0)
         sortie.write_text(prompt_final.strip(), encoding="utf-8")
         
