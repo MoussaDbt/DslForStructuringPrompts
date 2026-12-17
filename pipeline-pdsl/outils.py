@@ -1,6 +1,8 @@
+# Fonctions partagées par verifier_structure.py, executer.py et evaluer_reponses.py.
 import re
 import unicodedata
 
+# Mots ignorés dans les comparaisons, car ils n'apportent pas de sens
 MOTS_VIDES = {
     "le", "la", "les", "un", "une", "des", "de", "du", "d", "l", "a", "au", "aux",
     "et", "ou", "en", "pour", "par", "sur", "dans", "avec", "sans", "que", "qui",
@@ -8,6 +10,7 @@ MOTS_VIDES = {
     "est", "sont", "the", "of", "and", "to", "in",
 }
 
+# Mots qui montrent qu'un format de sortie est mentionné dans le prompt final
 MOTS_FORMAT = {
     "Text": ["texte", "text"],
     "Code": ["code"],
@@ -19,10 +22,13 @@ MOTS_FORMAT = {
 
 def normaliser(texte):
     """ Cette fonction permet de normaliser un texte en supprimant les accents, les caractères spéciaux et en le mettant en minuscules."""
+    # œ et æ ne sont pas décomposés par NFD : sans cette ligne, « bœuf » ne correspondrait jamais à « boeuf »
     texte = texte.replace("œ", "oe").replace("Œ", "OE").replace("æ", "ae").replace("Æ", "AE")
+    # Retire les accents : le DSL écrit « securite », le LLM écrit « sécurité »
     texte = unicodedata.normalize("NFD", texte)
     texte = "".join(c for c in texte if unicodedata.category(c) != "Mn")
     texte = texte.lower()
+    # On garde { } et _ pour reconnaître les variables {{nom_variable}}
     return re.sub(r"[^a-z0-9{}_]+", " ", texte)
 
 
@@ -40,6 +46,7 @@ def elements_du_modele(spec):
     """Liste (categorie, texte) de tous les elements du modele presents dans le JSON."""
 
     elements = [("Tache", spec["Task"])]
+    # Un fichier joint doit être cité dans le prompt final, par exemple « l'article joint »
     for fichier in spec.get("Inputs", []):
         if isinstance(fichier, dict):
             elements.append(("Fichier joint", fichier["name"]))
@@ -68,4 +75,5 @@ def elements_du_modele(spec):
 
 def valeurs_par_defaut(spec):
     """Valeurs par defaut des variables Mustache declarees dans le modele."""
+    # Seules les variables qui ont une valeur par défaut sont retournées
     return {v["name"]: v["default"] for v in spec.get("MustacheInputs", []) if v.get("default") is not None}
