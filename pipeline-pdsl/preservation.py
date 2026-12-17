@@ -1,3 +1,5 @@
+# Évaluation A2 : compare le sens du méta-prompt JSON et du prompt final avec BERTScore.
+# Rappel = ce que le LLM a gardé du modèle ; précision = ce qu'il a ajouté.
 import json
 from bert_score import BERTScorer
 from pathlib import Path
@@ -16,6 +18,8 @@ def jsonValues_to_string(data, json_string=""):
         str: les valeurs du fichier JSON concaténées en une seule chaîne.
     """
     for key, value in data.items():
+        # type, path et default sont exclus : ils n'ont pas à apparaître dans le prompt final
+        # (une valeur par défaut n'est jamais écrite dans un template)
         if key not in ("type", "path", "default"):
             if isinstance(value, str):
                 json_string+= f"\n{value}"
@@ -69,7 +73,9 @@ print(f"Number of references: {len(references)}")
 print(f"Number of candidates: {len(candidates)}")
 
 
+# BERT multilingue, car les textes sont en français. Le modèle (~700 Mo) est téléchargé au premier lancement
 scorer = BERTScorer(model_type='bert-base-multilingual-cased')
+# Les scores descendent rarement sous 0,6 : les comparer entre eux plutôt que les lire comme des pourcentages
 P, R, F1 = scorer.score(candidates, references)
 print(f"BERTScore Precision: {P.mean():.4f}, Recall: {R.mean():.4f}, F1: {F1.mean():.4f}")
 
