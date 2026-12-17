@@ -13,10 +13,13 @@ from llm import appeler_llm
 from outils import valeurs_par_defaut
 from template import InstantiateTemplate
 
+# 5 essais par prompt, car le LLM (température 0.7) ne répond pas toujours pareil
 NB_ESSAIS = 5
+# Pause en secondes entre deux appels, pour respecter les limites de l'offre gratuite de Groq
 PAUSE = 3
 INSTANCES_EVALUATION_B = ["SecuriteReseau", "RomainVersEntier",
                           "FrequenceMots", "RecetteVegetarienne", "ResumeArticle"]
+# Types de fichiers joints envoyables comme texte : gpt-oss-120b ne lit pas les images ni l'audio
 TYPES_LISIBLES = ["Text", "Code", "Document"]
 
 def main():
@@ -26,10 +29,12 @@ def main():
             continue
         spec = json.loads((Path("meta_prompts") / f"{nom}.json").read_text(encoding="utf-8"))
         fichier_valeurs = Path("valeurs") / f"{nom}.json"
+        # D'abord les valeurs par défaut du modèle, puis celles de valeurs/<nom>.json si le fichier existe
         valeurs = valeurs_par_defaut(spec)
         if fichier_valeurs.exists():
             valeurs.update(json.loads(fichier_valeurs.read_text(encoding="utf-8")))
 
+        # Les fichiers joints sont ajoutés à la fin des DEUX prompts, pour que la comparaison reste juste
         pieces_jointes = ""
         for joint in spec.get("Inputs", []):
             if not isinstance(joint, dict) or not joint.get("path"):
@@ -41,6 +46,7 @@ def main():
             pieces_jointes += (f"\n\n--- Fichier joint : {joint['name']} ---\n"
                                f"{contenu}\n--- Fin du fichier joint ---")
 
+        # Structuré : prompt final rédigé par le LLM 1. Classique : la tâche seule, sans notre DSL
         prompts = {
             "structure": InstantiateTemplate(fichier.read_text(encoding="utf-8"), valeurs) + pieces_jointes,
             "classique": InstantiateTemplate(spec["Task"], valeurs) + pieces_jointes,
@@ -53,6 +59,7 @@ def main():
             (dossier / f"prompt_{version}.txt").write_text(prompt, encoding="utf-8")
             for essai in range(1, NB_ESSAIS + 1):
                 sortie = dossier / f"{version}_{essai}.txt"
+                # Une réponse déjà enregistrée est gardée : on peut relancer le script après une erreur
                 if sortie.exists():
                     continue
                 print(f"{nom} / {version} / essai {essai}...")
