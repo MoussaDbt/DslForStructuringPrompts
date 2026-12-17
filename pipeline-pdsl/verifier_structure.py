@@ -1,3 +1,4 @@
+# Évaluation A1 : vérifie, élément par élément, que le prompt final contient ce que le modèle exige.
 import csv
 import json
 from pathlib import Path
@@ -5,6 +6,8 @@ from pathlib import Path
 from outils import (MOTS_FORMAT, elements_du_modele, mots_importants,
                     normaliser, placeholders)
 
+# Un élément est présent si au moins 60 % de ses mots importants sont dans le prompt.
+# Le LLM reformule toujours un peu : une égalité exacte serait trop stricte.
 SEUIL = 0.6
 
 
@@ -31,11 +34,13 @@ def verifier(nom):
         present, taux = element_present(texte, mots_du_prompt)
         lignes.append([nom, categorie, texte, present, round(taux, 2)])
 
+    # Les variables doivent survivre au passage par le LLM : ici, la correspondance doit être exacte
     for variable in placeholders(json.dumps(spec, ensure_ascii=False)):
         present = variable in placeholders(prompt)
         lignes.append([nom, "Placeholder", "{{" + variable + "}}", present, 1.0 if present else 0.0])
 
     format_sortie = spec.get("Output")
+    # Text est le format par défaut : le LLM ne le mentionne presque jamais, on ne le vérifie pas
     if format_sortie and format_sortie != "Text":
         mots_cles = MOTS_FORMAT.get(format_sortie, [format_sortie.lower()])
         present = any(m in mots_du_prompt for m in mots_cles)
